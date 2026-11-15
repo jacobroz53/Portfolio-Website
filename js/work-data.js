@@ -410,78 +410,285 @@ const WORK_DATA = {
       link: null
     },
 
-    /* ---- PLACEHOLDER PROJECT 2: Product descriptions ---- */
+    /* ---- REAL PROJECT: Readers.com holiday period ---- */
     {
-      id: 'product-descriptions',
-      eyebrow: 'Product copy',
-      title: '[PLACEHOLDER] Product descriptions at scale',
-      summary: 'A few hundred SKUs, one voice, zero sentences that begin with "Introducing."',
-      footnote: '20XX · Ecommerce',
-      placeholder: true,
-      tags: ['Ecommerce', 'Product', 'SEO', 'Systems'],
-      meta: [
-        { label: 'Client', value: '[PLACEHOLDER]' },
-        { label: 'Role', value: 'Copywriter' },
-        { label: 'Deliverables', value: 'X descriptions + writing system' },
-        { label: 'Year', value: '20XX' }
-      ],
-      body: [
-        '[PLACEHOLDER] Set the scene: a catalogue that needed to sound consistent without sounding copy-pasted.',
-        { heading: 'The approach' },
-        '[PLACEHOLDER] Describe the system you built — the structure every description follows, the rules about specifics over adjectives, the words you banned.',
-        { heading: 'Why it worked' },
-        { list: [
-          '[PLACEHOLDER] A rule that made the writing faster.',
-          '[PLACEHOLDER] A rule that made the writing better.',
-          '[PLACEHOLDER] A rule that kept everyone else on-voice after you left.'
-        ] }
-      ],
-      excerpt: {
-        label: 'Sample description',
-        lines: [
-          '[PLACEHOLDER] Paste one real description here — the shortest one that still shows range.'
-        ]
+      id: 'readers-holiday',
+      eyebrow: 'Readers.com',
+      title: 'Black Friday to Cyber Monday',
+      summary: 'On-site copy for the holiday run — the homepage hero, the email-capture pop-up, and the nudge sitting next to the Add to Cart button.',
+      footnote: '3 moments · 7 placements',
+      placeholder: false,
+
+      media: {
+        image: 'img/rea/tile.jpg',
+        alt: 'Readers.com Black Friday Early Access homepage hero'
       },
+      hero: {
+        image: 'img/rea/hero.jpg',
+        alt: 'Readers.com Black Friday Early Access hero: “Subscribe for bigger savings!”'
+      },
+      accent: '#36483c',
+
+      tags: ['Ecommerce', 'Conversion', 'Seasonal', 'On-site'],
+      meta: [
+        { label: 'Client', value: 'Readers.com' },
+        { label: 'Role', value: 'Copywriter' },
+        { label: 'Run', value: 'Early Access → BF → Cyber' },
+        { label: 'Surfaces', value: 'Hero · Pop-up · PDP' }
+      ],
+
+      body: [
+        'Readers.com runs the same promotional window every retailer runs. The copy problem is that by the end of it, a shopper has been told to save money four separate times.',
+
+        { heading: 'The problem' },
+        'The discount stops being news almost immediately. Thirty percent off is on the banner, the hero, the product page and the pop-up — so by Cyber Monday the number isn’t persuading anyone. What has to change each time is not the offer but the reason to act on it now.',
+
+        { heading: 'The approach' },
+        'Each moment got its own verb. Early Access is about what you don’t have yet, so the word is unlock — you trade an email for a bigger discount, and the lock imagery earns its place. Black Friday is about what you do have, so the word flips to lock in: the price is yours and the risk is losing it. By Cyber Monday a fourth discount message would read as noise, so that one changes the offer instead of the size — a free gift at checkout rather than a bigger number.',
+
+        { heading: 'Homepage' },
+
+        { asset: {
+          image: 'img/rea/hero.jpg',
+          alt: 'Readers.com homepage hero reading “Subscribe for bigger savings!” with a countdown',
+          label: 'Early Access · hero',
+          note: 'Thirty percent off is already live site-wide, so the hero can’t lead with it — every visitor has that. It leads with the thing they don’t have: a bigger discount, behind an email address. The countdown carries the urgency so the sentence doesn’t have to.'
+        } },
+
+        { asset: {
+          image: 'img/rea/hero-mobile.jpg',
+          alt: 'The same Readers.com hero on a phone',
+          label: 'Early Access · hero, mobile',
+          split: true,
+          note: 'Same message with roughly a third of the room. The supporting line goes and the headline carries it alone.'
+        } },
+
+        { asset: {
+          image: 'img/rea/popup.jpg',
+          alt: 'Readers.com email capture pop-up reading “Want more than 30% off?”',
+          label: 'Early Access · email capture',
+          note: 'The same promise restated as a question. “Want more than 30% off?” has only one available answer, which is the point — the form directly beneath it is where you give it.'
+        } },
+
+        { heading: 'Product page' },
+        'The nudge sits directly above the Add to Cart button — the last thing read before a decision. Three versions ran across the window, one per moment.',
+
+        { asset: {
+          image: 'img/rea/pdp-bfea.jpg',
+          alt: 'Product page nudge reading “Save Money on this Purchase”',
+          label: 'Early Access · product page',
+          split: true, arrow: true,
+          note: '“Before you check out” places the line in time: there is still something to gain, and this is the last moment to gain it.'
+        } },
+
+        { asset: {
+          image: 'img/rea/pdp-bf.jpg',
+          alt: 'Product page nudge reading “Black Friday Is Here”',
+          label: 'Black Friday · product page',
+          split: true, arrow: true, flip: true,
+          note: 'Early Access said unlock. This says lock in. Same metaphor, opposite direction — the shopper now holds the price, so the motivation switches from gaining to not losing.'
+        } },
+
+        { asset: {
+          image: 'img/rea/pdp-cyber.jpg',
+          alt: 'Product page nudge reading “Cyber Monday Savings”',
+          label: 'Cyber Monday · product page',
+          split: true, arrow: true,
+          note: 'Fourth discount message in a week. Rather than shout a bigger number, this one adds something that isn’t a discount at all — a free gift at checkout.'
+        } },
+
+        { asset: {
+          image: 'img/rea/pdp-bf-mobile.jpg',
+          alt: 'The Black Friday product page nudge on a phone',
+          label: 'Black Friday · product page, mobile',
+          split: true, arrow: true, flip: true,
+          note: 'On a phone the nudge and the Add to Cart button are finally adjacent, which is the arrangement the copy was written for.'
+        } }
+      ],
+      excerpt: null,
       link: null
     },
 
-    /* ---- PLACEHOLDER PROJECT 3: Rebranding ---- */
+    /* ---- REAL PROJECT: New Design High School homepage ---- */
     {
-      id: 'rebrand',
-      eyebrow: 'Brand & voice',
-      title: '[PLACEHOLDER] A rebranding project',
-      summary: 'New name, new voice, new set of words the whole company could actually use.',
-      footnote: '20XX · Brand',
-      placeholder: true,
-      tags: ['Positioning', 'Naming', 'Tone of voice', 'Messaging'],
-      meta: [
-        { label: 'Client', value: '[PLACEHOLDER]' },
-        { label: 'Role', value: 'Copywriter / Verbal identity' },
-        { label: 'Deliverables', value: 'Positioning, voice guide, launch copy' },
-        { label: 'Year', value: '20XX' }
-      ],
-      body: [
-        '[PLACEHOLDER] What did the brand sound like before, and why was that a problem for the business?',
-        { heading: 'The shift' },
-        '[PLACEHOLDER] The one-sentence version of the repositioning. If you can\'t say it in a sentence, it isn\'t finished.',
-        { heading: 'What shipped' },
-        { list: [
-          '[PLACEHOLDER] Positioning statement and messaging hierarchy.',
-          '[PLACEHOLDER] Tone-of-voice principles with real before/after examples.',
-          '[PLACEHOLDER] Launch copy — site, campaign, internal comms.'
-        ] },
-        { heading: 'Afterwards' },
-        '[PLACEHOLDER] How the team used it once you handed it over.'
-      ],
-      excerpt: {
-        label: 'Before / after',
-        lines: [
-          '<strong>Before:</strong> [PLACEHOLDER — the old line, in all its beige glory]',
-          '<strong>After:</strong> [PLACEHOLDER — yours]'
-        ]
+      id: 'new-design-high',
+      eyebrow: 'New Design High School',
+      title: 'Design the New World',
+      summary: 'Homepage copy and concept for an NYC public high school that has to win students in a city where teenagers rank their own schools.',
+      footnote: 'Live site · NYC',
+      placeholder: false,
+
+      media: {
+        image: 'img/ndhs/tile.jpg',
+        alt: 'New Design High School homepage hero reading “Design the New World”'
       },
+      hero: {
+        image: 'img/ndhs/hero.jpg',
+        alt: 'The New Design High School homepage'
+      },
+      accent: '#2c98d4',
+
+      tags: ['Website', 'Education', 'Brand voice', 'Concept'],
+      meta: [
+        { label: 'Client', value: 'New Design High School' },
+        { label: 'Role', value: 'Copy & concept, in collaboration' },
+        { label: 'Scope', value: 'Homepage — hero and below' },
+        { label: 'Status', value: 'Live' }
+      ],
+
+      body: [
+        'New Design High is a New York City public school on the Lower East Side. In NYC, students rank the high schools they want, which means a school website is not a brochure — it is a pitch, read by a thirteen-year-old and the adult sitting next to them.',
+
+        { heading: 'What was mine' },
+        'The homepage was a collaboration, so rather than claim the page, here is the split. The body paragraph in the “Learning by doing” section is mine start to finish. About half the supporting sentence under the hero is mine. On the headline I was a sounding board rather than the author — though several of the routes on the table were mine. The statistics band was my suggestion but not my words.',
+
+        { heading: 'The problem' },
+        'Most school websites describe the institution: founded in, located at, committed to. None of that answers the question a student is actually asking, which is what will I become if I go here.',
+
+        { heading: 'The hero' },
+
+        { asset: {
+          image: 'img/ndhs/hero.jpg',
+          alt: 'New Design High homepage hero: “Design the New World”',
+          label: 'Homepage hero · sounding board + half the subtext',
+          note: 'The headline came out of back-and-forth I was part of rather than something I wrote. What makes it work is that it is addressed to the reader — “Design the New World” is a thing they would be doing, not a claim the school makes about itself. Roughly half the sentence underneath it is mine.'
+        } },
+
+        { routes: {
+          label: 'Alternate Headlines I Pitched',
+          items: [
+            'UNCONVENTIONAL\nby design.',
+            'Think Big. Think Design.',
+            'Lead and Change This World'
+          ],
+          note: 'None of these ran. “Design the New World” came out of the same conversation, and it won on the same logic all three were reaching for — put the student in the sentence and give them something to do.'
+        } },
+
+        { heading: 'Proof' },
+        'A school can claim anything. Numbers can be checked — but only if the reader knows what a good number looks like.',
+
+        { asset: {
+          image: 'img/ndhs/stats.jpg',
+          alt: 'Statistics band: 97% four-year graduation rate versus 81% citywide, and 98% positive responses on family–school trust versus 95% citywide',
+          label: 'Proof band · my suggestion, not my copy',
+          note: 'I did not write this section. Pairing each figure with the citywide number was what I pushed for: 97% on its own is a nice statistic, and 97% against 81% is an argument. The comparison does the persuading.'
+        } },
+
+        { heading: 'Learning by doing' },
+        'This is the part of the page that is entirely mine — the paragraph that has to explain, in one breath, what four years at this school actually involves.',
+
+        { quote: {
+          label: 'The paragraph, in full',
+          text: 'Students design and launch products, present their work to industry professionals, and build experiences that open doors, all before they’ve even graduated. Strong academics and hands-on learning go together, with student wellbeing built into every step, so kids grow at a pace that feels right for them.'
+        } },
+
+        { asset: {
+          image: 'img/ndhs/pillars.jpg',
+          alt: 'Section headed “Learning by doing. Designing what’s next.” with five pillars beneath it',
+          label: 'Section paragraph · mine. The five pillars · not all mine.',
+          note: 'Every clause in that paragraph lands on the student rather than the school: they design, they present, they graduate with work that opens doors. The five pillars underneath were written across the team and are not all my words.'
+        } }
+      ],
+      excerpt: null,
+      link: { label: 'See it live at newdesignhigh.com', href: 'https://www.newdesignhigh.com/' }
+    },
+
+    /* ---- REAL PROJECT: FGX brand portfolio ---- */
+    {
+      id: 'fgx-brand-range',
+      eyebrow: 'FGX International',
+      title: 'Thirty-one brands, thirty-one voices',
+      summary: 'Licensed eyewear copy, where Disney, Rawlings and Betsey Johnson can land on the same desk in the same week and must not sound remotely alike.',
+      footnote: '31 brands · 4 categories',
+      placeholder: false,
+
+      media: {
+        image: 'img/fgx/tile.jpg',
+        alt: 'Logos of brands written for at FGX International'
+      },
+      hero: {
+        image: 'img/fgx/wall.jpg',
+        alt: 'A wall of brand logos written for at FGX International'
+      },
+      accent: '#3b4a63',
+
+      tags: ['Brand voice', 'Range', 'Ecommerce', 'Licensed'],
+      meta: [
+        { label: 'Company', value: 'FGX International' },
+        { label: 'Role', value: 'Contract copywriter' },
+        { label: 'Brands', value: '31' },
+        { label: 'Category', value: 'Eyewear' }
+      ],
+
+      body: [
+        'FGX International owns and licenses eyewear brands. As a contract copywriter there, the brief changes with the label on the temple — and the label changes constantly.',
+
+        { heading: 'The discipline' },
+        'The hard part of a licensed portfolio is not volume. It is amnesia. Every brand arrives with a voice already sitting in the customer’s head, built by someone else over decades, and the copy has to meet it rather than overwrite it. Wrangler cannot sound like Betsey Johnson. A Disney frame for a seven-year-old cannot sound like a Rawlings frame for a ballplayer, even when the product underneath is nearly identical and the spec sheet is word for word the same.',
+
+        'What stays constant is the structure — the mandated claims, the fixed fields, the character counts. What changes is everything the reader actually notices.',
+
+        { heading: 'The range' },
+
+        { logos: {
+          label: 'Some of the names',
+          items: [
+            { src: 'img/logos/disney.png',            alt: 'Disney' },
+            { src: 'img/logos/wrangler.png',          alt: 'Wrangler' },
+            { src: 'img/logos/true-religion.png',     alt: 'True Religion' },
+            { src: 'img/logos/dockers.png',           alt: 'Dockers' },
+            { src: 'img/logos/nine-west.png',         alt: 'Nine West' },
+            { src: 'img/logos/betsey-johnson.png',    alt: 'Betsey Johnson' },
+            { src: 'img/logos/french-connection.png', alt: 'French Connection' },
+            { src: 'img/logos/frye.png',              alt: 'Frye & Co' },
+            { src: 'img/logos/sofia-vergara.png',     alt: 'Sofia Vergara x Foster Grant' },
+            { src: 'img/logos/love-island.png',       alt: 'Love Island x Foster Grant' },
+            { src: 'img/logos/sharper-image.png',     alt: 'Sharper Image x Foster Grant' },
+            { src: 'img/logos/ironman.png',           alt: 'IRONMAN' },
+            { src: 'img/logos/rawlings.png',          alt: 'Rawlings' },
+            { src: 'img/logos/easton.png',            alt: 'Easton' },
+            { src: 'img/logos/body-glove.png',        alt: 'Body Glove' },
+            { src: 'img/logos/panama-jack.png',       alt: 'Panama Jack' },
+            { src: 'img/logos/foster-grant.png',      alt: 'Foster Grant' }
+          ],
+          note: 'Seventeen of the thirty-one. The full list, grouped by what each category asks of the writing, is below.'
+        } },
+
+        { brands: {
+          label: 'Licensed fashion',
+          items: ['Wrangler®', 'Nine West', 'True Religion', 'Dockers', 'Betsey Johnson',
+                  'French Connection', 'Frye & Co', 'Sonoma®', 'Celebrity Pink', 'L.A. Express®'],
+          note: 'Ten heritage labels, ten different ideas of what a good day looks like. The denim brands and the party brands do not share a single adjective.'
+        } },
+
+        { brands: {
+          label: 'Entertainment & celebrity',
+          items: ['Disney', 'Sofia Vergara® x Foster Grant®', 'Love Island x Foster Grant®',
+                  'Sharper Image® x Foster Grant®'],
+          note: 'Collaborations carry two voices at once. The copy has to sound like the partner without ever stopping sounding like Foster Grant.'
+        } },
+
+        { brands: {
+          label: 'Sport & outdoor',
+          items: ['Foster Grant® IRONMAN®', 'Rawlings', 'Easton', 'Body Glove®',
+                  'Panama Jack® x Foster Grant®'],
+          note: 'Here performance language earns its keep — polarisation, impact resistance, grip. The reader wants the spec, so the writing gets out of the way faster.'
+        } },
+
+        { brands: {
+          label: 'Foster Grant house lines',
+          items: ['Foster Grant®', 'Foster Grant® Kids', 'Foster Grant® Gloss', 'Foster Grant® Active',
+                  'Foster Grant® Perfect Fit', 'Foster Grant® TruPolar+', 'Sunsentials® by Foster Grant',
+                  'Essentials by Foster Grant', 'Sunrunner® by Foster Grant', 'EZ2C e.Reader',
+                  'PolarOptics®', 'CaliBlue™'],
+          note: 'The sub-brands are the subtlest problem: twelve lines under one parent, each needing its own reason to exist, none allowed to contradict the others.'
+        } },
+
+        { fineprint: 'All work was produced as a contract copywriter for FGX International, which owns or licenses the brands shown. Logos are used for identification only and do not imply affiliation with or endorsement by the brand owners.' }
+      ],
+      excerpt: null,
       link: null
-    }
+    },
 
     /* ---- ADD YOUR NEXT COPYWRITING PROJECT HERE (copy the template above) ---- */
   ],

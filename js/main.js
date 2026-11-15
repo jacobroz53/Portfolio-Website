@@ -82,7 +82,10 @@
         container.appendChild(ul);
       } else if (block && block.asset) {
         var a = block.asset;
-        var fig = el('figure', 'asset');
+        var fig = el('figure', 'asset'
+          + (a.narrow ? ' asset--narrow' : '')
+          + (a.split ? ' asset--split' : '')
+          + (a.flip ? ' asset--flip' : ''));
         var ai = document.createElement('img');
         ai.className = 'asset__img';
         ai.src = a.image;
@@ -90,6 +93,19 @@
         ai.loading = 'lazy';
         ai.decoding = 'async';
         fig.appendChild(ai);
+
+        /* Hand-drawn pointer from the note across to the thing being discussed.
+           The nudges all sit at the foot of their screenshot, so it aims low. */
+        if (a.arrow) {
+          fig.insertAdjacentHTML('beforeend',
+            '<svg class="asset__arrow" viewBox="0 0 70 52" fill="none" stroke="currentColor"' +
+            ' stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"' +
+            ' aria-hidden="true" focusable="false">' +
+            '<path d="M65 5c-16 3-37 12-52 33"/>' +
+            '<path d="M24.5 37 12.5 39.5 16.5 28"/>' +
+            '</svg>');
+        }
+
         if (a.label || a.note) {
           var figcap = el('figcaption', 'asset__cap');
           if (a.label) { figcap.appendChild(el('p', 'asset__label', a.label)); }
@@ -97,6 +113,67 @@
           fig.appendChild(figcap);
         }
         container.appendChild(fig);
+      } else if (block && block.logos) {
+        /* Logo wall. Each mark sits in its own white cell: the source files are
+           a mix of transparent PNGs and white-background JPEGs, and a white
+           cell renders both identically with no visible plate behind one. */
+        var lg = block.logos;
+        var lbox = el('div', 'logos');
+        if (lg.label) { lbox.appendChild(el('h3', 'logos__label', lg.label)); }
+        var grid = el('ul', 'logos__grid');
+        (lg.items || []).forEach(function (it) {
+          var cell = el('li', 'logos__cell');
+          var im = document.createElement('img');
+          im.className = 'logos__img';
+          im.src = it.src;
+          im.alt = it.alt || '';
+          im.loading = 'lazy';
+          im.decoding = 'async';
+          cell.appendChild(im);
+          grid.appendChild(cell);
+        });
+        lbox.appendChild(grid);
+        if (lg.note) { lbox.appendChild(el('p', 'logos__note', lg.note)); }
+        container.appendChild(lbox);
+      } else if (block && block.brands) {
+        /* A set of brand names, set in display type and wrapping like a wall. */
+        var br = block.brands;
+        var bbox = el('div', 'brands');
+        if (br.label) { bbox.appendChild(el('h3', 'brands__label', br.label)); }
+        var blist = el('ul', 'brands__list');
+        (br.items || []).forEach(function (name) {
+          blist.appendChild(el('li', 'brands__item', name));
+        });
+        bbox.appendChild(blist);
+        if (br.note) { bbox.appendChild(el('p', 'brands__note', br.note)); }
+        container.appendChild(bbox);
+      } else if (block && block.fineprint) {
+        container.appendChild(el('p', 'fineprint', block.fineprint));
+      } else if (block && block.routes) {
+        /* Headline options, set as display type so they read as lines rather
+           than list items. \n inside an item becomes a line break. */
+        var rt = block.routes;
+        var rbox = el('div', 'routes');
+        if (rt.label) { rbox.appendChild(el('h3', 'routes__label', rt.label)); }
+        var rlist = el('ul', 'routes__list');
+        (rt.items || []).forEach(function (line) {
+          var li = el('li', 'routes__item');
+          String(line).split('\n').forEach(function (part, i) {
+            if (i) { li.appendChild(document.createElement('br')); }
+            li.appendChild(document.createTextNode(part));
+          });
+          rlist.appendChild(li);
+        });
+        rbox.appendChild(rlist);
+        if (rt.note) { rbox.appendChild(el('p', 'routes__note', rt.note)); }
+        container.appendChild(rbox);
+      } else if (block && block.quote) {
+        /* A pull-out of copy worth reading in full, styled like the excerpt box. */
+        var q = block.quote;
+        var qbox = el('div', 'sheet__excerpt');
+        if (q.label) { qbox.appendChild(el('h3', null, q.label)); }
+        qbox.appendChild(el('p', null, q.text || ''));
+        container.appendChild(qbox);
       } else if (block && block.product) {
         var pr = block.product;
         var pcard = el('div', 'product');

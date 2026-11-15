@@ -1011,7 +1011,7 @@ body[data-headfont="passion"] .neon__reflection {
   font-family: var(--font-sans); font-size: 12px; font-weight: 500;
   padding: 6px 12px; border-radius: 999px;
   border: 1px solid color-mix(in srgb, var(--accent-piece, var(--fg)) 32%, transparent);
-  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 78%, var(--fg-soft));
+  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 58%, var(--fg));
 }
 
 .sheet__meta {
@@ -1039,13 +1039,17 @@ body[data-headfont="passion"] .neon__reflection {
 .sheet__body h3 {
   font-size: 13px; font-family: var(--font-sans); font-weight: 700;
   letter-spacing: .14em; text-transform: uppercase;
-  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 82%, var(--fg-soft));
+  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 58%, var(--fg));
   /* `auto`, not 0 — this shorthand comes after the rule that centres the
      reading column, so a 0 here would knock the heading flush left */
   margin: 30px auto 12px;
   text-align: center;
 }
-.sheet__body ul { margin: 0 auto 1.2em; padding-left: 1.15em; display: table; }
+/* prose bullets only — the brand wall and headline routes are lists too, and
+   `display: table` here was quietly flattening them into single columns */
+.sheet__body ul:not(.brands__list):not(.routes__list):not(.logos__grid) {
+  margin: 0 auto 1.2em; padding-left: 1.15em; display: table;
+}
 .sheet__body li { margin-bottom: .5em; }
 
 .sheet__excerpt {
@@ -1065,7 +1069,7 @@ body[data-headfont="passion"] .neon__reflection {
 }
 .segmented--inline .segmented__pill { background: var(--bg-elev); }
 .segmented--inline .segmented__btn[aria-selected="true"] {
-  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 85%, var(--fg));
+  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 62%, var(--fg));
 }
 
 .sheet__section { animation: panel-in 420ms var(--ease-out) both; }
@@ -1088,18 +1092,226 @@ body[data-headfont="passion"] .neon__reflection {
   width: 100%; height: auto;
   border-radius: calc(var(--radius) - 10px);
 }
+/* phone screenshots are tall and skinny — full width turns them into a tower */
+.asset--narrow .asset__img { max-width: 300px; margin-inline: auto; }
+
+/* Split layout: a small screenshot beside its note rather than stretched across
+   the card. `flip` puts the image on the right, so a run of them alternates as
+   you scroll instead of marching down one edge. */
+.asset--split {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 3vw, 34px);
+}
+.asset--split.asset--flip { flex-direction: row-reverse; }
+.asset--split .asset__img {
+  flex: none;
+  /* auto width against two maxes: a tall phone screenshot scales to the height
+     limit, a wider one to the width limit, neither gets letterboxed */
+  width: auto;
+  max-width: clamp(140px, 30%, 225px);
+  max-height: 400px;
+}
+.asset--split .asset__cap { margin: 0; flex: 1; min-width: 0; }
+
+/* Sits in the gap between screenshot and note, dropped to the height of the
+   nudge it's pointing at. Mirrored when the image is on the right. */
+.asset__arrow {
+  flex: none;
+  align-self: flex-end;
+  width: clamp(42px, 5.5vw, 66px);
+  height: auto;
+  /* negative margin on the image side closes the flex gap so the tip lands on
+     the nudge rather than floating in the gutter; bottom margin drops it to the
+     middle of that gold box */
+  margin: 0 0 20px -22px;
+  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 58%, var(--fg));
+}
+.asset--flip .asset__arrow {
+  transform: scaleX(-1);
+  margin: 0 -22px 20px 0;
+}
+
+@media (max-width: 620px) {
+  .asset--split, .asset--split.asset--flip { flex-direction: column; }
+  .asset__arrow { display: none; }   /* stacked, there's no across to point */
+  .asset--split .asset__img { width: min(100%, 240px); margin-inline: auto; }
+  .asset--split .asset__cap { margin-top: 14px; }
+}
+
 .asset__cap { margin: 14px 2px 2px; text-align: left; }
 .asset__label {
   font-family: var(--font-sans);
   font-size: 11px; font-weight: 700;
   letter-spacing: .14em; text-transform: uppercase;
-  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 72%, var(--fg-soft));
+  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 58%, var(--fg));
   margin: 0 0 6px;
 }
 .asset__note {
   font-size: 14.5px; line-height: 1.6;
   color: var(--fg-soft);
   margin: 0;
+}
+
+/* ---- Logo wall ------------------------------------------------------------
+   Uniform white cells, each logo contained inside with generous padding. The
+   marks arrive at every aspect ratio from 10:1 to square, so the cell does the
+   normalising rather than the artwork.
+   -------------------------------------------------------------------------- */
+.logos { margin: 0 0 20px; }
+.logos__label {
+  font-family: var(--font-sans);
+  font-size: 11px; font-weight: 700;
+  letter-spacing: .14em; text-transform: uppercase;
+  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 58%, var(--fg));
+  margin: 0 0 14px;
+  text-align: center;
+}
+.logos__grid {
+  list-style: none; margin: 0; padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 10px;
+}
+.logos__cell {
+  --pad: clamp(11px, 1.5vw, 17px);
+  position: relative;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) - 6px);
+  aspect-ratio: 5 / 3;
+  overflow: hidden;
+  transition: border-color 260ms var(--ease), transform 260ms var(--ease-out);
+}
+.logos__cell:hover { border-color: var(--line-firm); transform: translateY(-2px); }
+.logos__img {
+  /* Absolutely positioned against all four sides, so the box is fully
+     determined by the insets. Percentage heights do NOT resolve reliably
+     inside an aspect-ratio box, and a square mark like Rawlings was sizing
+     itself off its own width and pushing the cell out of the grid. */
+  position: absolute;
+  top: var(--pad); left: var(--pad);
+  /* An <img> is a replaced element: with `width: auto` and both insets set it
+     uses its INTRINSIC width rather than stretching, so the mark overflowed and
+     got clipped. The box has to be stated outright. */
+  width: calc(100% - 2 * var(--pad));
+  height: calc(100% - 2 * var(--pad));
+  object-fit: contain;
+  display: block;
+}
+.logos__note {
+  margin: 16px auto 0;
+  max-width: 62ch;
+  font-family: var(--font-sans);
+  font-size: 13.5px; line-height: 1.6;
+  color: var(--fg-soft);
+  text-align: center;
+}
+
+@media (max-width: 560px) {
+  .logos__grid { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 8px; }
+}
+
+/* ---- Brand wall -----------------------------------------------------------
+   Names set in display type rather than logos: consistent weight and colour,
+   no mismatched third-party artwork, and no reproduction of other people's
+   trademarks beyond naming them.
+   -------------------------------------------------------------------------- */
+.brands {
+  margin: 0 0 18px;
+  padding: clamp(18px, 2.4vw, 26px) clamp(16px, 2.4vw, 26px);
+  border-radius: var(--radius);
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .035);
+  transition: background-color var(--theme-t) var(--ease),
+              border-color var(--theme-t) var(--ease);
+}
+.brands__label {
+  font-family: var(--font-sans);
+  font-size: 11px; font-weight: 700;
+  letter-spacing: .14em; text-transform: uppercase;
+  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 58%, var(--fg));
+  margin: 0 0 14px;
+  text-align: center;
+}
+.brands__list {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 20px;
+}
+.brands__item {
+  font-family: var(--font-head);
+  font-weight: var(--head-weight);
+  letter-spacing: -0.02em;
+  font-size: clamp(16px, 1.8vw, 21px);
+  line-height: 1.3;
+}
+.brands__note {
+  margin: 16px 0 0; padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-sans);
+  font-size: 13.5px; line-height: 1.6;
+  color: var(--fg-soft);
+  text-align: center;
+}
+
+/* legal fine print — deliberately quiet, deliberately present */
+.fineprint {
+  margin: 26px auto 0;
+  max-width: 62ch;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-sans);
+  font-size: 12.5px; line-height: 1.65;
+  color: var(--fg-soft);
+  text-align: center;
+}
+
+/* ---- Headline routes ------------------------------------------------------
+   Lines that were pitched, set in display type so they read as headlines
+   instead of bullet points.
+   -------------------------------------------------------------------------- */
+.routes {
+  margin: 0 0 22px;
+  padding: clamp(18px, 2.6vw, 26px) clamp(18px, 2.6vw, 28px);
+  border-radius: var(--radius);
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .035);
+  transition: background-color var(--theme-t) var(--ease),
+              border-color var(--theme-t) var(--ease);
+}
+.routes__label {
+  font-family: var(--font-sans);
+  font-size: 11px; font-weight: 700;
+  letter-spacing: .14em; text-transform: uppercase;
+  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 58%, var(--fg));
+  margin: 0 0 16px;
+  text-align: center;
+}
+.routes__list { list-style: none; margin: 0; padding: 0; }
+.routes__item {
+  font-family: var(--font-head);
+  font-weight: var(--head-weight);
+  letter-spacing: var(--head-track);
+  font-size: clamp(19px, 2.3vw, 27px);
+  line-height: 1.15;
+  text-align: center;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  text-wrap: balance;
+}
+.routes__item:first-child { border-top: 0; padding-top: 0; }
+.routes__note {
+  margin: 16px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-sans);
+  font-size: 13.5px; line-height: 1.6;
+  color: var(--fg-soft);
+  text-align: center;
 }
 
 /* ---- Product listing card -------------------------------------------------
@@ -1129,7 +1341,7 @@ body[data-headfont="passion"] .neon__reflection {
   font-size: 14px; font-weight: 700;
   line-height: 1.35; letter-spacing: -0.005em;
   margin: 0 0 10px;
-  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 70%, var(--fg));
+  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 62%, var(--fg));
 }
 .product__text {
   font-size: 15.5px; line-height: 1.65;
@@ -1172,7 +1384,7 @@ body[data-headfont="passion"] .neon__reflection {
   font-family: var(--font-sans);
   font-size: 11px; font-weight: 700;
   letter-spacing: .14em; text-transform: uppercase;
-  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 72%, var(--fg-soft));
+  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 58%, var(--fg));
   margin: 0 0 10px;
 }
 .post__text {
