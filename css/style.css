@@ -640,52 +640,56 @@ body[data-headfont="journal"]     #work-title { font-family: var(--font-serif); 
    -------------------------------------------------------------------------- */
 .neon {
   position: relative;
-  /* one source of truth for the heading's size: .section-title sets the same
-     value, and the handwritten artwork is sized from it */
+  /* kept for the parked handwritten artwork, which sizes itself from it */
   --title-size: clamp(30px, 5vw, 52px);
-  transition: margin-bottom 460ms var(--ease);
+  /* ONE transition declaration. A second one in this rule replaces the first
+     rather than adding to it — the same trap as the Passion block below. */
+  transition: height 460ms var(--ease),
+              margin-bottom 460ms var(--ease);
 }
 .neon__reflection { display: none; }
 
-/* ---- The handwritten "Portfolio" -------------------------------------------
-   Laid over the h2 rather than replacing it, so the heading stays real text
-   and the neon sign still has letters to light up on the Play tab. Sized in
-   em of the h2's own clamped font-size, so it tracks the heading at every
-   width. It is taller than the text box it covers and overflows top and
-   bottom — harmless, since it is out of flow, but the Work theme carries extra
-   margin below to keep the overflow off the toggle.
-   -------------------------------------------------------------------------- */
+/* The handwritten "Portfolio" artwork is parked with its markup in
+   index.html. Uncomment both to bring it back.
+
 .neon__hand {
   position: absolute;
-  /* centred without a transform, because .reveal owns transform on this
-     element and the two would fight. The height is twice --title-size, so
-     half of it is exactly --title-size. */
   left: 0; right: 0;
   margin-inline: auto;
   width: fit-content;
-  /* 1.4x the heading's font-size puts the word at roughly the width the typed
-     heading occupied. Declared once so the vertical centring below can halve
-     it without a transform — .reveal owns transform on this element. */
   --art-h: calc(var(--title-size) * 1.4);
   height: var(--art-h);
   top: calc(50% - var(--art-h) / 2);
   pointer-events: none;
 }
 .neon__hand img { display: block; height: 100%; width: auto; }
-/* The picture handles the scroll-in (via .reveal); the img inside handles the
-   theme, so the two never argue over opacity. */
 .neon__hand img {
   transition: opacity 240ms var(--ease), filter var(--theme-t) var(--ease);
 }
 body[data-headfont="passion"] .neon__hand img { opacity: 0; }
 body[data-theme="passion"] .neon__hand img { filter: brightness(0) invert(1); }
+*/
 
 /* the letters themselves are only wanted when they are the neon sign */
 #work-title .flip { transition: opacity 240ms var(--ease); }
 body[data-headfont="copywriting"] #work-title .flip { opacity: 0; }
 
 /* room for the artwork's overhang; the Play theme sets its own below */
-body[data-theme="copywriting"] .neon { margin-bottom: 42px; }
+/* ---- The heading row collapses on the Work tab ----------------------------
+   Nothing in it is visible there (the letters are hidden by the data-headfont
+   rule above), so the row goes to zero height and the toggle sits straight
+   under the brand logos. On Play it opens back up for the neon sign.
+   The height can't be `auto` at one end of a transition, so the open state is
+   stated as a multiple of the same font-size clamp the sign uses: line-height
+   1.1 plus .06em/.12em of padding is 1.28em. `overflow` stays visible, because
+   the glow spills well outside this box and clipping it is the rectangular
+   cut-off that took a while to get rid of.
+   -------------------------------------------------------------------------- */
+body[data-theme="copywriting"] .neon { height: 0; margin-bottom: 0; }
+body[data-theme="passion"]     .neon { height: calc(clamp(56px, 8.5vw, 112px) * 1.28); }
+/* with the row collapsed the h2 overhangs the toggle; it has nothing clickable
+   in it, so let presses fall through */
+#work-title { pointer-events: none; }
 
 /* ---- Geometry follows data-theme, appearance follows data-headfont ---------
    This split is what keeps the switch from jolting. Size and spacing must NOT
