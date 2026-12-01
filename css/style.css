@@ -300,6 +300,34 @@ body[data-theme="journal"] .texture { opacity: 1; }
   }
 }
 
+/* ---- Handwritten headline --------------------------------------------------
+   The h1 holds an image, not type, so the emboss above has nothing to clip to
+   and the font-size clamp has nothing to size. Both are switched off here; the
+   drop-shadow on .hero__title stays, because it traces the alpha of the strokes
+   and gives them the same slight lift off the page the type had.
+   -------------------------------------------------------------------------- */
+.hero__title--hand {
+  padding: 0;
+  margin: 0 auto clamp(22px, 2.8vw, 34px);
+  line-height: 0;                 /* no leading around a replaced element */
+  background-image: none;
+  -webkit-text-fill-color: currentColor;
+}
+.hero__hand {
+  display: block;
+  width: min(100%, 920px);
+  height: auto;
+  margin-inline: auto;
+  /* brightness(0) zeroes the colour channels and keeps the alpha; invert then
+     paints the strokes white. Straight invert(1) would turn the warm brown ink
+     into its photographic negative — a pale blue — instead of matching --fg. */
+  transition: filter var(--theme-t) var(--ease);
+}
+body[data-theme="passion"] .hero__hand { filter: brightness(0) invert(1); }
+/* keep this breakpoint in step with the media attribute on the <source> in
+   index.html — below it the artwork becomes the two-line version */
+@media (max-width: 640px) { .hero__hand { width: min(100%, 520px); } }
+
 .hero__title span { display: block; }
 .hero__title em {
   font-style: italic;

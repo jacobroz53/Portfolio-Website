@@ -50,9 +50,28 @@
 
   <!-- ============================== HERO ============================== -->
   <section class="hero" aria-labelledby="hero-title">
-    <!-- EDIT ME (or don't — it's doing a lot of work) -->
-    <h1 class="hero__title" id="hero-title">
-      <span class="reveal">I write and create stuff.</span>
+    <!-- The headline is Jacob's own handwriting, so it ships as artwork rather
+         than type. The alt text IS the heading as far as search and screen
+         readers are concerned — keep it identical to what the image says.
+         WebP first (half the weight), PNG for anything that can't read it. -->
+    <h1 class="hero__title hero__title--hand" id="hero-title">
+      <span class="reveal">
+        <picture>
+          <!-- Narrow screens get the phrase on two lines. One line at 11:1
+               shrinks to about 30px tall on a phone, which is no longer a
+               headline. The 640px here must match the breakpoint in
+               css/style.css. -->
+          <source media="(max-width: 640px)" type="image/webp"
+                  srcset="img/handwritten-headline-stacked.webp" width="875" height="348">
+          <source media="(max-width: 640px)"
+                  srcset="img/handwritten-headline-stacked.png" width="875" height="348">
+          <source type="image/webp"
+                  srcset="img/handwritten-headline.webp" width="1800" height="160">
+          <img class="hero__hand" src="img/handwritten-headline.png"
+               alt="I write and create stuff."
+               width="1800" height="160" fetchpriority="high" decoding="async">
+        </picture>
+      </span>
     </h1>
 
     <!-- Scrolls to the work section below the photo. A real #anchor, so it works
