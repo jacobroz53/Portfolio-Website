@@ -254,7 +254,7 @@ body[data-theme="journal"] .texture { opacity: 1; }
      so a tall min-height just pads slack above and below the centred content
      and leaves a hole before "Portfolio". Sized to sit a little above the
      natural content height, not well above it. */
-  min-height: min(50svh, 420px);
+  min-height: min(48svh, 385px);
   display: flex; flex-direction: column; justify-content: center; align-items: center;
   padding-top: clamp(36px, 7vh, 76px);
   padding-bottom: clamp(30px, 5vh, 56px);
@@ -663,8 +663,12 @@ body[data-headfont="journal"]     #work-title { font-family: var(--font-serif); 
   left: 0; right: 0;
   margin-inline: auto;
   width: fit-content;
-  height: calc(var(--title-size) * 2);
-  top: calc(50% - var(--title-size));
+  /* 1.4x the heading's font-size puts the word at roughly the width the typed
+     heading occupied. Declared once so the vertical centring below can halve
+     it without a transform — .reveal owns transform on this element. */
+  --art-h: calc(var(--title-size) * 1.4);
+  height: var(--art-h);
+  top: calc(50% - var(--art-h) / 2);
   pointer-events: none;
 }
 .neon__hand img { display: block; height: 100%; width: auto; }
@@ -681,7 +685,7 @@ body[data-theme="passion"] .neon__hand img { filter: brightness(0) invert(1); }
 body[data-headfont="copywriting"] #work-title .flip { opacity: 0; }
 
 /* room for the artwork's overhang; the Play theme sets its own below */
-body[data-theme="copywriting"] .neon { margin-bottom: 58px; }
+body[data-theme="copywriting"] .neon { margin-bottom: 42px; }
 
 /* ---- Geometry follows data-theme, appearance follows data-headfont ---------
    This split is what keeps the switch from jolting. Size and spacing must NOT
