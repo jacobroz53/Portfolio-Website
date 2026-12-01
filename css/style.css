@@ -1391,6 +1391,22 @@ body[data-theme="passion"] .logos__cell {
   width: 100%; height: auto;
   background: #fff;            /* the shots are cut out on white */
 }
+/* Two angles of the same frame, each taking half the card. Below the
+   breakpoint a half-width shot is too small to read the detail the copy
+   is pointing at — the butterfly, the lettering — so they stack instead. */
+.product__shots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  /* the divider is the 1px gap with the grid's own colour showing through,
+     not a border on the second image — a border would make that column a
+     pixel narrower and leave the two shots sitting at different heights */
+  gap: 1px;
+  background: rgba(0, 0, 0, .07);
+}
+.product__shots .product__shot { background: #fff; }
+@media (max-width: 620px) {
+  .product__shots { grid-template-columns: 1fr; }
+}
 .product__copy { padding: clamp(16px, 2.2vw, 22px); }
 .product__name {
   font-family: var(--font-sans);

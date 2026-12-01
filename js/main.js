@@ -177,14 +177,21 @@
       } else if (block && block.product) {
         var pr = block.product;
         var pcard = el('div', 'product');
-        if (pr.image) {
-          var pi = document.createElement('img');
-          pi.className = 'product__shot';
-          pi.src = pr.image;
-          pi.alt = pr.alt || '';
-          pi.loading = 'lazy';
-          pi.decoding = 'async';
-          pcard.appendChild(pi);
+        /* `image` is one shot across the whole card. `images` is a list — two
+           angles of the same frame, which the CSS splits down the middle. */
+        var shots = pr.images || (pr.image ? [{ src: pr.image, alt: pr.alt }] : []);
+        if (shots.length) {
+          var shotbox = shots.length > 1 ? el('div', 'product__shots') : pcard;
+          shots.forEach(function (sh) {
+            var pi = document.createElement('img');
+            pi.className = 'product__shot';
+            pi.src = sh.src;
+            pi.alt = sh.alt || '';
+            pi.loading = 'lazy';
+            pi.decoding = 'async';
+            shotbox.appendChild(pi);
+          });
+          if (shotbox !== pcard) { pcard.appendChild(shotbox); }
         }
         var pbody = el('div', 'product__copy');
         pbody.appendChild(el('h4', 'product__name', pr.name || ''));

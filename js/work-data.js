@@ -661,15 +661,19 @@ const WORK_DATA = {
 
         { product: {
           name: 'Disney Princess Inspired Pink Cat Eye Kids Sunglasses',
-          image: 'img/fgx-products/disney-princess.jpg',
-          alt: 'Pink cat-eye kids’ sunglasses with Disney Princess artwork and rhinestone accents across the frame and temple',
+          images: [
+            { src: 'img/fgx-products/disney-princess.jpg',   alt: 'Pink cat-eye kids’ sunglasses with Disney Princess artwork and rhinestone accents across the frame and temple' },
+            { src: 'img/fgx-products/disney-princess-2.jpg', alt: 'The same frame from a second angle.' }
+          ],
           text: 'Every princess needs the perfect pair of shades, and these Disney Princess Inspired Pink Cat Eye Kids Sunglasses feature beloved Disney Princesses ready for adventure! Rhinestone accents twinkle around the frame while scratch and impact resistant lenses and 100% UVA-UVB lens protection from the sun’s harmful rays keep the magic and fun going all day long.'
         } },
 
         { product: {
           name: 'Sofia Vergara® x Foster Grant® Elena Tortoise Cat Eye Women’s Sunglasses',
-          image: 'img/fgx-products/sofia-elena.jpg',
-          alt: 'Tortoise cat-eye sunglasses with gold metal temple accents and smoke grey lenses',
+          images: [
+            { src: 'img/fgx-products/sofia-elena.jpg',   alt: 'Tortoise cat-eye sunglasses with gold metal temple accents and smoke grey lenses' },
+            { src: 'img/fgx-products/sofia-elena-2.jpg', alt: 'The same frame from a second angle.' }
+          ],
           text: [
             'Sultry and sophisticated, the Sofia Vergara® x Foster Grant® Elena Tortoise Cat Eye Women’s Sunglasses sweep a rich tortoise cat eye frame into gleaming gold metal temple accents worthy of Sofia’s own collection.',
             'Scratch and impact resistant lenses offer 100% UVA-UVB lens protection from the sun’s harmful rays.',
@@ -679,8 +683,10 @@ const WORK_DATA = {
 
         { product: {
           name: 'Love Island x Foster Grant® Brown Cat Eye Women’s Sunglasses',
-          image: 'img/fgx-products/love-island.jpg',
-          alt: 'Translucent brown cat-eye sunglasses with gold stud accents and smoke lenses',
+          images: [
+            { src: 'img/fgx-products/love-island.jpg',   alt: 'Translucent brown cat-eye sunglasses with gold stud accents and smoke lenses' },
+            { src: 'img/fgx-products/love-island-2.jpg', alt: 'The same frame from a second angle.' }
+          ],
           text: [
             'Walk-in-the-Villa ready. Main-character entrance, guaranteed. The Love Island x Foster Grant® Brown Cat Eye Women’s Sunglasses feature a sharp cat-eye frame in translucent brown with gold stud accents, plus scratch and impact resistant lenses made for every head-turn by the pool.',
             'The smoke lenses keep your side-eye on the down-low. They also provide 100% UVA-UVB lens protection from the sun’s harmful rays. Looks good on the loungers and even better on camera, courtesy of Foster Grant®.'
@@ -689,8 +695,10 @@ const WORK_DATA = {
 
         { product: {
           name: 'Wicked Ozmopolitan',
-          image: 'img/fgx-products/wicked-ozmopolitan.jpg',
-          alt: 'Gold oval sunglasses with rose-coloured lenses and scroll detailing on the temple',
+          images: [
+            { src: 'img/fgx-products/wicked-ozmopolitan.jpg',   alt: 'Gold oval sunglasses with rose-coloured lenses and scroll detailing on the temple' },
+            { src: 'img/fgx-products/wicked-ozmopolitan-2.jpg', alt: 'The same frame from a second angle.' }
+          ],
           text: [
             'Does someone need a makeover? Let Glinda take over with these chic gold, oval sunnies inspired by the movie Wicked! Featuring rose-colored lenses and signature Glinda details like a custom vented butterfly pattern and textured scroll detailing on the temples…watch out, you might end up on the cover of Ozmopolitan!',
             'Each fantabulous pair includes a pink glitter, spring closure case with built-in cleaning cloth and ships in a lux Glinda-inspired box featuring her signature pink dress pattern, iconic pink color and gold foil logo. Perfect for gifting your favorite Ozian…or yourself!',
@@ -700,8 +708,10 @@ const WORK_DATA = {
 
         { product: {
           name: 'Foster Grant® IRONMAN® Stamina Black Wrap Unisex Sunglasses',
-          image: 'img/fgx-products/ironman-stamina.jpg',
-          alt: 'Matte black full-rim wrap sunglasses with a red mirrored lens',
+          images: [
+            { src: 'img/fgx-products/ironman-stamina.jpg',   alt: 'Matte black full-rim wrap sunglasses with a red mirrored lens' },
+            { src: 'img/fgx-products/ironman-stamina-2.jpg', alt: 'The same frame from a second angle.' }
+          ],
           text: [
             'Built for the long haul, these Foster Grant® IRONMAN® Stamina Black Wrap Unisex Sunglasses set scratch and impact resistant lenses into a full-rim matte black wrap frame with a secure, streamlined fit for training miles and race day alike.',
             'The red mirror coating reduces direct glare, and 100% UVA-UVB lens protection from the sun’s harmful rays keeps you moving forward no matter the distance.'
@@ -710,8 +720,10 @@ const WORK_DATA = {
 
         { product: {
           name: 'Panama Jack® x Foster Grant® Blue Shield Unisex Sunglasses',
-          image: 'img/fgx-products/panama-jack.jpg',
-          alt: 'Semi-rimless matte blue shield sunglasses with a pink mirrored lens and bright pink temple tips',
+          images: [
+            { src: 'img/fgx-products/panama-jack.jpg',   alt: 'Semi-rimless matte blue shield sunglasses with a pink mirrored lens and bright pink temple tips' },
+            { src: 'img/fgx-products/panama-jack-2.jpg', alt: 'The same frame from a second angle.' }
+          ],
           text: [
             'Sunrise to sunset, be ready for whatever the day brings. These Panama Jack® x Foster Grant® Blue Shield Unisex Sunglasses combine a semi-rimless matte blue frame with scratch and impact resistant lenses. The temples fade into a bright pink tip for an extra pop of color.',
             'The pink mirror lenses reduce direct glare, so you can stay focused on the fun. They also provide 100% UVA-UVB lens protection from the sun’s harmful rays. Panama Jack® x Foster Grant® style made for chasing that endless summer feeling.'
@@ -730,8 +742,10 @@ const WORK_DATA = {
 
         { product: {
           name: 'Nine West Rhea Plum Cat-Eye Women’s Sunglasses',
-          image: 'img/fgx-products/nine-west-rhea.jpg',
-          alt: 'Plum cat-eye sunglasses with a translucent blush temple and smoke gradient lenses',
+          images: [
+            { src: 'img/fgx-products/nine-west-rhea.jpg',   alt: 'Plum cat-eye sunglasses with a translucent blush temple and smoke gradient lenses' },
+            { src: 'img/fgx-products/nine-west-rhea-2.jpg', alt: 'The same frame from a second angle.' }
+          ],
           text: [
             'Downtown-chic with a feminine edge, these Nine West Rhea Plum Cat-Eye Women’s Sunglasses set scratch and impact resistant lenses into a full-rim plum cat-eye frame with a translucent blush undertone at the temples.',
             'Smoke gradient lenses lend a refined finish, offering 100% UVA-UVB lens protection from the sun’s harmful rays: an elevated cat-eye silhouette for the woman who dresses with intention.'
@@ -740,8 +754,10 @@ const WORK_DATA = {
 
         { product: {
           name: 'True Religion Camila Iconic Touch Black Shield Women’s Sunglasses',
-          image: 'img/fgx-products/true-religion-camila.jpg',
-          alt: 'Black shield sunglasses with wide temples stamped in gothic “True” lettering',
+          images: [
+            { src: 'img/fgx-products/true-religion-camila.jpg',   alt: 'Black shield sunglasses with wide temples stamped in gothic “True” lettering' },
+            { src: 'img/fgx-products/true-religion-camila-2.jpg', alt: 'The same frame from a second angle.' }
+          ],
           text: [
             'The True Religion Camila Iconic Touch Black Shield Women’s Sunglasses turn up the attitude with a sleek black shield frame and wide temples stamped with gothic “True” lettering. A straight pull from our streetwear roots.',
             'Scratch and impact resistant lenses come backed by 100% UVA-UVB lens protection from the sun’s harmful rays.',
@@ -751,15 +767,19 @@ const WORK_DATA = {
 
         { product: {
           name: 'Celebrity Pink The Dazzle Heart Sunglasses',
-          image: 'img/fgx-products/celebrity-pink-dazzle.jpg',
-          alt: 'Rimless shield sunglasses with rose-tinted lenses and a crystal double-heart charm at the temple',
+          images: [
+            { src: 'img/fgx-products/celebrity-pink-dazzle.jpg',   alt: 'Rimless shield sunglasses with rose-tinted lenses and a crystal double-heart charm at the temple' },
+            { src: 'img/fgx-products/celebrity-pink-dazzle-2.jpg', alt: 'The same frame from a second angle.' }
+          ],
           text: 'Shiny, sweet, and very Y2K, the Celebrity Pink Women’s The Dazzle Sunglasses feature scratch and impact resistant lenses in a rimless shield frame with a silver finish and a crystal double-heart charm, effortlessly rounding out any look. 100% UVA-UVB lens protection from the sun’s harmful rays keeps you covered.'
         } },
 
         { product: {
           name: 'Wrangler Break Trail Black Wraparound Polarized Unisex Sunglasses',
-          image: 'img/fgx-products/wrangler-break-trail.jpg',
-          alt: 'Matte black wraparound polarized sunglasses with a low-profile bridge',
+          images: [
+            { src: 'img/fgx-products/wrangler-break-trail.jpg',   alt: 'Matte black wraparound polarized sunglasses with a low-profile bridge' },
+            { src: 'img/fgx-products/wrangler-break-trail-2.jpg', alt: 'The same frame from a second angle.' }
+          ],
           text: [
             'Wrangler Break Trail Black Wraparound Polarized Unisex Sunglasses carry a rugged, nature-inspired look with a matte black frame and wraparound profile built for wide-open country.',
             'Scratch and impact resistant lenses reduce glare whether you’re tracking morning fog over the foothills or midday sun on the range, backed by 100% UVA-UVB lens protection from the sun’s harmful rays.',
@@ -769,8 +789,10 @@ const WORK_DATA = {
 
         { product: {
           name: 'Rawlings Walk-Off Pink Shield Youth Baseball and Softball Sunglasses',
-          image: 'img/fgx-products/rawlings-walk-off.jpg',
-          alt: 'Hot pink semi-rimless youth shield sunglasses with a purple mirrored lens',
+          images: [
+            { src: 'img/fgx-products/rawlings-walk-off.jpg',   alt: 'Hot pink semi-rimless youth shield sunglasses with a purple mirrored lens' },
+            { src: 'img/fgx-products/rawlings-walk-off-2.jpg', alt: 'The same frame from a second angle.' }
+          ],
           text: [
             'Bring the energy from the dugout to the diamond. The Rawlings Walk-Off Pink Shield Youth Baseball and Softball Sunglasses feature a hot pink semi-rimless frame, rubber nose pads, and a one-piece shield lens that’s scratch and impact resistant.',
             'The purple mirror coating makes the lens reflective and reduces direct glare. It also delivers 100% UVA-UVB lens protection from the sun’s harmful rays. Youth softball and baseball sunglasses for players who love the game.'
@@ -779,8 +801,10 @@ const WORK_DATA = {
 
         { product: {
           name: 'Easton Jet Green Shield Baseball and Softball Sunglasses',
-          image: 'img/fgx-products/easton-jet.jpg',
-          alt: 'Neon green semi-rimless shield sunglasses with an orange mirrored lens and blue and pink accents',
+          images: [
+            { src: 'img/fgx-products/easton-jet.jpg',   alt: 'Neon green semi-rimless shield sunglasses with an orange mirrored lens and blue and pink accents' },
+            { src: 'img/fgx-products/easton-jet-2.jpg', alt: 'The same frame from a second angle.' }
+          ],
           text: [
             'Built to bring the heat, these Easton Jet Green Shield Baseball and Softball Sunglasses feature scratch and impact resistant lenses in a semi-rimless neon green shield frame with pops of blue and pink at the brow and temples.',
             'The orange mirror coating reduces direct glare, and 100% UVA-UVB lens protection from the sun’s harmful rays keeps your eyes on the ball: high-energy sunglasses for baseball and softball.',
@@ -790,8 +814,10 @@ const WORK_DATA = {
 
         { product: {
           name: 'Foster Grant® Active Blade Pickleball Sunglasses',
-          image: 'img/fgx-products/fg-active-blade.jpg',
-          alt: 'Black semi-rimless blade sunglasses with a pink pickleball court tint',
+          images: [
+            { src: 'img/fgx-products/fg-active-blade.jpg',   alt: 'Black semi-rimless blade sunglasses with a pink pickleball court tint' },
+            { src: 'img/fgx-products/fg-active-blade-2.jpg', alt: 'The same frame from a second angle.' }
+          ],
           text: [
             'Own the kitchen line in the Foster Grant® Active Blade Sunglasses, featuring scratch and impact resistant lenses in a semi-rimless blade frame that curves with the face for a locked-in fit.',
             'These pickleball sunglasses feature a specialty tint that mutes the background court colors to make the ball more visible. Pink lenses will mute a green court. Yellow lenses will mute a blue court.',
