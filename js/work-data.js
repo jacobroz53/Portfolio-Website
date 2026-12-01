@@ -1170,7 +1170,8 @@ const WORK_DATA = {
    SECTION INTRO COPY — the line under the toggle. Edit freely.
    ============================================================================= */
 const WORK_COPY = {
-  copywriting: 'Client work, campaigns, and copy systems. Written to sound like a person and still survive a brand review.',
+  /* Empty hides the line entirely — put a sentence back here and it returns. */
+  copywriting: '',
   passion: 'The things nobody assigned me. Built after hours, mostly out of curiosity and mild stubbornness.',
   journal: 'Longer thoughts, loosely edited. Written for the pleasure of the sentence rather than the click.'
 };

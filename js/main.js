@@ -624,8 +624,12 @@
     document.body.setAttribute('data-theme', key);
     if (themeMeta && THEME_COLORS[key]) { themeMeta.setAttribute('content', THEME_COLORS[key]); }
 
-    if (introEl && typeof WORK_COPY !== 'undefined' && WORK_COPY[key]) {
-      introEl.textContent = WORK_COPY[key];
+    if (introEl && typeof WORK_COPY !== 'undefined') {
+      /* An empty string is a real value here, not "leave it alone": a tab with
+         no intro line hides the paragraph rather than keeping the last one. */
+      var intro = WORK_COPY[key] || '';
+      introEl.textContent = intro;
+      introEl.hidden = !intro;
     }
 
     movePill(btn);
@@ -867,7 +871,10 @@
   /* Default state: Copywriting */
   var initialTab = tabs.filter(function (t) { return t.getAttribute('aria-selected') === 'true'; })[0] || tabs[0];
   if (initialTab) {
-    if (introEl && typeof WORK_COPY !== 'undefined') { introEl.textContent = WORK_COPY[initialTab.dataset.themeKey] || ''; }
+    if (introEl && typeof WORK_COPY !== 'undefined') {
+      introEl.textContent = WORK_COPY[initialTab.dataset.themeKey] || '';
+      introEl.hidden = !introEl.textContent;
+    }
     /* No transition on the very first pill placement */
     var prev = pill ? pill.style.transition : '';
     if (pill) { pill.style.transition = 'none'; }
