@@ -254,7 +254,11 @@ body[data-theme="journal"] .texture { opacity: 1; }
      so a tall min-height just pads slack above and below the centred content
      and leaves a hole before "Portfolio". Sized to sit a little above the
      natural content height, not well above it. */
-  min-height: min(48svh, 385px);
+  /* Kept just below the hero's natural content height at every width, so the
+     flex centring has no slack to distribute. It used to leave 14px at 1440
+     and 26px at 1024, which landed below the logos and made the gap under the
+     strip uneven with the one above it as the window changed. */
+  min-height: min(42svh, 340px);
   display: flex; flex-direction: column; justify-content: center; align-items: center;
   padding-top: clamp(36px, 7vh, 76px);
   padding-bottom: clamp(30px, 5vh, 56px);
@@ -526,16 +530,18 @@ body[data-theme="passion"] .hero__logos img { filter: invert(1); opacity: .7; }
 }
 
 /* ---------- 8. Work + segmented toggle ---------- */
-/* The top padding's floor is high because 4vw collapses on a phone, which
-   left the gap above "Portfolio" tighter than the one inside the hero. */
-.work { padding-block: clamp(44px, 4vw, 50px) clamp(50px, 9vw, 110px); }
+/* This top padding, the hero's bottom padding and the pill's own margin-top
+   all stack into the one visible gap between the brand logos and the toggle.
+   Measured against the gap above the logos (headline ink to logo ink) so the
+   strip sits evenly between the two, rather than set by eye. */
+.work { padding-block: clamp(16px, 2.9vw, 36px) clamp(50px, 9vw, 110px); }
 .work__head { margin-bottom: clamp(28px, 4vw, 48px); }
 
 .segmented {
   position: relative;
   display: grid; grid-template-columns: repeat(2, 1fr);   /* 3 when Journal is back */
   gap: 4px; padding: 5px;
-  margin: 26px auto 22px;
+  margin: 18px auto 22px;
   width: min(100%, 460px);
   border-radius: 999px;
   background: var(--bg-sunk);
@@ -573,7 +579,7 @@ body[data-theme="passion"] .hero__logos img { filter: invert(1); opacity: .7; }
    Opacity stands in for the colour change the text labels used. */
 .segmented__btn img {
   display: block;
-  height: clamp(22px, 2.3vw, 28px);
+  height: clamp(27px, 2.9vw, 36px);
   width: auto;
   margin-inline: auto;
   opacity: .42;
