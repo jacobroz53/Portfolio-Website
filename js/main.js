@@ -188,7 +188,11 @@
         }
         var pbody = el('div', 'product__copy');
         pbody.appendChild(el('h4', 'product__name', pr.name || ''));
-        pbody.appendChild(el('p', 'product__text', pr.text || ''));
+        /* `text` is a string, or an array when the real product page ran to
+           more than one paragraph. Spacing between them lives in the CSS. */
+        (Array.isArray(pr.text) ? pr.text : [pr.text || '']).forEach(function (t) {
+          pbody.appendChild(el('p', 'product__text', t));
+        });
         pcard.appendChild(pbody);
         container.appendChild(pcard);
       } else if (block && block.caption) {

@@ -337,6 +337,57 @@ body[data-theme="journal"] .texture { opacity: 1; }
 .btn--ghost { background: transparent; color: var(--fg); border-color: var(--line-firm); }
 .btn--ghost:hover { background: color-mix(in srgb, var(--fg) 7%, transparent); opacity: 1; }
 
+/* ---- Hero brand strip -----------------------------------------------------
+   Social proof directly under the CTA. Uniform height rather than uniform
+   width, which is how a logo row stays visually even across marks that range
+   from square to 6:1.
+   -------------------------------------------------------------------------- */
+.hero__brands {
+  /* spacing is measured from the headline now that the CTA between them is
+     commented out in index.html; restore ~34px if the button comes back */
+  margin-top: clamp(38px, 6.5vh, 70px);
+  width: 100%;
+}
+.hero__brands-title {
+  font-size: clamp(15px, 1.5vw, 18px);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--fg);
+  margin: 0 0 clamp(18px, 2.2vw, 26px);
+  transition: color var(--theme-t) var(--ease);
+}
+.hero__logos {
+  --logo-h: clamp(22px, 3.1vw, 42px);
+  list-style: none; margin: 0; padding: 0;
+  width: 100%;
+  display: flex; flex-wrap: wrap;
+  align-items: center;
+  /* spread across the full width of the hero rather than clustering centrally */
+  justify-content: space-between;
+  gap: clamp(16px, 2vw, 30px);
+}
+.hero__logos li { display: flex; align-items: center; }
+.hero__logos img {
+  /* --s is set per logo in index.html: optical sizing, because a square mark
+     and a 6:1 wordmark do not read as equal weight at the same height */
+  height: calc(var(--logo-h) * var(--s, 1));
+  width: auto;
+  max-width: clamp(110px, 15vw, 210px);
+  object-fit: contain;
+  display: block;
+  opacity: .62;
+  transition: opacity 260ms var(--ease), filter var(--theme-t) var(--ease);
+}
+.hero__logos img:hover { opacity: 1; }
+
+/* the marks are black, so they'd disappear on the dark theme */
+body[data-theme="passion"] .hero__logos img { filter: invert(1); opacity: .7; }
+
+/* space-between leaves ugly holes once rows wrap unevenly, so centre instead */
+@media (max-width: 900px) {
+  .hero__logos { justify-content: center; gap: clamp(16px, 4vw, 30px); }
+}
+
 .hero__scroll {
   margin-top: clamp(30px, 6vh, 64px);
   display: flex; align-items: center; justify-content: center; gap: 12px;
@@ -1174,16 +1225,21 @@ body[data-headfont="passion"] .neon__reflection {
   gap: 10px;
 }
 .logos__cell {
-  --pad: clamp(11px, 1.5vw, 17px);
+  --pad: clamp(10px, 1.4vw, 16px);
   position: relative;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: calc(var(--radius) - 6px);
   aspect-ratio: 5 / 3;
-  overflow: hidden;
-  transition: border-color 260ms var(--ease), transform 260ms var(--ease-out);
+  border-radius: calc(var(--radius) - 6px);
+  transition: transform 260ms var(--ease-out), background-color var(--theme-t) var(--ease);
 }
-.logos__cell:hover { border-color: var(--line-firm); transform: translateY(-2px); }
+.logos__cell:hover { transform: translateY(-2px); }
+
+/* The marks are black or near-black, so on a dark theme they would vanish into
+   the window. Light themes get them floating on the page colour as intended;
+   dark themes get a soft plate so the artwork stays legible. */
+body[data-theme="passion"] .logos__cell {
+  background: #f4f1ea;
+  --pad: clamp(12px, 1.6vw, 18px);
+}
 .logos__img {
   /* Absolutely positioned against all four sides, so the box is fully
      determined by the insets. Percentage heights do NOT resolve reliably
@@ -1348,6 +1404,8 @@ body[data-headfont="passion"] .neon__reflection {
   margin: 0;
   color: var(--fg-soft);
 }
+/* a product whose live page ran to several paragraphs keeps its breaks */
+.product__text + .product__text { margin-top: .85em; }
 
 /* ---- Writing-sample card inside the detail window -------------------------
    Used by { caption: {...} } blocks in js/work-data.js. Sits a shade darker
