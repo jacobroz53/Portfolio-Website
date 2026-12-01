@@ -726,14 +726,39 @@ body[data-headfont="passion"] .neon__reflection {
 .panel:focus-visible { outline-offset: 8px; }
 
 /* ---------- 9. Tiles ---------- */
+/* Six tracks, each tile spanning two. The extra tracks exist so a last row
+   that doesn't fill the width can start on a half-column and sit centred —
+   `justify-content` can't do it, because 1fr columns already fill the row. */
 .tiles {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  grid-template-columns: repeat(6, 1fr);
   gap: clamp(14px, 1.8vw, 22px);
-  align-items: stretch; justify-items: center; justify-content: center;
+  align-items: stretch; justify-items: center;
 }
 /* keeps a 1- or 2-tile grid from stretching into a billboard */
-.tiles .tile3d { max-width: 560px; width: 100%; }
+.tiles > .tile3d { grid-column: span 2; max-width: 560px; width: 100%; }
+
+/* Three per row. A trailing row of two starts one track in; a trailing row of
+   one starts two in. Both selectors need the tile to be first in its row
+   (3n+1), so a full last row is left alone. */
+.tiles > .tile3d:nth-child(3n+1):nth-last-child(2) { grid-column: 2 / span 2; }
+.tiles > .tile3d:nth-child(3n+1):last-child        { grid-column: 3 / span 2; }
+
+@media (max-width: 920px) {
+  /* two per row: four tracks, and an odd tile alone on the last row centres */
+  .tiles { grid-template-columns: repeat(4, 1fr); }
+  .tiles > .tile3d:nth-child(3n+1):nth-last-child(2),
+  .tiles > .tile3d:nth-child(3n+1):last-child { grid-column: span 2; }
+  .tiles > .tile3d:nth-child(2n+1):last-child { grid-column: 2 / span 2; }
+}
+@media (max-width: 620px) {
+  .tiles { grid-template-columns: 1fr; }
+  /* one per row: every tile is a full row, whatever the rules above said */
+  .tiles > .tile3d,
+  .tiles > .tile3d:nth-child(3n+1):nth-last-child(2),
+  .tiles > .tile3d:nth-child(3n+1):last-child,
+  .tiles > .tile3d:nth-child(2n+1):last-child { grid-column: 1 / -1; }
+}
 
 /* ---- 3D tilt ---------------------------------------------------------------
    Ported from the Aceternity 3D card. The wrapper supplies the perspective, the

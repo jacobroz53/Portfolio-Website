@@ -62,7 +62,6 @@ const WORK_DATA = {
 
   /* ===================== TAB 1 — COPYWRITING (default) ===================== */
   copywriting: [
-
     /* ---- REAL PROJECT: Foster Grant Collegiate social captions ----
        Caption blocks below use { caption: {...} } — see the template at the top
        of this file. To add more, copy any one of them. ---- */
@@ -408,189 +407,6 @@ const WORK_DATA = {
       ],
       excerpt: null,
       link: null
-    },
-
-    /* ---- REAL PROJECT: Readers.com holiday period ---- */
-    {
-      id: 'readers-holiday',
-      eyebrow: 'Readers.com',
-      title: 'Black Friday to Cyber Monday',
-      summary: 'On-site copy for the holiday run — the homepage hero, the email-capture pop-up, and the nudge sitting next to the Add to Cart button.',
-      footnote: '3 moments · 7 placements',
-      placeholder: false,
-
-      media: {
-        image: 'img/rea/tile.jpg',
-        alt: 'Readers.com Black Friday Early Access homepage hero'
-      },
-      hero: {
-        image: 'img/rea/hero.jpg',
-        alt: 'Readers.com Black Friday Early Access hero: “Subscribe for bigger savings!”'
-      },
-      accent: '#36483c',
-
-      tags: ['Ecommerce', 'Conversion', 'Seasonal', 'On-site'],
-      meta: [
-        { label: 'Client', value: 'Readers.com' },
-        { label: 'Role', value: 'Copywriter' },
-        { label: 'Run', value: 'Early Access → BF → Cyber' },
-        { label: 'Surfaces', value: 'Hero · Pop-up · PDP' }
-      ],
-
-      body: [
-        'Readers.com runs the same promotional window every retailer runs. The copy problem is that by the end of it, a shopper has been told to save money four separate times.',
-
-        { heading: 'The problem' },
-        'The discount stops being news almost immediately. Thirty percent off is on the banner, the hero, the product page and the pop-up — so by Cyber Monday the number isn’t persuading anyone. What has to change each time is not the offer but the reason to act on it now.',
-
-        { heading: 'The approach' },
-        'Each moment got its own verb. Early Access is about what you don’t have yet, so the word is unlock — you trade an email for a bigger discount, and the lock imagery earns its place. Black Friday is about what you do have, so the word flips to lock in: the price is yours and the risk is losing it. By Cyber Monday a fourth discount message would read as noise, so that one changes the offer instead of the size — a free gift at checkout rather than a bigger number.',
-
-        { heading: 'Homepage' },
-
-        { asset: {
-          image: 'img/rea/hero.jpg',
-          alt: 'Readers.com homepage hero reading “Subscribe for bigger savings!” with a countdown',
-          label: 'Early Access · hero',
-          note: 'Thirty percent off is already live site-wide, so the hero can’t lead with it — every visitor has that. It leads with the thing they don’t have: a bigger discount, behind an email address. The countdown carries the urgency so the sentence doesn’t have to.'
-        } },
-
-        { asset: {
-          image: 'img/rea/hero-mobile.jpg',
-          alt: 'The same Readers.com hero on a phone',
-          label: 'Early Access · hero, mobile',
-          split: true,
-          note: 'Same message with roughly a third of the room. The supporting line goes and the headline carries it alone.'
-        } },
-
-        { asset: {
-          image: 'img/rea/popup.jpg',
-          alt: 'Readers.com email capture pop-up reading “Want more than 30% off?”',
-          label: 'Early Access · email capture',
-          note: 'The same promise restated as a question. “Want more than 30% off?” has only one available answer, which is the point — the form directly beneath it is where you give it.'
-        } },
-
-        { heading: 'Product page' },
-        'The nudge sits directly above the Add to Cart button — the last thing read before a decision. Three versions ran across the window, one per moment.',
-
-        { asset: {
-          image: 'img/rea/pdp-bfea.jpg',
-          alt: 'Product page nudge reading “Save Money on this Purchase”',
-          label: 'Early Access · product page',
-          split: true, arrow: true,
-          note: '“Before you check out” places the line in time: there is still something to gain, and this is the last moment to gain it.'
-        } },
-
-        { asset: {
-          image: 'img/rea/pdp-bf.jpg',
-          alt: 'Product page nudge reading “Black Friday Is Here”',
-          label: 'Black Friday · product page',
-          split: true, arrow: true, flip: true,
-          note: 'Early Access said unlock. This says lock in. Same metaphor, opposite direction — the shopper now holds the price, so the motivation switches from gaining to not losing.'
-        } },
-
-        { asset: {
-          image: 'img/rea/pdp-cyber.jpg',
-          alt: 'Product page nudge reading “Cyber Monday Savings”',
-          label: 'Cyber Monday · product page',
-          split: true, arrow: true,
-          note: 'Fourth discount message in a week. Rather than shout a bigger number, this one adds something that isn’t a discount at all — a free gift at checkout.'
-        } },
-
-        { asset: {
-          image: 'img/rea/pdp-bf-mobile.jpg',
-          alt: 'The Black Friday product page nudge on a phone',
-          label: 'Black Friday · product page, mobile',
-          split: true, arrow: true, flip: true,
-          note: 'On a phone the nudge and the Add to Cart button are finally adjacent, which is the arrangement the copy was written for.'
-        } }
-      ],
-      excerpt: null,
-      link: null
-    },
-
-    /* ---- REAL PROJECT: New Design High School homepage ---- */
-    {
-      id: 'new-design-high',
-      eyebrow: 'New Design High School',
-      title: 'Design the New World',
-      summary: 'Homepage copy and concept for an NYC public high school that has to win students in a city where teenagers rank their own schools.',
-      footnote: 'Live site · NYC',
-      placeholder: false,
-
-      media: {
-        image: 'img/ndhs/tile.jpg',
-        alt: 'New Design High School homepage hero reading “Design the New World”'
-      },
-      hero: {
-        image: 'img/ndhs/hero.jpg',
-        alt: 'The New Design High School homepage'
-      },
-      accent: '#2c98d4',
-
-      tags: ['Website', 'Education', 'Brand voice', 'Concept'],
-      meta: [
-        { label: 'Client', value: 'New Design High School' },
-        { label: 'Role', value: 'Copy & concept, in collaboration' },
-        { label: 'Scope', value: 'Homepage — hero and below' },
-        { label: 'Status', value: 'Live' }
-      ],
-
-      body: [
-        'New Design High is a New York City public school on the Lower East Side. In NYC, students rank the high schools they want, which means a school website is not a brochure — it is a pitch, read by a thirteen-year-old and the adult sitting next to them.',
-
-        { heading: 'What was mine' },
-        'The homepage was a collaboration, so rather than claim the page, here is the split. The body paragraph in the “Learning by doing” section is mine start to finish. About half the supporting sentence under the hero is mine. On the headline I was a sounding board rather than the author — though several of the routes on the table were mine. The statistics band was my suggestion but not my words.',
-
-        { heading: 'The problem' },
-        'Most school websites describe the institution: founded in, located at, committed to. None of that answers the question a student is actually asking, which is what will I become if I go here.',
-
-        { heading: 'The hero' },
-
-        { asset: {
-          image: 'img/ndhs/hero.jpg',
-          alt: 'New Design High homepage hero: “Design the New World”',
-          label: 'Homepage hero · sounding board + half the subtext',
-          note: 'The headline came out of back-and-forth I was part of rather than something I wrote. What makes it work is that it is addressed to the reader — “Design the New World” is a thing they would be doing, not a claim the school makes about itself. Roughly half the sentence underneath it is mine.'
-        } },
-
-        { routes: {
-          label: 'Alternate Headlines I Pitched',
-          items: [
-            'UNCONVENTIONAL\nby design.',
-            'Think Big. Think Design.',
-            'Lead and Change This World'
-          ],
-          note: 'None of these ran. “Design the New World” came out of the same conversation, and it won on the same logic all three were reaching for — put the student in the sentence and give them something to do.'
-        } },
-
-        { heading: 'Proof' },
-        'A school can claim anything. Numbers can be checked — but only if the reader knows what a good number looks like.',
-
-        { asset: {
-          image: 'img/ndhs/stats.jpg',
-          alt: 'Statistics band: 97% four-year graduation rate versus 81% citywide, and 98% positive responses on family–school trust versus 95% citywide',
-          label: 'Proof band · my suggestion, not my copy',
-          note: 'I did not write this section. Pairing each figure with the citywide number was what I pushed for: 97% on its own is a nice statistic, and 97% against 81% is an argument. The comparison does the persuading.'
-        } },
-
-        { heading: 'Learning by doing' },
-        'This is the part of the page that is entirely mine — the paragraph that has to explain, in one breath, what four years at this school actually involves.',
-
-        { quote: {
-          label: 'The paragraph, in full',
-          text: 'Students design and launch products, present their work to industry professionals, and build experiences that open doors, all before they’ve even graduated. Strong academics and hands-on learning go together, with student wellbeing built into every step, so kids grow at a pace that feels right for them.'
-        } },
-
-        { asset: {
-          image: 'img/ndhs/pillars.jpg',
-          alt: 'Section headed “Learning by doing. Designing what’s next.” with five pillars beneath it',
-          label: 'Section paragraph · mine. The five pillars · not all mine.',
-          note: 'Every clause in that paragraph lands on the student rather than the school: they design, they present, they graduate with work that opens doors. The five pillars underneath were written across the team and are not all my words.'
-        } }
-      ],
-      excerpt: null,
-      link: { label: 'See it live at newdesignhigh.com', href: 'https://www.newdesignhigh.com/' }
     },
 
     /* ---- REAL PROJECT: FGX brand portfolio ---- */
@@ -1093,6 +909,189 @@ const WORK_DATA = {
       ],
       excerpt: null,
       link: null
+    },
+
+    /* ---- REAL PROJECT: Readers.com holiday period ---- */
+    {
+      id: 'readers-holiday',
+      eyebrow: 'Readers.com',
+      title: 'Black Friday to Cyber Monday',
+      summary: 'On-site copy for the holiday run — the homepage hero, the email-capture pop-up, and the nudge sitting next to the Add to Cart button.',
+      footnote: '3 moments · 7 placements',
+      placeholder: false,
+
+      media: {
+        image: 'img/rea/tile.jpg',
+        alt: 'Readers.com Black Friday Early Access homepage hero'
+      },
+      hero: {
+        image: 'img/rea/hero.jpg',
+        alt: 'Readers.com Black Friday Early Access hero: “Subscribe for bigger savings!”'
+      },
+      accent: '#36483c',
+
+      tags: ['Ecommerce', 'Conversion', 'Seasonal', 'On-site'],
+      meta: [
+        { label: 'Client', value: 'Readers.com' },
+        { label: 'Role', value: 'Copywriter' },
+        { label: 'Run', value: 'Early Access → BF → Cyber' },
+        { label: 'Surfaces', value: 'Hero · Pop-up · PDP' }
+      ],
+
+      body: [
+        'Readers.com runs the same promotional window every retailer runs. The copy problem is that by the end of it, a shopper has been told to save money four separate times.',
+
+        { heading: 'The problem' },
+        'The discount stops being news almost immediately. Thirty percent off is on the banner, the hero, the product page and the pop-up — so by Cyber Monday the number isn’t persuading anyone. What has to change each time is not the offer but the reason to act on it now.',
+
+        { heading: 'The approach' },
+        'Each moment got its own verb. Early Access is about what you don’t have yet, so the word is unlock — you trade an email for a bigger discount, and the lock imagery earns its place. Black Friday is about what you do have, so the word flips to lock in: the price is yours and the risk is losing it. By Cyber Monday a fourth discount message would read as noise, so that one changes the offer instead of the size — a free gift at checkout rather than a bigger number.',
+
+        { heading: 'Homepage' },
+
+        { asset: {
+          image: 'img/rea/hero.jpg',
+          alt: 'Readers.com homepage hero reading “Subscribe for bigger savings!” with a countdown',
+          label: 'Early Access · hero',
+          note: 'Thirty percent off is already live site-wide, so the hero can’t lead with it — every visitor has that. It leads with the thing they don’t have: a bigger discount, behind an email address. The countdown carries the urgency so the sentence doesn’t have to.'
+        } },
+
+        { asset: {
+          image: 'img/rea/hero-mobile.jpg',
+          alt: 'The same Readers.com hero on a phone',
+          label: 'Early Access · hero, mobile',
+          split: true,
+          note: 'Same message with roughly a third of the room. The supporting line goes and the headline carries it alone.'
+        } },
+
+        { asset: {
+          image: 'img/rea/popup.jpg',
+          alt: 'Readers.com email capture pop-up reading “Want more than 30% off?”',
+          label: 'Early Access · email capture',
+          note: 'The same promise restated as a question. “Want more than 30% off?” has only one available answer, which is the point — the form directly beneath it is where you give it.'
+        } },
+
+        { heading: 'Product page' },
+        'The nudge sits directly above the Add to Cart button — the last thing read before a decision. Three versions ran across the window, one per moment.',
+
+        { asset: {
+          image: 'img/rea/pdp-bfea.jpg',
+          alt: 'Product page nudge reading “Save Money on this Purchase”',
+          label: 'Early Access · product page',
+          split: true, arrow: true,
+          note: '“Before you check out” places the line in time: there is still something to gain, and this is the last moment to gain it.'
+        } },
+
+        { asset: {
+          image: 'img/rea/pdp-bf.jpg',
+          alt: 'Product page nudge reading “Black Friday Is Here”',
+          label: 'Black Friday · product page',
+          split: true, arrow: true, flip: true,
+          note: 'Early Access said unlock. This says lock in. Same metaphor, opposite direction — the shopper now holds the price, so the motivation switches from gaining to not losing.'
+        } },
+
+        { asset: {
+          image: 'img/rea/pdp-cyber.jpg',
+          alt: 'Product page nudge reading “Cyber Monday Savings”',
+          label: 'Cyber Monday · product page',
+          split: true, arrow: true,
+          note: 'Fourth discount message in a week. Rather than shout a bigger number, this one adds something that isn’t a discount at all — a free gift at checkout.'
+        } },
+
+        { asset: {
+          image: 'img/rea/pdp-bf-mobile.jpg',
+          alt: 'The Black Friday product page nudge on a phone',
+          label: 'Black Friday · product page, mobile',
+          split: true, arrow: true, flip: true,
+          note: 'On a phone the nudge and the Add to Cart button are finally adjacent, which is the arrangement the copy was written for.'
+        } }
+      ],
+      excerpt: null,
+      link: null
+    },
+
+    /* ---- REAL PROJECT: New Design High School homepage ---- */
+    {
+      id: 'new-design-high',
+      eyebrow: 'New Design High School',
+      title: 'Design the New World',
+      summary: 'Homepage copy and concept for an NYC public high school that has to win students in a city where teenagers rank their own schools.',
+      footnote: 'Live site · NYC',
+      placeholder: false,
+
+      media: {
+        image: 'img/ndhs/tile.jpg',
+        alt: 'New Design High School homepage hero reading “Design the New World”'
+      },
+      hero: {
+        image: 'img/ndhs/hero.jpg',
+        alt: 'The New Design High School homepage'
+      },
+      accent: '#2c98d4',
+
+      tags: ['Website', 'Education', 'Brand voice', 'Concept'],
+      meta: [
+        { label: 'Client', value: 'New Design High School' },
+        { label: 'Role', value: 'Copy & concept, in collaboration' },
+        { label: 'Scope', value: 'Homepage — hero and below' },
+        { label: 'Status', value: 'Live' }
+      ],
+
+      body: [
+        'New Design High is a New York City public school on the Lower East Side. In NYC, students rank the high schools they want, which means a school website is not a brochure — it is a pitch, read by a thirteen-year-old and the adult sitting next to them.',
+
+        { heading: 'What was mine' },
+        'The homepage was a collaboration, so rather than claim the page, here is the split. The body paragraph in the “Learning by doing” section is mine start to finish. About half the supporting sentence under the hero is mine. On the headline I was a sounding board rather than the author — though several of the routes on the table were mine. The statistics band was my suggestion but not my words.',
+
+        { heading: 'The problem' },
+        'Most school websites describe the institution: founded in, located at, committed to. None of that answers the question a student is actually asking, which is what will I become if I go here.',
+
+        { heading: 'The hero' },
+
+        { asset: {
+          image: 'img/ndhs/hero.jpg',
+          alt: 'New Design High homepage hero: “Design the New World”',
+          label: 'Homepage hero · sounding board + half the subtext',
+          note: 'The headline came out of back-and-forth I was part of rather than something I wrote. What makes it work is that it is addressed to the reader — “Design the New World” is a thing they would be doing, not a claim the school makes about itself. Roughly half the sentence underneath it is mine.'
+        } },
+
+        { routes: {
+          label: 'Alternate Headlines I Pitched',
+          items: [
+            'UNCONVENTIONAL\nby design.',
+            'Think Big. Think Design.',
+            'Lead and Change This World'
+          ],
+          note: 'None of these ran. “Design the New World” came out of the same conversation, and it won on the same logic all three were reaching for — put the student in the sentence and give them something to do.'
+        } },
+
+        { heading: 'Proof' },
+        'A school can claim anything. Numbers can be checked — but only if the reader knows what a good number looks like.',
+
+        { asset: {
+          image: 'img/ndhs/stats.jpg',
+          alt: 'Statistics band: 97% four-year graduation rate versus 81% citywide, and 98% positive responses on family–school trust versus 95% citywide',
+          label: 'Proof band · my suggestion, not my copy',
+          note: 'I did not write this section. Pairing each figure with the citywide number was what I pushed for: 97% on its own is a nice statistic, and 97% against 81% is an argument. The comparison does the persuading.'
+        } },
+
+        { heading: 'Learning by doing' },
+        'This is the part of the page that is entirely mine — the paragraph that has to explain, in one breath, what four years at this school actually involves.',
+
+        { quote: {
+          label: 'The paragraph, in full',
+          text: 'Students design and launch products, present their work to industry professionals, and build experiences that open doors, all before they’ve even graduated. Strong academics and hands-on learning go together, with student wellbeing built into every step, so kids grow at a pace that feels right for them.'
+        } },
+
+        { asset: {
+          image: 'img/ndhs/pillars.jpg',
+          alt: 'Section headed “Learning by doing. Designing what’s next.” with five pillars beneath it',
+          label: 'Section paragraph · mine. The five pillars · not all mine.',
+          note: 'Every clause in that paragraph lands on the student rather than the school: they design, they present, they graduate with work that opens doors. The five pillars underneath were written across the team and are not all my words.'
+        } }
+      ],
+      excerpt: null,
+      link: { label: 'See it live at newdesignhigh.com', href: 'https://www.newdesignhigh.com/' }
     },
 
     /* ---- ADD YOUR NEXT COPYWRITING PROJECT HERE (copy the template above) ---- */
