@@ -1423,6 +1423,88 @@ body[data-theme="passion"] .logos__cell {
 /* a product whose live page ran to several paragraphs keeps its breaks */
 .product__text + .product__text { margin-top: .85em; }
 
+/* ---- Email card inside the detail window ----------------------------------
+   Used by { email: {...} } blocks. The send on the left, its copy as text on
+   the right: the screenshot proves it shipped, the text is the actual work
+   and stays legible at any width.
+   -------------------------------------------------------------------------- */
+.email {
+  display: flex;
+  /* the send is always taller than its copy sheet, so centring keeps the
+     dead space split either side instead of pooling under the text */
+  align-items: center;
+  gap: clamp(16px, 2.6vw, 30px);
+  margin: 0 0 20px;
+  padding: clamp(14px, 1.8vw, 20px);
+  border-radius: var(--radius);
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .035);
+  text-align: left;
+  transition: background-color var(--theme-t) var(--ease),
+              border-color var(--theme-t) var(--ease);
+}
+.email:last-child { margin-bottom: 0; }
+.email__shot {
+  flex: none;
+  width: clamp(150px, 30%, 238px);
+  height: auto;
+  display: block;
+  border-radius: calc(var(--radius) - 10px);
+  border: 1px solid rgba(0, 0, 0, .07);
+  background: #fff;
+}
+.email__copy { flex: 1; min-width: 0; }
+.email__meta {
+  font-family: var(--font-sans);
+  font-size: 11px; font-weight: 700;
+  letter-spacing: .14em; text-transform: uppercase;
+  color: color-mix(in srgb, var(--accent-piece, var(--fg)) 58%, var(--fg));
+  margin: 2px 0 12px;
+}
+/* a definition list, because that is what this is: a label and the line it
+   labels. The grid keeps every label in one column so the eye can run down
+   Subject / Preheader / Headline across thirteen cards without re-finding it. */
+.email__lines {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 5px clamp(10px, 1.4vw, 16px);
+  margin: 0;
+}
+.email__lines dt {
+  font-family: var(--font-sans);
+  font-size: 10.5px; font-weight: 700;
+  letter-spacing: .1em; text-transform: uppercase;
+  line-height: 1.75;
+  color: var(--fg-soft);
+  opacity: .62;
+  white-space: nowrap;
+}
+.email__lines dd {
+  grid-column: 2;
+  margin: 0;
+  font-size: 14.5px; line-height: 1.55;
+  color: var(--fg);
+}
+/* a dd that follows another dd is a continuation line of the same field */
+.email__lines dd + dd { margin-top: 3px; }
+.email__note {
+  font-size: 14px; line-height: 1.6;
+  color: var(--fg-soft);
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 640px) {
+  .email { flex-direction: column; }
+  .email__shot { width: min(100%, 240px); margin-inline: auto; }
+  /* stacked, the two-column list gets too narrow for the labels to sit beside
+     the copy, so they go above it */
+  .email__lines { grid-template-columns: 1fr; gap: 2px; }
+  .email__lines dt { margin-top: 9px; }
+  .email__lines dd { grid-column: 1; }
+}
+
 /* ---- Writing-sample card inside the detail window -------------------------
    Used by { caption: {...} } blocks in js/work-data.js. Sits a shade darker
    than the window so a run of them reads as exhibits rather than body copy.

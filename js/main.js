@@ -174,6 +174,39 @@
         if (q.label) { qbox.appendChild(el('h3', null, q.label)); }
         qbox.appendChild(el('p', null, q.text || ''));
         container.appendChild(qbox);
+      } else if (block && block.email) {
+        /* A send, shown twice: the screenshot as evidence, and the copy as
+           live text beside it. A copywriter's email is mostly read in the
+           preview pane, so the lines that do the work — subject, preheader —
+           never appear in the screenshot at all. */
+        var em = block.email;
+        var efig = el('figure', 'email');
+        if (em.image) {
+          var eimg = document.createElement('img');
+          eimg.className = 'email__shot';
+          eimg.src = em.image;
+          eimg.alt = em.alt || '';
+          eimg.loading = 'lazy';
+          eimg.decoding = 'async';
+          efig.appendChild(eimg);
+        }
+        var ebody = el('div', 'email__copy');
+        if (em.meta) { ebody.appendChild(el('p', 'email__meta', em.meta)); }
+        var dl = el('dl', 'email__lines');
+        [['Subject', em.subject], ['Preheader', em.preheader],
+         ['Headline', em.headline], ['Body', em.body], ['CTA', em.cta]]
+          .forEach(function (row) {
+            if (!row[1]) { return; }
+            dl.appendChild(el('dt', null, row[0]));
+            /* body copy can be several lines; each keeps its own break */
+            (Array.isArray(row[1]) ? row[1] : [row[1]]).forEach(function (line) {
+              dl.appendChild(el('dd', null, line));
+            });
+          });
+        ebody.appendChild(dl);
+        if (em.note) { ebody.appendChild(el('p', 'email__note', em.note)); }
+        efig.appendChild(ebody);
+        container.appendChild(efig);
       } else if (block && block.product) {
         var pr = block.product;
         var pcard = el('div', 'product');

@@ -875,6 +875,226 @@ const WORK_DATA = {
       link: null
     },
 
+    /* ======================= PIECE 5 — EMAIL ============================= */
+    {
+      id: 'fgx-emails',
+      eyebrow: 'Readers.com & Foster Grant',
+      title: 'The inbox is a hard room',
+      summary: 'Thirteen promotional sends for two eyewear brands, where the whole pitch is a subject line, a preheader and about nine words of headline.',
+      footnote: '13 sends · 2 brands',
+      placeholder: false,
+
+      media: {
+        image: 'img/emails/tile.jpg',
+        alt: 'A fan of five Readers.com and Foster Grant promotional emails'
+      },
+      hero: {
+        image: 'img/emails/hero.jpg',
+        alt: 'Five Readers.com and Foster Grant email sends fanned out on a dark background'
+      },
+      accent: '#3d4654',
+
+      tags: ['Email', 'Subject lines', 'Retention', 'Promotional'],
+      meta: [
+        { label: 'Company', value: 'FGX International' },
+        { label: 'Role', value: 'Copywriter' },
+        { label: 'Brands', value: 'Readers.com, Foster Grant' },
+        { label: 'Sends', value: '13' }
+      ],
+
+      body: [
+        'Promotional email for two eyewear brands under the same roof. Thirteen sends, July through Black Friday.',
+
+        { heading: 'What the writer actually owns' },
+        'The offer arrives decided. So does the template, the photography and the week it goes out. What is left is the subject line, the preheader, the headline, the body and the button — five fields, under sixty words between them, all of it read in a preview pane by someone who did not ask to be there.',
+
+        'Which means the sale is never the thing to write about. Every email below has the same discount sitting in a coloured block in the middle of it. The copy’s job is to supply the half-second of reason that gets a reader to the block at all.',
+
+        { heading: 'Two brands, one inbox' },
+        'Readers.com sells a cheap object that people lose constantly, so its copy is about the house — the bedside table, the kitchen, the couch — and the relief of never hunting again. Foster Grant sells sunglasses and readers to the same customer, so its copy is about the shape on your face and the season you are dressing for. One brand removes an irritation. The other offers an upgrade. They never swap.',
+
+        { fineprint: 'Written as a contract copywriter for FGX International, which owns Foster Grant and Readers.com. Offer, design and photography were set by the brand teams — the lines shown are the copy fields. Sends archived by Milled.' },
+
+        /* ------------------------------ Readers.com --------------------------- */
+        { heading: 'Readers.com' },
+        'Seven sends, July to November.',
+
+        { email: {
+          image: 'img/emails/rea-bogo.jpg',
+          alt: 'Readers.com email: “Buy one, get one free — today only.”',
+          meta: 'Readers.com · July 4',
+          subject: 'Before tonight’s fireworks: buy one, get one on us',
+          preheader: 'Keep a pair everywhere you read',
+          headline: 'Buy one, get one free — today only.',
+          body: ['You’ve been meaning to grab a spare pair.',
+                 'Today’s the day — buy one, get one FREE on all readers.'],
+          cta: 'Shop Now · code BOGO',
+          note: 'The Fourth of July is a deadline here, not a theme. “Before tonight’s fireworks” dates the email to the hour without a single flag or sparkler. The body then skips the sell completely: “You’ve been meaning to grab a spare pair” is an accusation the reader has already made to themselves.'
+        } },
+
+        { email: {
+          image: 'img/emails/rea-easy12.jpg',
+          alt: 'Readers.com email: “3 pairs. $12 each. Easy living.”',
+          meta: 'Readers.com · July 5',
+          subject: 'Never misplace readers again: 3 for $12 each',
+          preheader: 'Dining table. Bedside table. Couch. Done',
+          headline: '3 pairs. $12 each. Easy living.',
+          body: ['Readers should be the last thing on your mind.',
+                 'Grab 3 pairs for $12 each and keep one wherever you sit — kitchen, bedroom, couch.',
+                 'Never think about it again.'],
+          cta: 'Shop Now · code EASY12',
+          note: 'The preheader does the heavy lifting: four fragments, no verbs, and the reader has already pictured their own house. Selling three of something needs a reason to own three, and “wherever you sit” supplies it better than any percentage could.'
+        } },
+
+        { email: {
+          image: 'img/emails/rea-bundle.jpg',
+          alt: 'Readers.com email: “Bundle & Save”',
+          meta: 'Readers.com · July 12',
+          subject: 'A pair for every room. Save 50% today.',
+          preheader: 'Mix styles, stock up, spend less',
+          headline: 'Bundle & Save',
+          body: ['One bulk order. No more hunting around the house.',
+                 'Pick 4+ pairs, save 50%, and put a pair exactly where you need it.'],
+          cta: 'Shop Now · discount applied automatically in cart',
+          note: 'The same offer as the week before, one week later, so the angle moves rather than the words. Last time the promise was never thinking about readers again; here it is never hunting for them. “No more hunting around the house” names the irritation the product removes.'
+        } },
+
+        { email: {
+          image: 'img/emails/rea-final-hours.jpg',
+          alt: 'Readers.com email: “3 Pairs for $12 Each” with a countdown timer',
+          meta: 'Readers.com · August 16',
+          subject: 'Final hours: $12 readers ends soon',
+          preheader: 'Get 3 readers for $12 each',
+          headline: '3 Pairs for $12 Each',
+          body: ['Relax knowing you’ll always have a pair where you need one.',
+                 'Home, work, bedside, and beyond.'],
+          cta: 'Shop Now · code READ12',
+          note: 'A last-chance send, where the subject line is allowed to be plain because urgency is the only argument left. The preheader repeats the offer instead of extending the line — on a reminder, the second glance should answer the question, not continue the sentence.'
+        } },
+
+        { email: {
+          image: 'img/emails/rea-new-routine.jpg',
+          alt: 'Readers.com email: “Your fall style upgrade: 40% off select styles”',
+          meta: 'Readers.com · October 7',
+          subject: 'Grab new frames for a new routine',
+          preheader: 'Ease into fall with 40% off select styles',
+          headline: 'Your fall style upgrade: 40% off select styles',
+          body: ['Your fall routine is taking shape.',
+                 'New frames are the final piece that makes it yours.'],
+          cta: 'Shop Now',
+          note: 'Nothing about a pair of readers changes in October. So the copy borrows the season’s own momentum — a routine the reader is already rebuilding — and puts the frames at the end of it as the last piece rather than the first.'
+        } },
+
+        { email: {
+          image: 'img/emails/rea-libra.jpg',
+          alt: 'Readers.com email: “30% off sitewide” under a Libra constellation',
+          meta: 'Readers.com · October 22',
+          subject: 'For every page this fall: 30% off readers',
+          preheader: 'Shop frames in warm fall colors that suit you',
+          headline: '30% off sitewide',
+          body: ['Our Libra season picks pair easy comfort with fall style, for every part of your day.'],
+          cta: 'Shop Now',
+          note: 'Astrology as a merchandising hook: “It’s Libra season” gives a sitewide discount a reason to arrive on that particular Wednesday. The subject line keeps a reader’s pun in reserve — “for every page” — for the larger half of the list who do not care what sign it is.'
+        } },
+
+        { email: {
+          image: 'img/emails/rea-clear-choice.jpg',
+          alt: 'Readers.com email: “40% off the frames made for fall”',
+          meta: 'Readers.com · November 4',
+          subject: 'A clear choice: 40% off select readers',
+          preheader: 'Readers and reading sunglasses for every fall day',
+          headline: '40% off the frames made for fall',
+          body: ['Find fall-ready frames at 40% OFF, with reading sunglasses for the brighter days.',
+                 'See freely, live confidently all season long.'],
+          cta: 'Shop Now',
+          note: '“A clear choice” is the kind of pun an eyewear brand gets to use about once a quarter. It earns the space because it also means what it says: the preheader immediately explains there are two products here, readers and reading sunglasses, and a choice to make between them.'
+        } },
+
+        /* ----------------------------- Foster Grant -------------------------- */
+        { heading: 'Foster Grant' },
+        'Six sends, late September to Black Friday.',
+
+        { email: {
+          image: 'img/emails/fg-fall-favorites.jpg',
+          alt: 'Foster Grant email: “30% OFF FALL FAVORITES”',
+          meta: 'Foster Grant · September 24',
+          subject: 'New season, new frames: 30% off',
+          preheader: 'Sun and readers, both ready for fall',
+          headline: '30% OFF FALL FAVORITES',
+          body: ['Shop new frames for sunny days and indoor time alike.',
+                 'A little variety goes a long way – save 30% today.'],
+          cta: 'Shop Now',
+          note: 'Foster Grant sells sunglasses and reading glasses to the same person, which is a harder sentence to write than it sounds. “Sunny days and indoor time alike” covers both categories without naming either, and keeps the email from reading like two emails stapled together.'
+        } },
+
+        { email: {
+          image: 'img/emails/fg-not-a-typo.jpg',
+          alt: 'Foster Grant email: “40% OFF SELECT STYLES”',
+          meta: 'Foster Grant · September 30',
+          subject: 'Not a typo: 40% off starts now',
+          preheader: 'New shapes for your fall routine',
+          headline: '40% OFF SELECT STYLES',
+          body: ['Whichever shape you reach for, it’s 40% off right now.',
+                 'One new shape can change your whole look.'],
+          cta: 'Shop Now',
+          note: 'Six days after a 30% send, the number has to carry the open by itself. “Not a typo” makes the discount the story by pretending to doubt it — and quietly tells anyone who saw last week’s email that this one is better.'
+        } },
+
+        { email: {
+          image: 'img/emails/fg-flash-sale.jpg',
+          alt: 'Foster Grant email: “FLASH SALE — 40% OFF SELECT STYLES”',
+          meta: 'Foster Grant · October 10',
+          subject: 'Your autumn plans just got an upgrade',
+          preheader: 'Get 40% off eyewear',
+          headline: 'FLASH SALE — 40% OFF SELECT STYLES',
+          body: ['Your calendar’s filling up with fall plans.',
+                 'Your eyewear should be ready too.'],
+          cta: 'Shop Now',
+          note: 'Two sentences, parallel construction, and the product arrives in the second one as a consequence of the first. The subject line never mentions a sale at all; the preheader does, so the discount is waiting one line down for any reader it would have won.'
+        } },
+
+        { email: {
+          image: 'img/emails/fg-sms.jpg',
+          alt: 'Foster Grant email: “Let’s stay in touch!” asking for a phone number',
+          meta: 'Foster Grant · November 1',
+          subject: 'Add your phone for special offers',
+          preheader: 'Receive promo codes and offers through text!',
+          headline: 'Let’s stay in touch!',
+          body: ['Enter your phone number and we’ll notify you about all our text-exclusive deals, special offers, and updates.'],
+          cta: 'Add Your Phone Number',
+          note: 'The only send in the set with nothing to sell. Asking for a phone number is asking for a favour, so the headline drops the sales voice entirely and the body states the trade plainly. Nothing is dressed up, because the reader is being asked to give rather than spend.'
+        } },
+
+        { email: {
+          image: 'img/emails/fg-winback.jpg',
+          alt: 'Foster Grant email: “WE MISS YOU! 30% OFF plus an extra 10% off”',
+          meta: 'Foster Grant · November 8',
+          subject: 'It’s been a while! Take 30% off + extra 10%',
+          preheader: 'Your special welcome-back sale expires tonight!',
+          headline: 'WE MISS YOU! 30% OFF, plus an extra 10% off',
+          body: ['We’ve added tons of new styles to our collection since you last shopped with us.',
+                 'Take a look around and find your next go-to pair!'],
+          cta: 'Shop Now · code EXTRA10',
+          note: 'A win-back has to acknowledge the gap without making the reader feel caught. “It’s been a while” is the entire apology. The body then supplies a reason to come back that is not the discount: the catalogue has changed since they left.'
+        } },
+
+        { email: {
+          image: 'img/emails/fg-vip.jpg',
+          alt: 'Foster Grant email: “45% OFF SITEWIDE + FREE SHIPPING” Black Friday early access',
+          meta: 'Foster Grant · November 18',
+          subject: 'Surprise! Your VIP access got even sweeter',
+          preheader: 'Take 45% off and free shipping on us!',
+          headline: '45% OFF SITEWIDE + FREE SHIPPING',
+          body: ['Your subscriber-exclusive deal just got a bonus:',
+                 'Shop 45% off and we’ll add free shipping to your purchase!'],
+          cta: 'Shop Now · code SECRET45',
+          note: 'Black Friday early access, sent to subscribers who had already been promised a deal. The copy has to make an improvement feel like a gift rather than an admission that the first offer was thin — “got even sweeter” frames it as an upgrade to something the reader already owns.'
+        } }
+      ],
+      excerpt: null,
+      link: null
+    },
+
     /* ---- ADD YOUR NEXT COPYWRITING PROJECT HERE (copy the template above) ---- */
   ],
 
