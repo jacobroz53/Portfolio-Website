@@ -566,6 +566,23 @@ body[data-theme="passion"] .hero__logos img { filter: invert(1); opacity: .7; }
 .segmented__btn[aria-selected="true"] { color: var(--fg); }
 .segmented__btn:hover { color: var(--fg); }
 
+/* The labels are handwriting rather than type. Both words were cut from one
+   sheet over the same vertical range and at the same scale, so a single
+   height here keeps them in proportion — "Play" has a descender and "Work"
+   does not, and trimming each tightly would have made Work look larger.
+   Opacity stands in for the colour change the text labels used. */
+.segmented__btn img {
+  display: block;
+  height: clamp(22px, 2.3vw, 28px);
+  width: auto;
+  margin-inline: auto;
+  opacity: .42;
+  transition: opacity 300ms var(--ease), filter var(--theme-t) var(--ease);
+}
+.segmented__btn[aria-selected="true"] img,
+.segmented__btn:hover img { opacity: 1; }
+body[data-theme="passion"] .segmented__btn img { filter: brightness(0) invert(1); }
+
 /* The tab labels used to carry a long and a short spelling so "Passion
    Projects" could shrink on a phone. "Work" and "Play" fit anywhere. */
 
@@ -672,7 +689,7 @@ body[data-theme="passion"] .neon__hand img { filter: brightness(0) invert(1); }
 
 /* the letters themselves are only wanted when they are the neon sign */
 #work-title .flip { transition: opacity 240ms var(--ease); }
-body[data-headfont="copywriting"] #work-title .flip { opacity: 0; }
+#work-title .flip { opacity: 0; }
 
 /* room for the artwork's overhang; the Play theme sets its own below */
 /* ---- The heading row collapses on the Work tab ----------------------------
@@ -685,8 +702,7 @@ body[data-headfont="copywriting"] #work-title .flip { opacity: 0; }
    the glow spills well outside this box and clipping it is the rectangular
    cut-off that took a while to get rid of.
    -------------------------------------------------------------------------- */
-body[data-theme="copywriting"] .neon { height: 0; margin-bottom: 0; }
-body[data-theme="passion"]     .neon { height: calc(clamp(56px, 8.5vw, 112px) * 1.28); }
+.neon { height: 0; margin-bottom: 0; }
 /* with the row collapsed the h2 overhangs the toggle; it has nothing clickable
    in it, so let presses fall through */
 #work-title { pointer-events: none; }
@@ -698,7 +714,7 @@ body[data-theme="passion"]     .neon { height: calc(clamp(56px, 8.5vw, 112px) * 
    to data-theme they start easing the instant you click, in step with the colour
    crossfade, and most of the growth happens while the letters are blurred out.
    -------------------------------------------------------------------------- */
-body[data-theme="passion"] .neon { margin-bottom: 1.2rem; }
+/* (was: a margin under the neon sign — the row is collapsed on both tabs now) */
 
 body[data-theme="passion"] #work-title {
   font-size: clamp(56px, 8.5vw, 112px);   /* script faces run small for their size */
@@ -715,6 +731,15 @@ body[data-theme="passion"] .neon__reflection {
 
 /* ---- the sign itself, swapped in under the blur --------------------------- */
 body[data-headfont="passion"] .neon { perspective: 900px; }
+
+/* The sign is switched off, but these two paint OUTSIDE the letters — the
+   wall wash is a pseudo-element on the heading and the reflection is its own
+   span — so hiding the letters does not hide them. With the row collapsed to
+   zero height they bled up over the brand logos as a magenta smear. */
+body[data-headfont="passion"] #work-title::before,
+/* .neon in the middle only to out-specify the display:block further down the
+   file, which would otherwise win on source order */
+body[data-headfont="passion"] .neon .neon__reflection { display: none; }
 
 body[data-headfont="passion"] #work-title {
   --core:  #fff4f9;      /* the hot centre of the tube  */

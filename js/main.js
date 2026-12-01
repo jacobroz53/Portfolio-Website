@@ -616,7 +616,10 @@
       }
     });
 
-    if (key === 'passion') { loadNeonFont(); }
+    /* The neon sign is switched off — the heading row is collapsed on both
+       tabs — so the script face is no longer fetched. Restore this line if
+       the sign ever comes back. */
+    /* if (key === 'passion') { loadNeonFont(); } */
     flipHeading(key);
     window.dispatchEvent(new Event('themechange'));
 
