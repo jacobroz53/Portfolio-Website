@@ -250,7 +250,11 @@ body[data-theme="journal"] .texture { opacity: 1; }
 .hero {
   max-width: none;                            /* wider than the content column, */
   padding-inline: clamp(20px, 3.2vw, 52px);   /* so the big headline isn't cramped */
-  min-height: min(62svh, 540px);
+  /* With the photo gone the hero holds only the headline and the logo strip,
+     so a tall min-height just pads slack above and below the centred content
+     and leaves a hole before "Portfolio". Sized to sit a little above the
+     natural content height, not well above it. */
+  min-height: min(50svh, 420px);
   display: flex; flex-direction: column; justify-content: center; align-items: center;
   padding-top: clamp(36px, 7vh, 76px);
   padding-bottom: clamp(30px, 5vh, 56px);
@@ -522,7 +526,9 @@ body[data-theme="passion"] .hero__logos img { filter: invert(1); opacity: .7; }
 }
 
 /* ---------- 8. Work + segmented toggle ---------- */
-.work { padding-block: clamp(24px, 4vw, 50px) clamp(50px, 9vw, 110px); }
+/* The top padding's floor is high because 4vw collapses on a phone, which
+   left the gap above "Portfolio" tighter than the one inside the hero. */
+.work { padding-block: clamp(44px, 4vw, 50px) clamp(50px, 9vw, 110px); }
 .work__head { margin-bottom: clamp(28px, 4vw, 48px); }
 
 .segmented {
