@@ -494,7 +494,7 @@ body[data-theme="passion"] .hero__logos img { filter: invert(1); opacity: .7; }
 
 .segmented {
   position: relative;
-  display: grid; grid-template-columns: repeat(3, 1fr);
+  display: grid; grid-template-columns: repeat(2, 1fr);   /* 3 when Journal is back */
   gap: 4px; padding: 5px;
   margin: 26px auto 22px;
   width: min(100%, 460px);
@@ -527,11 +527,8 @@ body[data-theme="passion"] .hero__logos img { filter: invert(1); opacity: .7; }
 .segmented__btn[aria-selected="true"] { color: var(--fg); }
 .segmented__btn:hover { color: var(--fg); }
 
-.lbl-short { display: none; }
-@media (max-width: 430px) {
-  .lbl-full { display: none; }
-  .lbl-short { display: inline; }
-}
+/* The tab labels used to carry a long and a short spelling so "Passion
+   Projects" could shrink on a phone. "Work" and "Play" fit anywhere. */
 
 .work__intro {
   max-width: 52ch; color: var(--fg-soft);
@@ -540,7 +537,7 @@ body[data-theme="passion"] .hero__logos img { filter: invert(1); opacity: .7; }
   text-wrap: balance;
 }
 
-/* ---- "My Work" flips between typefaces when you switch tabs ---------------
+/* ---- "Portfolio" flips between typefaces when you switch tabs -------------
    Fonts can't be interpolated, so a straight swap is a hard cut. Instead each
    letter blurs out, tips away on its X axis, and comes back — and the typeface
    is exchanged at the midpoint, while the letters are invisible. That's why the

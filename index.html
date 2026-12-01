@@ -8,13 +8,14 @@
      EDIT ME: page title + meta description (shows in Google / link previews)
      ============================================================ -->
 <title>Jacob Roz — Copywriter</title>
-<meta name="description" content="Portfolio of Jacob Roz, copywriter. Campaigns, product copy, passion projects, and a journal.">
+<meta name="description" content="Portfolio of Jacob Roz, copywriter. Campaigns, product copy and passion projects.">
 <meta name="theme-color" content="#f7f3ec">
 
-<!-- Two web fonts only: Inter (sans fallback) + Lora (journal serif) -->
+<!-- Inter for everything, Caveat for the one handwritten note. (Lora went
+     with the Journal tab — it was that theme’s serif and nothing else.) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Caveat:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Caveat:wght@500&display=swap">
 
 <link rel="stylesheet" href="css/style.css">
 
@@ -22,7 +23,7 @@
 <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
 </head>
 
-<!-- data-theme drives the palette immediately; data-headfont drives the "My Work"
+<!-- data-theme drives the palette immediately; data-headfont drives the "Portfolio"
      typeface and is swapped mid-flip by js/main.js so the change is hidden -->
 <body data-theme="copywriting" data-headfont="copywriting">
 
@@ -127,7 +128,7 @@
            the reflection on the wall below it; js/main.js fills it from the <h2>
            so the text only ever lives in one place. -->
       <div class="neon">
-        <h2 class="section-title reveal" id="work-title">My Work</h2>
+        <h2 class="section-title reveal" id="work-title">Portfolio</h2>
         <span class="neon__reflection" aria-hidden="true"></span>
       </div>
 
@@ -138,20 +139,27 @@
         <button class="segmented__btn" role="tab" type="button"
                 id="tab-copywriting" aria-controls="panel-copywriting" aria-selected="true"
                 data-theme-key="copywriting">
-          <span class="lbl-full">Copywriting</span><span class="lbl-short">Copy</span>
+          Work
         </button>
 
         <button class="segmented__btn" role="tab" type="button"
                 id="tab-passion" aria-controls="panel-passion" aria-selected="false" tabindex="-1"
                 data-theme-key="passion">
-          <span class="lbl-full">Passion Projects</span><span class="lbl-short">Passion</span>
+          Play
         </button>
+
+        <!-- The Journal tab, parked rather than deleted. To bring it back:
+             uncomment this button and the panel below it, re-enable the
+             js/journal-data.js script at the foot of this file, widen
+             .segmented to repeat(3, 1fr) in css/style.css, and add Lora back
+             to the Google Fonts link above (the journal theme's serif).
 
         <button class="segmented__btn" role="tab" type="button"
                 id="tab-journal" aria-controls="panel-journal" aria-selected="false" tabindex="-1"
                 data-theme-key="journal">
-          <span class="lbl-full">Journal</span><span class="lbl-short">Journal</span>
+          Journal
         </button>
+        -->
       </div>
 
       <!-- Intro copy per tab — text lives in js/work-data.js (WORK_COPY) -->
@@ -168,10 +176,11 @@
       <div class="tiles" id="tiles-passion"></div>
     </div>
 
-    <!-- PANEL 3 — Journal (entries rendered from js/journal-data.js) -->
+    <!-- PANEL 3 — Journal, parked with its tab above.
     <div class="panel" id="panel-journal" role="tabpanel" aria-labelledby="tab-journal" tabindex="0" hidden>
       <div class="tiles" id="journal-feed"></div>
     </div>
+    -->
 
   </section>
 
@@ -249,7 +258,7 @@
 
 <!-- Data files first, then the app -->
 <script src="js/work-data.js"></script>
-<script src="js/journal-data.js"></script>
+<!-- <script src="js/journal-data.js"></script> -->   <!-- Journal is parked; the data file is still in js/ -->
 <script src="js/main.js"></script>
 </body>
 </html>
