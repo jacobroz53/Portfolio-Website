@@ -634,9 +634,48 @@ body[data-headfont="journal"]     #work-title { font-family: var(--font-serif); 
    -------------------------------------------------------------------------- */
 .neon {
   position: relative;
+  /* one source of truth for the heading's size: .section-title sets the same
+     value, and the handwritten artwork is sized from it */
+  --title-size: clamp(30px, 5vw, 52px);
   transition: margin-bottom 460ms var(--ease);
 }
 .neon__reflection { display: none; }
+
+/* ---- The handwritten "Portfolio" -------------------------------------------
+   Laid over the h2 rather than replacing it, so the heading stays real text
+   and the neon sign still has letters to light up on the Play tab. Sized in
+   em of the h2's own clamped font-size, so it tracks the heading at every
+   width. It is taller than the text box it covers and overflows top and
+   bottom — harmless, since it is out of flow, but the Work theme carries extra
+   margin below to keep the overflow off the toggle.
+   -------------------------------------------------------------------------- */
+.neon__hand {
+  position: absolute;
+  /* centred without a transform, because .reveal owns transform on this
+     element and the two would fight. The height is twice --title-size, so
+     half of it is exactly --title-size. */
+  left: 0; right: 0;
+  margin-inline: auto;
+  width: fit-content;
+  height: calc(var(--title-size) * 2);
+  top: calc(50% - var(--title-size));
+  pointer-events: none;
+}
+.neon__hand img { display: block; height: 100%; width: auto; }
+/* The picture handles the scroll-in (via .reveal); the img inside handles the
+   theme, so the two never argue over opacity. */
+.neon__hand img {
+  transition: opacity 240ms var(--ease), filter var(--theme-t) var(--ease);
+}
+body[data-headfont="passion"] .neon__hand img { opacity: 0; }
+body[data-theme="passion"] .neon__hand img { filter: brightness(0) invert(1); }
+
+/* the letters themselves are only wanted when they are the neon sign */
+#work-title .flip { transition: opacity 240ms var(--ease); }
+body[data-headfont="copywriting"] #work-title .flip { opacity: 0; }
+
+/* room for the artwork's overhang; the Play theme sets its own below */
+body[data-theme="copywriting"] .neon { margin-bottom: 58px; }
 
 /* ---- Geometry follows data-theme, appearance follows data-headfont ---------
    This split is what keeps the switch from jolting. Size and spacing must NOT

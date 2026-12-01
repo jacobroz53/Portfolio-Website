@@ -159,7 +159,19 @@
            the reflection on the wall below it; js/main.js fills it from the <h2>
            so the text only ever lives in one place. -->
       <div class="neon">
+        <!-- The h2 keeps the word as real text: it is the heading for search
+             and screen readers, and its box still sizes this row. On the Work
+             tab the letters are hidden and the handwriting below is shown; on
+             Play they come back as the Allura neon sign. The swap is keyed to
+             data-headfont, so it happens mid-flip while everything is blurred.
+             The artwork is decorative (alt="") because the h2 already says it. -->
         <h2 class="section-title reveal" id="work-title">Portfolio</h2>
+        <picture class="neon__hand reveal">
+          <source srcset="img/handwritten-portfolio.webp" type="image/webp"
+                  width="900" height="312">
+          <img src="img/handwritten-portfolio.png" alt=""
+               width="900" height="312" decoding="async">
+        </picture>
         <span class="neon__reflection" aria-hidden="true"></span>
       </div>
 
