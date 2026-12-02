@@ -75,8 +75,15 @@ const WORK_DATA = {
 
       /* The campaign's own key art, used on the tile. */
       media: {
-        image: 'img/collegiate/key-art.jpg',
-        alt: 'Foster Grant Collegiate Collection key art, set on a football field'
+        /* The College Colors Day banner, not the key art — the joke is the
+           reason to click. The source is 2:1 and the tile frame is 16:10, so
+           a plain object-fit: cover would have taken 112px off each side and
+           cut into "WARNING" on one edge and the Collegiate lockup on the
+           other. This file is the whole banner letterboxed into 720x450, with
+           the pad made from the banner's own top and bottom rows stretched
+           outward so there is no seam. */
+        image: 'img/collegiate/tile.jpg',
+        alt: 'Foster Grant Collegiate email banner: “Warning: may cause extreme team spirit”, with Florida and Alabama sunglasses'
       },
 
       /* Campaign artwork at the top of the detail window, plus an accent sampled
@@ -130,13 +137,13 @@ const WORK_DATA = {
              is the only thing a screen reader gets from an image of type. */
           blocks: [
             { asset: {
-              image: 'img/collegiate/email-2.jpg',
-              alt: 'Collegiate Collection email banner reading “Are You Game-Day Ready?” over a football field'
+              image: 'img/collegiate/email-1.jpg',
+              alt: 'College Colors Day email banner reading “Warning: may cause extreme team spirit”'
             } },
 
             { asset: {
-              image: 'img/collegiate/email-1.jpg',
-              alt: 'College Colors Day email banner reading “Warning: may cause extreme team spirit”'
+              image: 'img/collegiate/email-2.jpg',
+              alt: 'Collegiate Collection email banner reading “Are You Game-Day Ready?” over a football field'
             } }
           ]
         },
