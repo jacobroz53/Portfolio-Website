@@ -68,8 +68,8 @@ const WORK_DATA = {
     {
       id: 'foster-grant-collegiate',
       eyebrow: 'Foster Grant®',
-      title: 'The Collegiate Collection',
-      summary: 'A college sunglasses line in fifteen school colourways, launched across email, social and retail.',
+      title: 'Omnichannel Collection Launch',
+      summary: 'Email, social, and e-commerce product copy for the Foster Grant® Collegiate Collection launch.',
       footnote: '15 schools · 3 channels',
       placeholder: false,
 
