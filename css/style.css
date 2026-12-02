@@ -600,7 +600,9 @@ body[data-theme="passion"] .segmented__btn img { filter: brightness(0) invert(1)
    Projects" could shrink on a phone. "Work" and "Play" fit anywhere. */
 
 .work__intro {
-  max-width: 52ch; color: var(--fg-soft);
+  /* wide enough to hold the Work line in two, not three — a ch measure keeps
+     the character count per line the same as the type scales */
+  max-width: 78ch; color: var(--fg-soft);
   font-size: clamp(15.5px, 1.6vw, 18px);
   margin: 0 auto;
   text-wrap: balance;

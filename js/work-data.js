@@ -1171,7 +1171,7 @@ const WORK_DATA = {
    ============================================================================= */
 const WORK_COPY = {
   /* Empty hides the line entirely — put a sentence back here and it returns. */
-  copywriting: '',
+  copywriting: 'A few things I’ve produced during my 5+ years at Foster Grant International (an EssilorLuxottica company), alongside a handful of agency side projects.',
   passion: 'The things nobody assigned me. Built after hours, mostly out of curiosity and mild stubbornness.',
   journal: 'Longer thoughts, loosely edited. Written for the pleasure of the sentence rather than the click.'
 };
