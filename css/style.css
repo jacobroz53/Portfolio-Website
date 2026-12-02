@@ -160,6 +160,131 @@ section { scroll-margin-top: 92px; }
 }
 body[data-theme="journal"] .texture { opacity: 1; }
 
+/* ---------- 3b. Play texture: drifting vapour ----------------------------
+   Four colour fields over the near-black Play theme. Three things keep it
+   reading as mist rather than as four circles:
+
+   1. mix-blend-mode: screen. On a dark background screen only ever adds
+      light, so where two fields overlap they brighten into a third colour
+      instead of stacking as two visible discs with an edge between them.
+   2. The gradients fade to transparent by 70%, so no field has a boundary.
+      That is also why there is no blur() here — a blur on four elements this
+      large is a real cost every frame, and the gradient is already soft.
+   3. Each field drifts on its own duration, and none of the four are
+      multiples of each other, so the group never returns to the same
+      arrangement twice in any session.
+
+   Only transform animates, which the compositor can run without laying the
+   page out again. The layer itself sits at z-index 0 like .texture, under
+   <main>, and never takes a pointer event. */
+.mist {
+  position: fixed; inset: 0; z-index: 0;
+  pointer-events: none; overflow: hidden;
+  opacity: 0;
+  transition: opacity var(--theme-t) var(--ease);
+}
+body[data-theme="passion"] .mist { opacity: 1; }
+
+.mist__cloud {
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  mix-blend-mode: screen;
+}
+/* Sizes are deliberately under a screen width. A field wider than the viewport
+   has nowhere visible to go, which is what the first pass got wrong: it looked
+   like a fixed gradient rather than something moving. */
+
+/* hot pink — the dominant field */
+.mist__cloud--a {
+  width: 62vmax; height: 62vmax; top: -18vmax; left: -14vmax;
+  background: radial-gradient(circle at 50% 50%,
+    rgba(255, 45, 149, .34) 0%, rgba(255, 45, 149, .14) 38%, transparent 70%);
+  animation: mist-a 53s var(--ease) infinite;
+}
+/* magenta, lower right, the counterweight to the pink */
+.mist__cloud--b {
+  width: 66vmax; height: 66vmax; bottom: -22vmax; right: -16vmax;
+  background: radial-gradient(circle at 50% 50%,
+    rgba(255, 113, 206, .30) 0%, rgba(214, 60, 180, .13) 40%, transparent 70%);
+  animation: mist-b 67s var(--ease) infinite;
+}
+/* a little cyan, kept weak — it is what stops the pink reading as one flat
+   wash, but any more of it and the theme turns purple */
+.mist__cloud--c {
+  width: 48vmax; height: 48vmax; top: 6vmax; right: -10vmax;
+  background: radial-gradient(circle at 50% 50%,
+    rgba(1, 205, 254, .19) 0%, rgba(1, 205, 254, .08) 42%, transparent 70%);
+  animation: mist-c 41s var(--ease) infinite;
+}
+/* violet, slowest, the long crossing move */
+.mist__cloud--d {
+  width: 54vmax; height: 54vmax; bottom: -24vmax; left: -12vmax;
+  background: radial-gradient(circle at 50% 50%,
+    rgba(162, 89, 255, .24) 0%, rgba(162, 89, 255, .10) 40%, transparent 70%);
+  animation: mist-d 79s var(--ease) infinite;
+}
+/* the wisp: small, bright, quick, and the one you actually catch moving */
+.mist__cloud--e {
+  width: 32vmax; height: 32vmax; top: 30vmax; left: 20vw;
+  background: radial-gradient(circle at 50% 50%,
+    rgba(255, 71, 180, .26) 0%, rgba(255, 71, 180, .09) 44%, transparent 70%);
+  animation: mist-e 29s var(--ease) infinite;
+}
+
+/* A CSS animation keeps running whether or not anyone can see it, and Work is
+   the tab the page opens on — so the fields are parked until the Play theme
+   is on, and the compositor hint is only asked for while they are visible.
+   This has to sit AFTER the five rules above: each of them sets `animation`
+   as a shorthand, which resets animation-play-state to running. */
+.mist__cloud { animation-play-state: paused; }
+body[data-theme="passion"] .mist__cloud {
+  animation-play-state: running;
+  will-change: transform;
+}
+
+@keyframes mist-a {
+  0%, 100% { transform: translate3d(0, 0, 0)          scale(1); }
+  33%      { transform: translate3d(26vw, 14vh, 0)    scale(1.22); }
+  66%      { transform: translate3d(9vw, 34vh, 0)     scale(.88); }
+}
+@keyframes mist-b {
+  0%, 100% { transform: translate3d(0, 0, 0)          scale(1.08); }
+  40%      { transform: translate3d(-30vw, -20vh, 0)  scale(.86); }
+  70%      { transform: translate3d(-11vw, 10vh, 0)   scale(1.24); }
+}
+@keyframes mist-c {
+  0%, 100% { transform: translate3d(0, 0, 0)          scale(.92); }
+  50%      { transform: translate3d(-24vw, 30vh, 0)   scale(1.28); }
+}
+@keyframes mist-d {
+  0%, 100% { transform: translate3d(0, 0, 0)          scale(1); }
+  45%      { transform: translate3d(34vw, -26vh, 0)   scale(1.18); }
+  75%      { transform: translate3d(16vw, -8vh, 0)    scale(.92); }
+}
+@keyframes mist-e {
+  0%, 100% { transform: translate3d(0, 0, 0)          scale(1); }
+  30%      { transform: translate3d(30vw, -16vh, 0)   scale(1.3); }
+  65%      { transform: translate3d(-14vw, 12vh, 0)   scale(.8); }
+}
+
+/* The "digital" half of it. One pixel on, two off, fixed to the viewport —
+   because .mist does not scroll, the lines never cross the page content at a
+   changing offset and so never shimmer. Alpha is low enough that it reads as
+   a CRT rather than as stripes. */
+.mist::after {
+  content: ""; position: absolute; inset: 0;
+  background: repeating-linear-gradient(to bottom,
+    rgba(255, 190, 235, .030) 0 1px, transparent 1px 3px);
+  mix-blend-mode: screen;
+}
+
+/* Reduced motion keeps the colour and drops the drift: the mist is part of
+   what the Play theme looks like, not just an animation on top of it. */
+@media (prefers-reduced-motion: reduce) {
+  .mist__cloud { animation: none; }
+}
+
 .nav, main, .footer, .sheet, .scrim { position: relative; z-index: 1; }
 
 /* ---------- 4. Nav ---------- */
