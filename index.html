@@ -53,7 +53,10 @@
     <!-- The headline is Jacob's own handwriting, so it ships as artwork rather
          than type. The alt text IS the heading as far as search and screen
          readers are concerned — keep it identical to what the image says.
-         WebP first (half the weight), PNG for anything that can't read it. -->
+         WebP first (half the weight), PNG for anything that can't read it.
+         The 15.3° back-slant it was written with has been sheared out of the
+         bitmap; the artwork exactly as written is kept in img/parked/, with
+         revert instructions in the README there. -->
     <h1 class="hero__title hero__title--hand" id="hero-title">
       <span class="reveal">
         <picture>
@@ -62,14 +65,14 @@
                headline. The 640px here must match the breakpoint in
                css/style.css. -->
           <source media="(max-width: 640px)" type="image/webp"
-                  srcset="img/handwritten-headline-stacked.webp" width="900" height="382">
+                  srcset="img/handwritten-headline-stacked.webp" width="900" height="383">
           <source media="(max-width: 640px)"
-                  srcset="img/handwritten-headline-stacked.png" width="900" height="382">
+                  srcset="img/handwritten-headline-stacked.png" width="900" height="383">
           <source type="image/webp"
-                  srcset="img/handwritten-headline.webp" width="1800" height="157">
+                  srcset="img/handwritten-headline.webp" width="1800" height="158">
           <img class="hero__hand" src="img/handwritten-headline.png"
                alt="I write and create stuff."
-               width="1800" height="157" fetchpriority="high" decoding="async">
+               width="1800" height="158" fetchpriority="high" decoding="async">
         </picture>
       </span>
     </h1>
