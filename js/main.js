@@ -73,7 +73,10 @@
       } else if (block && block.heading) {
         container.appendChild(el('h3', null, block.heading));
       } else if (block && block.list) {
-        var ul = document.createElement('ul');
+        /* `ordered: true` gives <ol>. It is a real distinction, not a style
+           one: a numbered list says the items were counted, which is what a
+           list of "we had three customers in mind" is claiming. */
+        var ul = document.createElement(block.ordered ? 'ol' : 'ul');
         block.list.forEach(function (item) {
           var li = document.createElement('li');
           li.innerHTML = item;

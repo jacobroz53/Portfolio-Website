@@ -99,13 +99,25 @@ const WORK_DATA = {
       tags: [],
       meta: [],
       body: [
-        'Foster Grant’s Collegiate line is one pair of sunglasses in fifteen school colourways. I wrote the launch voice across every channel it appeared in.',
+        'The Foster Grant® Collegiate Collection launched in August 2026, right in time for the start of fall semester and college football season.',
 
-        { heading: 'The problem' },
-        'The efficient way to write this is one caption, recoloured fifteen times. It is also the way to get scrolled past. College fans do not respond to school-agnostic enthusiasm — they respond to their own vocabulary, and they can tell inside four words whether you have it.',
+        'This collection features sunglass styles for 15 different universities, all with their respective school colors and logos.',
 
-        { heading: 'The approach' },
-        'Every caption is built on something only that fanbase would say out loud. Florida gets the Chomp. Arkansas gets a Hog Call loud enough to annoy a roommate. Wisconsin gets Jump Around at Camp Randall. LSU gets a whole sentence respelled in Cajun. The product appears in all fifty, but it is never what the caption is about.',
+        'My role was to write copy across email, social, and e-commerce website touchpoints, reaching both new and existing customers.',
+
+        'We had a few ideal customers in mind:',
+
+        { ordered: true, list: [
+          'College students',
+          'Adult diehard fans',
+          'Friends &amp; family of college students/diehard fans looking for fun gifts'
+        ] },
+
+        'The copy voice changed depending on the channel.',
+
+        'For example, the emails that were sent out to our existing database used broader college sports fan language, while Instagram captions and e-commerce product descriptions incorporated specific lingo &amp; references only known by each university’s students &amp; diehard fans.',
+
+        'You can click to toggle between each channel!'
       ],
 
       /* ---- Channels. Each becomes a tab inside the project window. -------- */

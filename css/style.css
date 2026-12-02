@@ -1336,6 +1336,7 @@ body[data-headfont="passion"] .neon__reflection {
 /* prose keeps a readable measure; the sample cards below get the full width */
 .sheet__body > p,
 .sheet__body > ul,
+.sheet__body > ol,
 .sheet__body > h3 { max-width: 62ch; margin-inline: auto; }
 .sheet__body h3 {
   font-size: 13px; font-family: var(--font-sans); font-weight: 700;
@@ -1348,9 +1349,15 @@ body[data-headfont="passion"] .neon__reflection {
 }
 /* prose bullets only — the brand wall and headline routes are lists too, and
    `display: table` here was quietly flattening them into single columns */
-.sheet__body ul:not(.brands__list):not(.routes__list):not(.logos__grid) {
+.sheet__body ul:not(.brands__list):not(.routes__list):not(.logos__grid),
+.sheet__body ol {
+  /* display:table shrinks the box to its content so it can be centred as a
+     block while its items stay left-aligned under each other — the prose
+     around it is centred, and a left-aligned list inside a centred column
+     otherwise hugs the left edge. */
   margin: 0 auto 1.2em; padding-left: 1.15em; display: table;
 }
+.sheet__body ol { padding-left: 1.5em; }   /* two-digit room for the markers */
 .sheet__body li { margin-bottom: .5em; }
 
 .sheet__excerpt {
