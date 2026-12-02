@@ -260,7 +260,11 @@ body[data-theme="journal"] .texture { opacity: 1; }
      strip uneven with the one above it as the window changed. */
   min-height: min(42svh, 340px);
   display: flex; flex-direction: column; justify-content: center; align-items: center;
-  padding-top: clamp(36px, 7vh, 76px);
+  /* Carries the whole gap between the nav rule and the headline now that the
+     min-height has no slack to add to it. Raised to put back the breathing
+     room that slack used to supply — it's padding, so it only opens the top
+     and leaves the measured gap below the logo strip alone. */
+  padding-top: clamp(46px, 8.4vh, 88px);
   padding-bottom: clamp(30px, 5vh, 56px);
 }
 
@@ -576,6 +580,9 @@ body[data-theme="passion"] .hero__logos img { filter: invert(1); opacity: .7; }
    sheet over the same vertical range and at the same scale, so a single
    height here keeps them in proportion — "Play" has a descender and "Work"
    does not, and trimming each tightly would have made Work look larger.
+   The 14.5° back-slant Jacob wrote them with was sheared out of the artwork
+   itself, not with a CSS skew: a skew here would lean the box and the
+   anti-aliasing with it, and would fight the opacity transition.
    Opacity stands in for the colour change the text labels used. */
 .segmented__btn img {
   display: block;
