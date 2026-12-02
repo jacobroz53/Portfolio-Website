@@ -1319,6 +1319,15 @@ body[data-headfont="passion"] .neon__reflection {
 }
 .sheet__meta dd { margin: 0; font-size: 15.5px; }
 
+/* The renderer sets `hidden` on these two when a piece supplies no tags or no
+   meta rows. The browser's own [hidden] rule is display:none, but it loses to
+   the display:flex and display:grid above on specificity — so an empty piece
+   still paid the 22px and 26px bottom margins, and .sheet__meta still drew its
+   border-top as a stray hairline under the title. These restate it where it
+   wins. */
+.sheet__tags[hidden],
+.sheet__meta[hidden] { display: none; }
+
 .sheet__body {
   max-width: 780px; margin: 0 auto;
   font-size: clamp(16px, 1.7vw, 18px); line-height: 1.7;

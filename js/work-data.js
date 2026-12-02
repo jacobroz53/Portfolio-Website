@@ -88,13 +88,16 @@ const WORK_DATA = {
       },
       accent: '#475724',
 
-      tags: ['Instagram', 'Brand voice', 'Campaign', 'Consumer'],
-      meta: [
-        { label: 'Client', value: 'Foster Grant®' },
-        { label: 'Role', value: 'Copywriter' },
-        { label: 'Line', value: '15 schools, 2 frames' },
-        { label: 'Channels', value: 'Email · Social · Web' }
-      ],
+      /* The pills and the key/value table are off for this piece. The renderer
+         hides each one when its array is empty, so the values are parked here
+         rather than deleted — put them back inside the brackets to restore.
+
+           tags: ['Instagram', 'Brand voice', 'Campaign', 'Consumer']
+           meta: { Client: 'Foster Grant®' }, { Role: 'Copywriter' },
+                 { Line: '15 schools, 2 frames' },
+                 { Channels: 'Email · Social · Web' }                        */
+      tags: [],
+      meta: [],
       body: [
         'Foster Grant’s Collegiate line is one pair of sunglasses in fifteen school colourways. I wrote the launch voice across every channel it appeared in.',
 
