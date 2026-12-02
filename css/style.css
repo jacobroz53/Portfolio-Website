@@ -1695,6 +1695,12 @@ body[data-theme="passion"] .logos__cell {
   font-size: clamp(16px, 1.75vw, 18.5px);
   line-height: 1.5;
   margin: 0 0 12px;
+  /* Social copy is written in deliberate lines — a break before the CTA, a
+     break before the link. Posts are stored with those newlines in them, so
+     honour them here rather than flattening the post into one paragraph.
+     pre-line, not pre: it keeps the breaks and still collapses the indentation
+     the data file is written with. */
+  white-space: pre-line;
 }
 .post__meta {
   font-family: var(--font-sans);
