@@ -437,8 +437,12 @@ const WORK_DATA = {
       placeholder: false,
 
       media: {
+        /* Five of the thirty-one as product cards, fanned — the same device as
+           the emails and social tiles. Each mark is scaled by the optical --s
+           values already tuned for the hero logo strip, and sits in the left
+           of its card, which is the part the next card does not cover. */
         image: 'img/fgx/tile.jpg',
-        alt: 'Logos of brands written for at FGX International'
+        alt: 'Five Foster Grant licensed eyewear styles as cards — IRONMAN, Nine West, Disney, Rawlings and True Religion — fanned on a dark background'
       },
       hero: {
         image: 'img/fgx/wall.jpg',
