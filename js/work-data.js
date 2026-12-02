@@ -1146,168 +1146,17 @@ const WORK_DATA = {
           note: 'A mix of created and curated posts — some written around an asset the client supplied, some written around an article worth passing on.'
         } },
 
-        { fineprint: 'Written as a copywriter at StellaPop, an advertising agency. The copy below is mine; the images, designed cards and offers that ran with these posts were produced by other people and are not reproduced here. Dates are as the posts were published.' },
+        { fineprint: 'Written as a copywriter at StellaPop, an advertising agency. The copy is mine; the photography, the designed cards and the offers that ran with these posts were produced by other people.' },
 
-        /* ------------------------------ StellaPop ----------------------------- */
-        { heading: 'StellaPop — the agency itself' },
-        'Business management consulting. Twitter. The house voice: confident, a little wry, fond of a sports or kitchen metaphor and willing to run it all the way out.',
+        { heading: 'The posts' },
+        'Thirty-nine of them, grouped by client, as they ran.',
 
-        { caption: { school: 'Twitter · Mar 17',
-          text: 'A great team has a hive mind mentality, each individual filling their role and helping the next person. One player isn\'t going to win a team sport on their own.' } },
-
-        { caption: { school: 'Twitter · Mar 22',
-          text: 'Big shots are only little shots that kept on shooting. StellaPop is 20 and counting. If you want to make it to the big league, we\'ve got your back.',
-          note: 'The anniversary post. The brag is carried by the proverb, so the number can be said once and left alone.' } },
-
-        { caption: { school: 'Twitter · Mar 24',
-          text: 'In 2015, Warriors coach Steve Kerr turned Steph Curry from a great 3-point shooter into the best shooter of all time by letting him shoot more as part of the gameplan. If you see potential in your employees, don\'t suppress it; nurture it.' } },
-
-        { caption: { school: 'Twitter · Jun 1',
-          text: 'Eat mindfully. Too often do we eat our meals with our eyes glued to a screen. Take time to unplug and simply enjoy the feeling of eating.' } },
-
-        { caption: { school: 'Twitter · Jun 4',
-          text: 'With over two decades of experience, we\'ve solidified our process for adapting, innovating, and creating sizzling content that lasts. We\'re Michelin Star marketers, always serving up somethin\' hot.' } },
-
-        { caption: { school: 'Twitter · Jun 5',
-          text: 'Creative thinking and managerial leadership – ingredients even Gordon Ramsey would like. Visit our website to see what\'s cookin\' ▶',
-          note: 'Ran with a link card to stellapop.com, which is why the line stops at the invitation instead of explaining the service.' } },
-
-        { caption: { school: 'Twitter',
-          text: 'It turns out the secret to being a genius is... chocolate? You don\'t have to tell us twice. 🍫' } },
-
-        /* --------------------------- District Offices ------------------------- */
-        { heading: 'District Offices — coworking, Washington DC' },
-        'Twitter. Local to the point of being a neighbour: the weather, the galleries, the view down the street. The product is a desk, so the copy sells the city the desk is in.',
-
-        { caption: { school: 'Twitter · Apr 8',
-          text: 'Let\'s hope these April showers come through on the promise of May flowers. 🌧🌷🌻' } },
-
-        { caption: { school: 'Twitter · Apr 11',
-          text: 'Ensure your business has an optimal environment to sustain progress. You\'ve done a great job getting your budding business going – now it\'s time for it to bloom.\n\nDistrict Offices 👉 Your #DC Biz',
-          note: 'Three days after the showers post, so "bloom" is already paid for. The tagline sits on its own line to read as a sign-off rather than a clause.' } },
-
-        { caption: { school: 'Twitter · May 30',
-          text: 'Incredible staff. Incredible space. Incredible locations. We\'re here to help you make incredible things happen. 🙌' } },
-
-        { caption: { school: 'Twitter · Jun 4',
-          text: 'Throughout June, you can enjoy the 15th Annual @ExposedDC Photography Show in partnership with @FOtheStory and Lost Origins Gallery in an outdoor installation at @EatAtElle in #MountPleasantDC! Get all the exhibit details here:',
-          note: 'Curated, not created. A coworking brand earns its place in a local feed by being useful about the neighbourhood, not by mentioning desks.' } },
-
-        { caption: { school: 'Twitter · Jun 7',
-          text: 'Failing is an opportunity for growth – and you can\'t fail if you don\'t try.' } },
-
-        /* ----------------------------- CAVU Advisors -------------------------- */
-        { heading: 'CAVU Advisors — accounting for government contractors' },
-        'Twitter. The narrowest audience of the eight, and the one where plain explanation beats personality. An ICS proposal is a real deadline for these readers; the copy earns trust by knowing what one is.',
-
-        { caption: { school: 'Twitter · May 11',
-          text: 'Calculating your work\'s actual rates as a contractor takes time, but it\'s time well spent. You should be getting paid fairly for your work – don\'t eyeball estimates for your projects.' } },
-
-        { caption: { school: 'Twitter · May 29',
-          text: 'Submitting a compliant and adequate ICS Proposal is necessary to your success as a government contractor. The advisors at CAVU are well-versed in what it takes to reach these requirements and want to make these submissions as easy as possible for you.' } },
-
-        { caption: { school: 'Twitter · Jun 3',
-          text: 'GovCon Industry Term: A horizontal merger is a merger between companies with similar products, as opposed to a vertical merger, which consolidates the supply line of a product.',
-          note: 'A running format. Define one term, sell nothing, and the account becomes worth following.' } },
-
-        { caption: { school: 'Twitter · Jun 5',
-          text: 'Whether it\'s filling and submitting your ICS forms or evaluating your firm\'s financials, our CAVU accountants work through and through to support any of your financial needs.' } },
-
-        { caption: { school: 'Twitter · Jun 8',
-          text: 'Carrying out proper due diligence will go a long way. You need to evaluate if your target is a strategic fit. Here you look for: debts, tax issues, supplier contracts, employee contracts, legal proceedings, etc.' } },
-
-        /* --------------------------- Freed Photography ------------------------ */
-        { heading: 'Freed Photography — school and event photography, DMV' },
-        'Twitter. Sold to schools, but written for parents, which is the tension in every line: the buyer signs the contract and the parent decides whether the photos were any good.',
-
-        { caption: { school: 'Twitter · Apr 6',
-          text: 'Say "cheese" and click is a thing of the past. Freed is setting a higher standard. We take photos parents love — and what parents love, schools love!\nGet more from your school photography. You\'ll jump for joy when you see the difference.\n\nLet\'s chat: bit.ly/2Q24olC',
-          note: '"What parents love, schools love" is the whole pitch to a school in six words — the decision-maker is told that the people they answer to will be happy.' } },
-
-        { caption: { school: 'Twitter · Apr 16',
-          text: '🎭 Nothing can replace the feeling of watching a live performance, but you can get close to it this weekend at this virtual play reading! Learn about the event supporting original playwrights of the DMV here:' } },
-
-        { caption: { school: 'Twitter · May 3',
-          text: 'Got big plans for May? We say go BIGGER or go home!\nEach kid is unique; shouldn\'t their photography be too? See the difference a bit of craftsmanship makes. ☀️🚀' } },
-
-        /* ---------------------- Southwest Women’s Oncology -------------------- */
-        { heading: 'Southwest Women’s Oncology & Health — Albuquerque' },
-        'Facebook. A gynecologic oncology practice, which means the reader may well have been diagnosed this month. No exclamation marks, no sell, no brightness. Short sentences, second person, and a useful thing to do today.',
-
-        { caption: { school: 'Facebook · April 6',
-          text: 'After diagnosis, make an effort to maintain your routine as much as possible.\nStaying involved with your everyday work and hobbies can improve your energy levels, mental health, and help manage cancer and treatment-related stress.' } },
-
-        { caption: { school: 'Facebook · April 8',
-          text: 'Our thoughts can get overwhelming, and when that happens, it helps to write them down. 📖✏️\nKeeping a journal will help you organize your thoughts, clear your head, and see things more clearly.' } },
-
-        { caption: { school: 'Facebook · April 9',
-          text: 'Not only do we provide high-tech treatments, but we can direct you to support groups as well.\nJoin other patients to explore, discuss, encourage, and share when and how you want.\nFind a list of our recommended resources here: https://bit.ly/3iDmiWc',
-          note: '"When and how you want" is doing the work. A newly diagnosed reader is being handed decisions all day; the line gives one back.' } },
-
-        { caption: { school: 'Facebook · April 13',
-          text: 'It always helps to talk to someone who knows what you\'re going through.\nYou may have a friend or family member who has had cancer and can empathize in a way others can\'t – don\'t be afraid to reach out to them.' } },
-
-        { caption: { school: 'Facebook · April 15',
-          text: 'Never hesitate to ask your doctor questions – even if they are uncomfortable or embarrassing. Any concern about your health and wellbeing is a doctor\'s top priority. 💬 Ask now, so you\'ll know later.' } },
-
-        { caption: { school: 'Facebook · April 16',
-          text: 'Cancer is a heavy burden to bear, but you won\'t have to carry it all alone.\nSWWO will walk with you every step of the way, being the shoulder you can reliably lean on. ❤️\nMeet the amazing women on our care team: https://bit.ly/3r6khWt',
-          note: 'The one post that introduces the practice rather than offering advice — and it still opens on the reader, not the clinic.' } },
-
-        { caption: { school: 'Facebook · June 3',
-          text: 'Do you find it easier to express yourself on paper? Journaling is a mindful, clarifying way to record your thoughts, feelings, and experiences as they happen. Try it, and reward yourself by looking back over past entries to see how far you\'ve come.' } },
-
-        /* ----------------------------- CEO Tools 2.0 -------------------------- */
-        { heading: 'CEO Tools 2.0 — executive coaching, by Aprio' },
-        'Facebook. Built around Jim Canfield\'s book, so the voice is a practitioner\'s, not a brand\'s. "Jim\'s Take" became the recurring format: one opinion, stated flatly, no hedge.',
-
-        { caption: { school: 'Facebook · May 19',
-          text: 'Jim\'s Take: Never set goals for others without their involvement. People will work harder to achieve the goals they create themselves, especially when working in a group.' } },
-
-        { caption: { school: 'Facebook · May 23',
-          text: '#Businessleadership is about motivating, setting direction, and getting your team to understand your vision. Do you have what it takes? CEO Tools 2.0 will give you the knowledge you\'re seeking.' } },
-
-        { caption: { school: 'Facebook · June 2',
-          text: 'Jim\'s Take: Walking the Four Corners (W4C) of your business space is essential to improving operations. Ask staff for their recommendations or suggestions – you\'ll be rewarded with valuable insight and solutions otherwise overlooked.',
-          note: 'Naming the method — Four Corners, W4C — is the point. A reader who wants the rest of the system has to go and buy it.' } },
-
-        { caption: { school: 'Facebook · June 7',
-          text: 'Not many understand the CEO life, but author Jim Canfield does. He\'s held multiple CEO positions over his career and decided it\'d be a waste not to share what he\'s learned. Order your copy of CEO Tools 2.0 here: https://amzn.to/2Zrp33x' } },
-
-        { caption: { school: 'Facebook · June 8',
-          text: 'Stop sitting so much. The average person sits 9.3 hours per day compared to 7.7 hours per day of sleep, which wreaks havoc on our health, wellness, and state of mind.' } },
-
-        /* ----------------------------- Optimum Human -------------------------- */
-        { heading: 'Optimum Human — performance gym, Albuquerque' },
-        'Twitter. A high-end membership, so the copy sounds like a clinic rather than a gym: technology, recovery, longevity, a consultation before anyone touches a weight.',
-
-        { caption: { school: 'Twitter · May 25',
-          text: 'Equipped with state-of-the-art, scientifically validated fitness technology and recovery tools, the Optimum Human Performance Center is a performance, recovery, and longevity center all under one roof.' } },
-
-        { caption: { school: 'Twitter · May 26',
-          text: 'Physical health and mental health are intertwined, all starting with sleep, nutrition, and activity - what we like to call the Performance Triad.',
-          note: 'The same subject the oncology account handles in a whisper, sold here as a named framework. Nothing but register separates them.' } },
-
-        { caption: { school: 'Twitter · Jun 1',
-          text: 'Everyone\'s unique, and there\'s no "one size fits all" workout program. An Optimum Human membership starts with a consultation to get to know you and your goals – the first steps to becoming the best version of you.' } },
-
-        /* ------------------------ Gittleson Zuppas Realty --------------------- */
-        { heading: 'Gittleson Zuppas Medical Realty' },
-        'LinkedIn, and written for it. The reader is a physician choosing where to put a practice, so the posts carry actual criteria rather than atmosphere.',
-
-        { caption: { school: 'LinkedIn',
-          text: 'When searching for a new market to expand into, consider the following:\n- Population density & growth\n- Percent of population with college degrees\n- Median household income\n- Median age & percentage of those over 55\n- Payer mix (privately insured, publicly insured, not insured)',
-          note: 'A list a physician can act on, ending on payer mix — the one item a general commercial broker would not have thought to include.' } },
-
-        { caption: { school: 'LinkedIn',
-          text: 'Location and logistics are two of the many deciding factors we help you with. Every physician has different needs for their practice, and we make sure they are met and then some.' } },
-
-        { caption: { school: 'LinkedIn',
-          text: 'Excessive use of digital devices isn\'t good for anyone - let alone children. Researchers in Finland found that this usage can even hinder child development for kids under 5. So let\'s put down our tablets, turn off our phones, and spend time enjoying Memorial Day Weekend.',
-          note: 'The holiday post. A medical brokerage has no business wishing anyone a happy Memorial Day, so it arrives through a study instead.' } },
-
-        { caption: { school: 'LinkedIn',
-          text: 'With over 50 properties under our management to choose from, you can be sure to find a practice space that\'ll cover all your bases. Give us a call or view our listings online: gzrealty.net/property/' } }
+        { pdf: {
+          src: 'files/social-media-snippets.pdf',
+          title: 'Social Media Copy Clips — thirty-nine posts for eight StellaPop clients',
+          note: '34 pages · 13 MB',
+          linkLabel: 'Open the PDF in a new tab'
+        } }
       ],
       excerpt: null,
       link: null

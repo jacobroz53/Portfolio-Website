@@ -32,17 +32,19 @@
 <!-- Journal-only paper texture (CSS gradients, zero image weight) -->
 <div class="texture" aria-hidden="true"></div>
 
-<!-- Play-only drifting mist. Four soft colour fields that screen over the dark
-     theme and drift on their own clocks. Decorative, so aria-hidden; it sits
-     at z-index 0 like .texture, which puts it under <main> without needing a
-     z-index on anything else. -->
-<div class="mist" aria-hidden="true">
-  <span class="mist__cloud mist__cloud--a"></span>
-  <span class="mist__cloud mist__cloud--b"></span>
-  <span class="mist__cloud mist__cloud--c"></span>
-  <span class="mist__cloud mist__cloud--d"></span>
-  <span class="mist__cloud mist__cloud--e"></span>
-</div>
+<!-- The vaporwave mist for the Play theme, parked rather than deleted. Five
+     drifting colour fields plus a scanline; the .mist rules are all still in
+     css/style.css, commented out in one piece. To bring it back, uncomment
+     both. (No nested comments inside: HTML comments do not nest.)
+
+  <div class="mist" aria-hidden="true">
+    <span class="mist__cloud mist__cloud--a"></span>
+    <span class="mist__cloud mist__cloud--b"></span>
+    <span class="mist__cloud mist__cloud--c"></span>
+    <span class="mist__cloud mist__cloud--d"></span>
+    <span class="mist__cloud mist__cloud--e"></span>
+  </div>
+-->
 
 <!-- ============================== NAV ============================== -->
 <header class="nav" id="top">

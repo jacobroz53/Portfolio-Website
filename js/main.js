@@ -80,6 +80,61 @@
           ul.appendChild(li);
         });
         container.appendChild(ul);
+      } else if (block && block.pdf) {
+        /* A whole document, embedded rather than cut into pictures.
+           The <iframe> hands the file to the browser's own PDF viewer, which
+           scrolls, zooms and prints for free — but only on desktop. iOS Safari
+           renders page one of a framed PDF and will not scroll it, and Android
+           Chrome generally refuses to render one inline at all. So the frame is
+           hidden under 760px by CSS and the link below it carries the weight
+           there. The link is present at every size: it is the honest control
+           either way, and it is also the only thing a browser with no PDF
+           support ever sees.
+
+           src is only set here, as the sheet is built, so the file is not
+           fetched until someone actually opens this project. */
+        var pf = block.pdf;
+        var dfig = el('figure', 'doc');
+        var frame = document.createElement('iframe');
+        frame.className = 'doc__frame';
+        frame.title = pf.title || 'Document';
+        frame.loading = 'lazy';
+        dfig.appendChild(frame);
+
+        /* The src is withheld until the frame is actually on screen. A hidden
+           iframe still downloads its src in Chrome, and on the phone — where
+           the frame is display:none and the link does the work — that is 13MB
+           fetched for something nobody can see. Asking the frame for its own
+           computed display keeps the breakpoint in the stylesheet, where the
+           rest of the layout's breakpoints live, instead of copying the
+           number into here where the two could drift apart.
+           #view=FitH fits the page to the frame's width; navpanes=0 starts
+           Chrome's viewer with its thumbnail rail collapsed, which otherwise
+           takes about a third of the width. */
+        (function (f, src) {
+          var done = false;
+          function tryLoad() {
+            if (done || !f.isConnected) { return; }
+            if (getComputedStyle(f).display === 'none') { return; }
+            done = true;
+            f.src = src + '#view=FitH&navpanes=0';
+            window.removeEventListener('resize', tryLoad);
+          }
+          requestAnimationFrame(tryLoad);
+          /* a phone turned on its side can cross the breakpoint after the
+             sheet is already open */
+          window.addEventListener('resize', tryLoad);
+        }(frame, pf.src));
+
+        var dcap = el('figcaption', 'doc__cap');
+        if (pf.note) { dcap.appendChild(el('p', 'doc__note', pf.note)); }
+        var dlink = el('a', 'doc__link', pf.linkLabel || 'Open the PDF');
+        dlink.href = pf.src;
+        dlink.target = '_blank';
+        dlink.rel = 'noopener';
+        dcap.appendChild(dlink);
+        dfig.appendChild(dcap);
+        container.appendChild(dfig);
       } else if (block && block.asset) {
         var a = block.asset;
         var fig = el('figure', 'asset'
