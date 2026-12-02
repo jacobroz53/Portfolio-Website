@@ -126,21 +126,17 @@ const WORK_DATA = {
         {
           id: 'email',
           label: 'Email',
+          /* Just the two banners. The alt text stays — it is not shown, and it
+             is the only thing a screen reader gets from an image of type. */
           blocks: [
-            'Two sends: one introducing the collection, one built for College Colors Day. Small formats, where a headline has about three words to earn the click.',
-
             { asset: {
               image: 'img/collegiate/email-2.jpg',
-              alt: 'Collegiate Collection email banner reading “Are You Game-Day Ready?” over a football field',
-              label: 'Collection launch',
-              note: 'The headline asks a question the reader answers by clicking. “Anywhere, anytime” is doing the quiet work underneath — widening the product past Saturday afternoon, so it isn’t something you buy for one day a week.'
+              alt: 'Collegiate Collection email banner reading “Are You Game-Day Ready?” over a football field'
             } },
 
             { asset: {
               image: 'img/collegiate/email-1.jpg',
-              alt: 'College Colors Day email banner reading “Warning: may cause extreme team spirit”',
-              label: 'College Colors Day',
-              note: 'Borrowing the form of a product warning label lets the enthusiasm land as a joke instead of a boast. Written sincerely — “show your team spirit!” — the same sentiment is unreadable.'
+              alt: 'College Colors Day email banner reading “Warning: may cause extreme team spirit”'
             } }
           ]
         },
