@@ -83,6 +83,20 @@
           ul.appendChild(li);
         });
         container.appendChild(ul);
+      } else if (block && block.pointer) {
+        /* A drawn arrow from a sentence down to the thing it is talking about.
+           Decorative and aria-hidden: the sentence above it already says
+           "you can click to toggle", so a screen reader loses nothing. */
+        var pw = el('div', 'pointer');
+        pw.setAttribute('aria-hidden', 'true');
+        pw.insertAdjacentHTML('beforeend',
+          '<svg class="pointer__svg" viewBox="0 0 132 92" fill="none"' +
+          ' stroke="currentColor" stroke-width="3" stroke-linecap="round"' +
+          ' stroke-linejoin="round" focusable="false">' +
+          '<path d="M6 5c20 43 52 71 112 77"/>' +
+          '<path d="M101 71 118 82 100 90"/>' +
+          '</svg>');
+        container.appendChild(pw);
       } else if (block && block.pdf) {
         /* A whole document, embedded rather than cut into pictures.
            The <iframe> hands the file to the browser's own PDF viewer, which

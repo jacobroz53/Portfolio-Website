@@ -1380,6 +1380,28 @@ body[data-headfont="passion"] .neon__reflection {
   color: color-mix(in srgb, var(--accent-piece, var(--fg)) 62%, var(--fg));
 }
 
+/* ---- A drawn arrow pointing down at the channel toggle -------------------
+   .segmented--inline below is min(100%, 380px) and centred, so its left edge
+   sits 190px left of centre. The arrow is centred too, then translated by its
+   own half-width plus that 190 — which lands its tip just short of the pill
+   and keeps it there as the sheet changes width, with no second number to
+   keep in step. Below 720px the pill is near full width, there is no room
+   beside it, and the arrow is dropped.
+   -------------------------------------------------------------------------- */
+.pointer {
+  --aw: clamp(78px, 9vw, 116px);
+  width: var(--aw);
+  /* The negative bottom margin is what lets the arrow hang down into the
+     toggle's own row rather than stacking above it: without it the tip
+     pointed at empty space above the pill. -0.63 of the width is the arrow's
+     height minus the overlap it needs, so the two stay in step as it scales. */
+  margin: 26px auto calc(-0.63 * var(--aw));
+  transform: translateX(calc(-184px - 50%));
+  color: color-mix(in srgb, var(--fg) 88%, transparent);
+}
+.pointer__svg { display: block; width: 100%; height: auto; }
+@media (max-width: 720px) { .pointer { display: none; } }
+
 .sheet__section { animation: panel-in 420ms var(--ease-out) both; }
 .sheet__section:focus-visible { outline-offset: 6px; }
 

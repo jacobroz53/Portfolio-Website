@@ -124,7 +124,9 @@ const WORK_DATA = {
 
         'For example, the emails that were sent out to our existing database used broader college sports fan language, while Instagram captions and e-commerce product descriptions incorporated specific lingo &amp; references only known by each university’s students &amp; diehard fans.',
 
-        'You can click to toggle between each channel!'
+        'You can click to toggle between each channel!',
+
+        { pointer: true }
       ],
 
       /* ---- Channels. Each becomes a tab inside the project window. -------- */
