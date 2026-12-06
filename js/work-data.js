@@ -743,7 +743,7 @@ const WORK_DATA = {
     {
       id: 'fgx-emails',
       eyebrow: 'Readers.com & Foster Grant',
-      title: 'The inbox is a hard room',
+      title: 'Promotional Emails',
       summary: 'Thirteen promotional sends for two eyewear brands, where the whole pitch is a subject line, a preheader and about nine words of headline.',
       footnote: '',          /* parked: '13 sends · 2 brands' */
       placeholder: false,
