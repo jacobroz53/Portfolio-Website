@@ -1034,6 +1034,10 @@ body[data-headfont="passion"] .neon__reflection {
   border-top: 1px solid var(--line);
   font-family: var(--font-sans); font-size: 13px; color: var(--fg-soft);
 }
+/* A tile with no footnote has nothing for the rule to divide, so the rule goes
+   and the arrow sits alone. The padding stays: it keeps the arrow off the
+   summary on a short card. */
+.tile__foot--bare { border-top: 0; }
 .tile__arrow {
   display: inline-grid; place-items: center;
   width: 30px; height: 30px; border-radius: 50%;

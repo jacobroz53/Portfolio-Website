@@ -410,8 +410,13 @@
     var foot = el('div', 'tile__foot');
     if (item.placeholder) {
       foot.appendChild(el('span', 'chip', '[PLACEHOLDER]'));
+    } else if (item.footnote) {
+      foot.appendChild(el('span', null, item.footnote));
     } else {
-      foot.appendChild(el('span', null, item.footnote || ''));
+      /* No stat to show: drop the span entirely rather than centring an empty
+         one (flex gap still counts it, which would nudge the arrow off-centre),
+         and let the CSS take the rule above it away too. */
+      foot.classList.add('tile__foot--bare');
     }
     var arrow = el('span', 'tile__arrow');
     arrow.setAttribute('aria-hidden', 'true');

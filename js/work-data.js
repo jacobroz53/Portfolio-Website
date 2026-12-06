@@ -70,7 +70,10 @@ const WORK_DATA = {
       eyebrow: 'Foster Grant®',
       title: 'Omnichannel Collection Launch',
       summary: 'Email, social, and e-commerce product copy for the Foster Grant® Collegiate Collection launch.',
-      footnote: '15 schools · 3 channels',
+      /* Empty footnote drops both the line and the rule above it — see
+         .tile__foot--bare. Parked, in case the stat is wanted back:
+         footnote: '15 schools · 3 channels', */
+      footnote: '',
       placeholder: false,
 
       /* The campaign's own key art, used on the tile. */
