@@ -118,6 +118,16 @@
                alt="A Few Brands I’ve Written For"
                width="1000" height="85" decoding="async">
         </picture>
+        <!-- Hand-drawn rule under the line. Drawn rather than a border so it
+             can wobble and lift to the right the way a pen does. Stroke width
+             is matched to the artwork's own: the lettering runs ~5px wide in a
+             1000px-wide file, which is ~2px once the image is scaled to fit
+             here. aria-hidden — the <img> above already carries the words. -->
+        <svg class="hero__brands-rule" viewBox="0 0 400 14" fill="none"
+             stroke="currentColor" stroke-width="2.05" stroke-linecap="round"
+             aria-hidden="true" focusable="false">
+          <path d="M3 9.6c54-3.4 109 1.8 164-.9 58-2.9 116 .9 231-4.5"/>
+        </svg>
       </h2>
       <ul class="hero__logos">
         <li style="--s:1.5"><img src="img/logos/french-connection.png" alt="French Connection" width="200" height="113" loading="lazy" decoding="async"></li>

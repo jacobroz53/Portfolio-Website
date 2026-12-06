@@ -430,6 +430,8 @@ body[data-theme="passion"] .mist__cloud {
 }
 body[data-theme="passion"] .hero__hand,
 body[data-theme="passion"] .hero__brands-hand { filter: brightness(0) invert(1); }
+/* the artwork above is inverted to white here, so the drawn rule follows it */
+body[data-theme="passion"] .hero__brands-rule { color: #fff; }
 /* keep this breakpoint in step with the media attribute on the <source> in
    index.html — below it the artwork becomes the two-line version */
 @media (max-width: 640px) { .hero__hand { width: min(100%, 520px); } }
@@ -489,10 +491,21 @@ body[data-theme="passion"] .hero__brands-hand { filter: brightness(0) invert(1);
 }
 .hero__brands-hand {
   display: block;
-  width: min(100%, 340px);
+  width: min(100%, 408px);
   height: auto;
   margin-inline: auto;
   transition: filter var(--theme-t) var(--ease);
+}
+/* Same width as the lettering above it, so the two track together at every
+   viewport. The colour is the pen sampled out of the artwork, not --fg: it
+   has to read as the same ink, and --fg is a cooler near-black. */
+.hero__brands-rule {
+  display: block;
+  width: min(100%, 408px);
+  height: auto;
+  margin: 6px auto 0;
+  color: #33221b;
+  transition: color var(--theme-t) var(--ease);
 }
 .hero__logos {
   --logo-h: clamp(22px, 3.1vw, 42px);
