@@ -1874,6 +1874,18 @@ body[data-theme="passion"] .logos__cell {
 }
 .post:last-child { margin-bottom: 0; }
 
+/* A post shown as a live screenshot stacks instead of sitting side by side:
+   the Instagram frame is close to 2:1, and squeezed into the thumbnail slot it
+   would be a stripe. Full width across the top, copy underneath. */
+.post--live { display: block; }
+.post__live {
+  display: block;
+  width: 100%; height: auto;
+  margin-bottom: clamp(14px, 1.8vw, 18px);
+  border-radius: calc(var(--radius) - 6px);
+  background: var(--bg-sunk);
+}
+
 .post__shot {
   flex: none;
   width: clamp(120px, 26%, 230px);

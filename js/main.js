@@ -311,11 +311,27 @@
         /* A writing sample shown as a card. Inserted as text, never parsed as
            markup, so quotes and emoji in real copy survive intact. */
         var c = block.caption;
-        var card = el('div', 'post');
+        var card = el('div', 'post' + (c.live ? ' post--live' : ''));
+
+        /* A screenshot of the post as it actually ran. It goes across the top
+           of the card rather than beside the copy: the frame is a wide one, and
+           at thumbnail width the caption inside it would be unreadable. The
+           copy still appears underneath in full size — the screenshot is the
+           proof that it shipped, not the place anyone reads it. */
+        if (c.live) {
+          var liveShot = document.createElement('img');
+          liveShot.className = 'post__live';
+          liveShot.src = c.live;
+          liveShot.alt = c.alt || '';
+          liveShot.loading = 'lazy';
+          liveShot.decoding = 'async';
+          liveShot.width = 1620; liveShot.height = 866;
+          card.appendChild(liveShot);
+        }
 
         /* lazy — these sit inside a closed window, so they cost nothing until
            someone actually opens the project */
-        if (c.image) {
+        if (!c.live && c.image) {
           var shot = document.createElement('img');
           shot.className = 'post__shot';
           shot.src = c.image;

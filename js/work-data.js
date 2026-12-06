@@ -158,8 +158,56 @@ const WORK_DATA = {
           label: 'Social',
           blocks: [
             'Fifty captions across fifteen schools and two frame styles. Every post followed one structure — hook, featured-product line, four hashtags — tight enough to hand to a social team, loose enough that no two read alike.',
-            'Twenty-three of them, shown as delivered.',
+            'Five of them as they ran on @fostergrant, and nineteen more as they were delivered.',
 
+        /* ---- Live on @fostergrant -------------------------------------
+           Screenshots of five posts as they actually ran. Where one of these
+           duplicated a written caption below, the written one was removed —
+           the live frame is the better version of the same exhibit. The copy
+           is transcribed under each shot because the caption inside a 2:1
+           screenshot is too small to read at this width. ----------------- */
+        { caption: {
+          school: 'Kentucky · Shield',
+          live: 'img/collegiate/live-ken-shield.jpg',
+          alt: 'The post live on Instagram — @fostergrant, a model in Kentucky Wildcat shield sunglasses, the caption and hashtags beside it',
+          text: 'Smiling this big because the shield matches the shirt and the shirt matches Kroger Field 💙🤍',
+          featured: 'Foster Grant® Collegiate Kentucky Wildcat Shield Unisex Sunglasses 😎',
+          tags: '#FosterGrant #GoCats #BBN #CampusLife'
+        } },
+        { caption: {
+          school: 'Michigan · Shield',
+          live: 'img/collegiate/live-uom-crown.jpg',
+          alt: 'The post live on Instagram — @fostergrant, a model lifting gold University of Michigan shield sunglasses, the caption and hashtags beside it',
+          text: 'Putting on the gold shield frames like it’s a crown. Ann Arbor royalty 〰️💛',
+          featured: 'Foster Grant® Collegiate University of Michigan Wolverines Shield Unisex Sunglasses 😎',
+          tags: '#FosterGrant #GoBlue #UMich #CampusLife'
+        } },
+        { caption: {
+          school: 'Michigan · Shield',
+          live: 'img/collegiate/live-uom-stadium.jpg',
+          alt: 'The post live on Instagram — @fostergrant, a model in gold University of Michigan shield sunglasses against a fence, the caption and hashtags beside it',
+          text: 'Biggest stadium in the country deserves the boldest shades in the section. Go Blue!!! 〰️💛',
+          featured: 'Foster Grant® Collegiate University of Michigan Wolverines Shield Unisex Sunglasses 😎',
+          tags: '#FosterGrant #GoBlue #MaizeAndBlue #CollegeStudent'
+        } },
+        { caption: {
+          school: 'Michigan State · Shield',
+          live: 'img/collegiate/live-msu-shield.jpg',
+          alt: 'The post live on Instagram — @fostergrant, a model lifting green Michigan State shield sunglasses, the caption and hashtags beside it',
+          text: 'Ancient Spartans carried shields into battle. I wear mine with a bracelet stack and a smile 💚✨',
+          featured: 'Foster Grant® Collegiate Michigan State Spartans Shield Unisex Sunglasses 😎',
+          tags: '#FosterGrant #GoGreen #SpartanNation #CollegeLife'
+        } },
+        { caption: {
+          school: 'Wisconsin · Shield',
+          live: 'img/collegiate/live-wis-shield.jpg',
+          alt: 'The post live on Instagram — @fostergrant, two models in Wisconsin Badgers sunglasses with a basketball, the caption and hashtags beside it',
+          text: 'Shield on = Badger mode activated. Side effects include losing your voice by halftime 🕶️❤️',
+          featured: 'Foster Grant® Collegiate Wisconsin Badgers Unisex Sunglasses 😎',
+          tags: '#FosterGrant #OnWisconsin #Badgers #CollegeLife'
+        } },
+
+        /* ---- As delivered ------------------------------------------------ */
         { caption: {
           school: 'Florida · Way',
           image: 'img/collegiate/uof-1.jpg',
@@ -274,14 +322,6 @@ const WORK_DATA = {
           tags: '#FosterGrant #GoCoogs #CoogNation #GameDay'
         } },
         { caption: {
-          school: 'Wisconsin · Shield',
-          image: 'img/collegiate/wis-2.jpg',
-          alt: 'Model wearing Foster Grant® Collegiate Wisconsin Badgers Shield sunglasses',
-          text: 'Shield on = Badger mode activated. Side effects include losing your voice by halftime 🦡❤️',
-          featured: 'Foster Grant® Collegiate Wisconsin Badgers Shield Unisex Sunglasses 😎',
-          tags: '#FosterGrant #OnWisconsin #Badgers #CollegeLife'
-        } },
-        { caption: {
           school: 'Texas · Shield',
           image: 'img/collegiate/txs-1.jpg',
           alt: 'Model wearing Foster Grant® Collegiate Texas Longhorns Shield sunglasses',
@@ -304,30 +344,6 @@ const WORK_DATA = {
           text: 'Every Spartan needs a shield. mine just happens to have mirrored lenses. Go Green!!! 💚',
           featured: 'Foster Grant® Collegiate Michigan State Spartans Shield Unisex Sunglasses 😎',
           tags: '#FosterGrant #GoGreen #MSU #GameDay'
-        } },
-        { caption: {
-          school: 'Kentucky · Shield',
-          image: 'img/collegiate/ken-3.jpg',
-          alt: 'Model wearing Foster Grant® Collegiate Kentucky Wildcat Shield sunglasses',
-          text: 'Smiling this big because the shield matches the shirt and the shirt matches Kroger Field 💙🤍',
-          featured: 'Foster Grant® Collegiate Kentucky Wildcat Shield Unisex Sunglasses 😎',
-          tags: '#FosterGrant #GoCats #BBN #CampusLife'
-        } },
-        { caption: {
-          school: 'Michigan State · Shield',
-          image: 'img/collegiate/msu-1.jpg',
-          alt: 'Model wearing Foster Grant® Collegiate Michigan State Spartans Shield sunglasses',
-          text: 'Ancient Spartans carried shields into battle. I wear mine with a bracelet stack and a smile 💚✨',
-          featured: 'Foster Grant® Collegiate Michigan State Spartans Shield Unisex Sunglasses 😎',
-          tags: '#FosterGrant #GoGreen #SpartanNation #CollegeLife'
-        } },
-        { caption: {
-          school: 'Michigan · Shield',
-          image: 'img/collegiate/uom-2.jpg',
-          alt: 'Model wearing Foster Grant® Collegiate University of Michigan Wolverines Shield sunglasses',
-          text: 'Putting on the gold shield frames like it’s a crown. Ann Arbor royalty 〽️💛',
-          featured: 'Foster Grant® Collegiate University of Michigan Wolverines Shield Unisex Sunglasses 😎',
-          tags: '#FosterGrant #GoBlue #UMich #CampusLife'
         } },
         { caption: {
           school: 'Arkansas · Shield',
