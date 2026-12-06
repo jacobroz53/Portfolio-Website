@@ -483,12 +483,15 @@ const WORK_DATA = {
       meta: [],
 
       body: [
-        'FGX International owns and licenses eyewear brands. As a contract copywriter there, the brief changes with the label on the temple — and the label changes constantly.',
+        'One of my most important recurring roles at Foster Grant International is writing e-commerce optimized product descriptions + key features across our entire suite of owned brands, collabs, and partnerships.',
 
-        { heading: 'The discipline' },
-        'The hard part of a licensed portfolio is not volume. It is amnesia. Every brand arrives with a voice already sitting in the customer’s head, built by someone else over decades, and the copy has to meet it rather than overwrite it. Wrangler cannot sound like Betsey Johnson. A Disney frame for a seven-year-old cannot sound like a Rawlings frame for a ballplayer, even when the product underneath is nearly identical and the spec sheet is word for word the same.',
+        'These product descriptions are uploaded on various retailer websites and shopping apps like Walmart, Costco, Amazon, Kohls, Family Dollar, and more.',
 
-        'What stays constant is the structure — the mandated claims, the fixed fields, the character counts. What changes is everything the reader actually notices.',
+        'Every listing is built around SEO keywords, target-buyer framing, strict word and character limits, and brand voice – all while navigating tight legal guardrails.',
+
+        'Statistically, scratch and impact resistant lenses top what shoppers care about most. Other callouts like blue-light filtering and sustainability language come with strict rules on what we can and can’t say.',
+
+        'Before anything goes live, every description is reviewed by brand managers, our legal team, and licensors if needed.',
 
         { heading: 'The range' },
 
