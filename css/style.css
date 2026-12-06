@@ -503,7 +503,10 @@ body[data-theme="passion"] .hero__brands-rule { color: #fff; }
   display: block;
   width: min(100%, 408px);
   height: auto;
-  margin: 6px auto 0;
+  /* 1px, not 6 — the artwork and the SVG each carry a little transparent
+     padding of their own, so this is 5px of visible gap, not 1. Measured
+     ink-to-ink against lettering 33px tall. */
+  margin: 1px auto 0;
   color: #33221b;
   transition: color var(--theme-t) var(--ease);
 }
