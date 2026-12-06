@@ -452,7 +452,7 @@ const WORK_DATA = {
       id: 'fgx-brand-range',
       eyebrow: 'FGX International',
       title: '30 Brands. 1 Copywriter.',
-      summary: 'Copy for Foster Grant’s owned brands, collaborations, and partnerships with iconic brands through licensing agreements. 30+ distinct brand voices, all written under one roof by one copywriter (yours truly.)',
+      summary: 'E-commerce product copy for Foster Grant’s owned brands, collaborations, and partnerships with iconic brands through licensing agreements. 30+ distinct brand voices, all written under one roof by one copywriter (yours truly.)',
       footnote: '',          /* parked: '31 brands · 15 samples' */
       placeholder: false,
 
