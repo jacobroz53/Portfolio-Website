@@ -758,13 +758,17 @@ const WORK_DATA = {
       },
       accent: '#3d4654',
 
-      tags: ['Email', 'Subject lines', 'Retention', 'Promotional'],
-      meta: [
-        { label: 'Company', value: 'FGX International' },
-        { label: 'Role', value: 'Copywriter' },
-        { label: 'Brands', value: 'Readers.com, Foster Grant' },
-        { label: 'Sends', value: '13' }
-      ],
+      /* Pills and key/value table off, same as the other FGX pieces. The
+         renderer hides each block when its array is empty, so the values are
+         parked here rather than deleted.
+
+           tags: ['Email', 'Subject lines', 'Retention', 'Promotional']
+           meta: { Company: 'FGX International' },
+                 { Role: 'Copywriter' },
+                 { Brands: 'Readers.com, Foster Grant' },
+                 { Sends: '13' }                                            */
+      tags: [],
+      meta: [],
 
       body: [
         'Promotional email for two eyewear brands under the same roof. Thirteen sends, July through Black Friday.',
