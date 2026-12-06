@@ -11,7 +11,9 @@
        eyebrow: 'Category or format',     // small label at the top of the tile
        title: 'The project name',         // tile headline
        summary: 'One or two lines that make someone want to click.',
-       footnote: 'Year · Format',         // small text bottom-left of the tile
+       footnote: '',                     // small stat under the tile. Every live
+                                         // piece runs empty, which also drops the
+                                         // rule above it — see .tile__foot--bare.
        placeholder: true,                 // true shows a [PLACEHOLDER] chip — set false for real work
        tags: ['Tag one', 'Tag two'],      // optional; shown as pills in the detail sheet
        meta: [                            // optional; the key/value table in the sheet
@@ -70,10 +72,7 @@ const WORK_DATA = {
       eyebrow: 'Foster Grant®',
       title: 'Omnichannel Collection Launch',
       summary: 'Email, social, and e-commerce product copy for the Foster Grant® Collegiate Collection launch.',
-      /* Empty footnote drops both the line and the rule above it — see
-         .tile__foot--bare. Parked, in case the stat is wanted back:
-         footnote: '15 schools · 3 channels', */
-      footnote: '',
+      footnote: '',          /* parked: '15 schools · 3 channels' */
       placeholder: false,
 
       /* The campaign's own key art, used on the tile. */
@@ -454,7 +453,7 @@ const WORK_DATA = {
       eyebrow: 'FGX International',
       title: '30 Brands. 1 Copywriter.',
       summary: 'Copy for Foster Grant’s owned brands, collaborations, and partnerships with iconic brands through licensing agreements. 30+ distinct brand voices, all written under one roof.',
-      footnote: '31 brands · 15 samples',
+      footnote: '',          /* parked: '31 brands · 15 samples' */
       placeholder: false,
 
       media: {
@@ -740,7 +739,7 @@ const WORK_DATA = {
       eyebrow: 'Readers.com & Foster Grant',
       title: 'The inbox is a hard room',
       summary: 'Thirteen promotional sends for two eyewear brands, where the whole pitch is a subject line, a preheader and about nine words of headline.',
-      footnote: '13 sends · 2 brands',
+      footnote: '',          /* parked: '13 sends · 2 brands' */
       placeholder: false,
 
       media: {
@@ -960,7 +959,7 @@ const WORK_DATA = {
       eyebrow: 'Readers.com',
       title: 'Black Friday to Cyber Monday',
       summary: 'On-site copy for the holiday run — the homepage hero, the email-capture pop-up, and the nudge sitting next to the Add to Cart button.',
-      footnote: '3 moments · 7 placements',
+      footnote: '',          /* parked: '3 moments · 7 placements' */
       placeholder: false,
 
       media: {
@@ -1059,7 +1058,7 @@ const WORK_DATA = {
       eyebrow: 'New Design High School',
       title: 'Design the New World',
       summary: 'Homepage copy and concept for an NYC public high school that has to win students in a city where teenagers rank their own schools.',
-      footnote: 'Live site · NYC',
+      footnote: '',          /* parked: 'Live site · NYC' */
       placeholder: false,
 
       media: {
@@ -1149,7 +1148,7 @@ const WORK_DATA = {
       eyebrow: 'StellaPop',
       title: 'The feed owes you nothing',
       summary: 'Thirty-nine posts for eight agency clients — a gym, an oncology practice, a coworking company — where the copy is the only part of the post that is yours.',
-      footnote: '39 posts · 8 brands',
+      footnote: '',          /* parked: '39 posts · 8 brands' */
       placeholder: false,
 
       media: {
