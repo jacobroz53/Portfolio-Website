@@ -493,10 +493,9 @@ const WORK_DATA = {
 
         'Before anything goes live, every description is reviewed by brand managers, our legal team, and licensors if needed.',
 
-        { heading: 'The range' },
-
         { logos: {
-          label: 'Some of the names',
+          /* .logos__label uppercases this in CSS, so it is stored in sentence case */
+          label: 'Some of the brands',
           items: [
             { src: 'img/logos/disney.png',            alt: 'Disney' },
             { src: 'img/logos/wrangler.png',          alt: 'Wrangler' },
@@ -515,14 +514,14 @@ const WORK_DATA = {
             { src: 'img/logos/body-glove.png',        alt: 'Body Glove' },
             { src: 'img/logos/panama-jack.png',       alt: 'Panama Jack' },
             { src: 'img/logos/foster-grant.png',      alt: 'Foster Grant' }
-          ],
-          note: 'Seventeen of the thirty-one.'
+          ]
+          /* parked: note: 'Seventeen of the thirty-one.' */
         } },
 
         { fineprint: 'All work was produced as a contract copywriter for FGX International, which owns or licenses the brands shown. Logos and product names are used for identification only and do not imply affiliation with or endorsement by the brand owners.' },
 
-        { heading: 'Fifteen of them' },
-        'Fifteen live product pages, one per brand. Every one carries the same mandated lens claim, in the same words, because legal requires it. Read them back to back and the claim is the only thing that repeats.',
+        /* uppercased by .sheet__body h3, so stored in sentence case */
+        { heading: 'Select descriptions for various brands' },
 
         { product: {
           name: 'Disney Princess Inspired Pink Cat Eye Kids Sunglasses',

@@ -1681,10 +1681,12 @@ body[data-theme="passion"] .logos__cell {
 
 /* legal fine print — deliberately quiet, deliberately present */
 .fineprint {
-  margin: 26px auto 0;
+  /* No rule above it any more. The size and the soft colour already set it
+     apart from the body, and the hairline read as a divider the page did not
+     need. Restore `padding-top: 16px; border-top: 1px solid var(--line);`
+     here to bring it back on all three pieces that use fineprint. */
+  margin: 30px auto 0;
   max-width: 62ch;
-  padding-top: 16px;
-  border-top: 1px solid var(--line);
   font-family: var(--font-sans);
   font-size: 12.5px; line-height: 1.65;
   color: var(--fg-soft);
