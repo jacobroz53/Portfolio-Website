@@ -470,13 +470,17 @@ const WORK_DATA = {
       },
       accent: '#3b4a63',
 
-      tags: ['Brand voice', 'Range', 'Ecommerce', 'Licensed'],
-      meta: [
-        { label: 'Company', value: 'FGX International' },
-        { label: 'Role', value: 'Contract copywriter' },
-        { label: 'Brands', value: '31' },
-        { label: 'Category', value: 'Eyewear' }
-      ],
+      /* The pills and the key/value table are off for this piece too. The
+         renderer hides each one when its array is empty, so the values are
+         parked here rather than deleted.
+
+           tags: ['Brand voice', 'Range', 'Ecommerce', 'Licensed']
+           meta: { Company: 'FGX International' },
+                 { Role: 'Contract copywriter' },
+                 { Brands: '31' },
+                 { Category: 'Eyewear' }                                    */
+      tags: [],
+      meta: [],
 
       body: [
         'FGX International owns and licenses eyewear brands. As a contract copywriter there, the brief changes with the label on the temple — and the label changes constantly.',
