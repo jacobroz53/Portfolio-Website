@@ -489,7 +489,7 @@ const WORK_DATA = {
 
         'Every listing is built around SEO keywords, target-buyer framing, strict word and character limits, and brand voice – all while navigating tight legal guardrails.',
 
-        'Statistically, scratch and impact resistant lenses top what shoppers care about most. Other callouts like blue-light filtering and sustainability language come with strict rules on what we can and can’t say.',
+        'You’ll see that some features are mentioned in every description, such as “scratch and impact-resistant lenses” and UVA/UVB protection. These feature callouts are based on data on what shoppers care about most.',
 
         'Before anything goes live, every description is reviewed by brand managers, our legal team, and licensors if needed.',
 
