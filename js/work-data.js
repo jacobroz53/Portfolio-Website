@@ -787,6 +787,8 @@ const WORK_DATA = {
       body: [
         'Without disclosing exact numbers, we pull in mid-seven figures in annual revenue from our email database alone.',
 
+        'Everything from subject lines, preheaders, headlines, body copy, CTAs, promo codes, and disclaimers are written by me.',
+
         /* The piece used to open with four paragraphs and two subheadings, plus
            a fineprint disclaimer at the foot of the intro. Parked rather than
            deleted — the sends themselves are the exhibit, and the line above is
