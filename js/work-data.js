@@ -785,17 +785,29 @@ const WORK_DATA = {
       meta: [],
 
       body: [
-        'Promotional email for two eyewear brands under the same roof. Thirteen sends, July through Black Friday.',
+        'Without disclosing exact numbers, we pull in mid-seven figures in annual revenue from our email database alone.',
 
-        { heading: 'What the writer actually owns' },
-        'The offer arrives decided. So does the template, the photography and the week it goes out. What is left is the subject line, the preheader, the headline, the body and the button — five fields, under sixty words between them, all of it read in a preview pane by someone who did not ask to be there.',
+        /* The piece used to open with four paragraphs and two subheadings, plus
+           a fineprint disclaimer at the foot of the intro. Parked rather than
+           deleted — the sends themselves are the exhibit, and the line above is
+           the only framing they now get. The { heading: ... } and
+           { fineprint: ... } block types are both still live elsewhere, so this
+           pastes straight back in:
 
-        'Which means the sale is never the thing to write about. Every email below has the same discount sitting in a coloured block in the middle of it. The copy’s job is to supply the half-second of reason that gets a reader to the block at all.',
+             'Promotional email for two eyewear brands under the same roof. Thirteen sends, July through Black Friday.',
 
-        { heading: 'Two brands, one inbox' },
-        'Readers.com sells a cheap object that people lose constantly, so its copy is about the house — the bedside table, the kitchen, the couch — and the relief of never hunting again. Foster Grant sells sunglasses and readers to the same customer, so its copy is about the shape on your face and the season you are dressing for. One brand removes an irritation. The other offers an upgrade. They never swap.',
+             { heading: 'What the writer actually owns' },
+             'The offer arrives decided. So does the template, the photography and the week it goes out. What is left is the subject line, the preheader, the headline, the body and the button — five fields, under sixty words between them, all of it read in a preview pane by someone who did not ask to be there.',
 
-        { fineprint: 'Written as a contract copywriter for FGX International, which owns Foster Grant and Readers.com. Offer, design and photography were set by the brand teams — the lines shown are the copy fields. Sends archived by Milled.' },
+             'Which means the sale is never the thing to write about. Every email below has the same discount sitting in a coloured block in the middle of it. The copy's job is to supply the half-second of reason that gets a reader to the block at all.',
+
+             { heading: 'Two brands, one inbox' },
+             'Readers.com sells a cheap object that people lose constantly, so its copy is about the house — the bedside table, the kitchen, the couch — and the relief of never hunting again. Foster Grant sells sunglasses and readers to the same customer, so its copy is about the shape on your face and the season you are dressing for. One brand removes an irritation. The other offers an upgrade. They never swap.',
+
+             { fineprint: 'Written as a contract copywriter for FGX International, which owns Foster Grant and Readers.com. Offer, design and photography were set by the brand teams — the lines shown are the copy fields. Sends archived by Milled.' },
+
+           Note that taking the fineprint away also takes away the only
+           attribution line on this piece.                                    */
 
         /* ------------------------------ Readers.com --------------------------- */
         { heading: 'Readers.com' },
