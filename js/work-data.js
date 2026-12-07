@@ -796,7 +796,7 @@ const WORK_DATA = {
         { heading: 'Summary of email creation workflow' },
         { ordered: true, list: [
           '<strong>Business Goals:</strong> The business team sets financial targets.',
-          '<strong>Email Briefs:</strong> The CRM team builds out the creative briefs, including the campaign goals and creative theme (such as holidays and such.)',
+          '<strong>Email Briefs:</strong> The CRM team builds out the creative briefs, including the campaign goals and creative theme.',
           '<strong>Copy:</strong> I write conversion-optimized copy tailored to the brief and brand voice.',
           '<strong>Design:</strong> Our lovely graphic designers take the copy and build out on-brand email visuals and assets.',
           '<strong>Review &amp; Sign-Off:</strong> The final email is reviewed by the creative director first, followed by the brand managers, and finally the CRM team.'
@@ -826,7 +826,7 @@ const WORK_DATA = {
 
         /* ------------------------------ Readers.com --------------------------- */
         { heading: 'Readers.com' },
-        'Seven sends, July to November.',
+        'A few sends from July to November 2026.',
 
         { email: {
           image: 'img/emails/rea-bogo.jpg',
