@@ -525,6 +525,7 @@ const WORK_DATA = {
 
         { product: {
           name: 'Disney Princess Inspired Pink Cat Eye Kids Sunglasses',
+          logo: 'img/logos/disney.png',
           images: [
             { src: 'img/fgx-products/disney-princess.jpg',   alt: 'Pink cat-eye kids’ sunglasses with Disney Princess artwork and rhinestone accents across the frame and temple' },
             { src: 'img/fgx-products/disney-princess-2.jpg', alt: 'The same frame from a second angle.' }
@@ -534,6 +535,7 @@ const WORK_DATA = {
 
         { product: {
           name: 'Sofia Vergara® x Foster Grant® Elena Tortoise Cat Eye Women’s Sunglasses',
+          logo: 'img/logos/sofia-vergara.png',
           images: [
             { src: 'img/fgx-products/sofia-elena.jpg',   alt: 'Tortoise cat-eye sunglasses with gold metal temple accents and smoke grey lenses' },
             { src: 'img/fgx-products/sofia-elena-2.jpg', alt: 'The same frame from a second angle.' }
@@ -547,6 +549,7 @@ const WORK_DATA = {
 
         { product: {
           name: 'Love Island x Foster Grant® Brown Cat Eye Women’s Sunglasses',
+          logo: 'img/logos/love-island.png',
           images: [
             { src: 'img/fgx-products/love-island.jpg',   alt: 'Translucent brown cat-eye sunglasses with gold stud accents and smoke lenses' },
             { src: 'img/fgx-products/love-island-2.jpg', alt: 'The same frame from a second angle.' }
@@ -572,6 +575,7 @@ const WORK_DATA = {
 
         { product: {
           name: 'Foster Grant® IRONMAN® Stamina Black Wrap Unisex Sunglasses',
+          logo: 'img/logos/ironman.png',
           images: [
             { src: 'img/fgx-products/ironman-stamina.jpg',   alt: 'Matte black full-rim wrap sunglasses with a red mirrored lens' },
             { src: 'img/fgx-products/ironman-stamina-2.jpg', alt: 'The same frame from a second angle.' }
@@ -584,6 +588,7 @@ const WORK_DATA = {
 
         { product: {
           name: 'Panama Jack® x Foster Grant® Blue Shield Unisex Sunglasses',
+          logo: 'img/logos/panama-jack.png',
           images: [
             { src: 'img/fgx-products/panama-jack.jpg',   alt: 'Semi-rimless matte blue shield sunglasses with a pink mirrored lens and bright pink temple tips' },
             { src: 'img/fgx-products/panama-jack-2.jpg', alt: 'The same frame from a second angle.' }
@@ -596,6 +601,7 @@ const WORK_DATA = {
 
         { product: {
           name: 'Body Glove® Gold Aviator Polarized Sunglasses',
+          logo: 'img/logos/body-glove.png',
           image: 'img/fgx-products/body-glove.jpg',
           alt: 'Gold metal aviator sunglasses with teal temples, an orange tip and light blue mirrored lenses',
           text: [
@@ -606,6 +612,7 @@ const WORK_DATA = {
 
         { product: {
           name: 'Nine West Rhea Plum Cat-Eye Women’s Sunglasses',
+          logo: 'img/logos/nine-west.png',
           images: [
             { src: 'img/fgx-products/nine-west-rhea.jpg',   alt: 'Plum cat-eye sunglasses with a translucent blush temple and smoke gradient lenses' },
             { src: 'img/fgx-products/nine-west-rhea-2.jpg', alt: 'The same frame from a second angle.' }
@@ -618,6 +625,7 @@ const WORK_DATA = {
 
         { product: {
           name: 'True Religion Camila Iconic Touch Black Shield Women’s Sunglasses',
+          logo: 'img/logos/true-religion.png',
           images: [
             { src: 'img/fgx-products/true-religion-camila.jpg',   alt: 'Black shield sunglasses with wide temples stamped in gothic “True” lettering' },
             { src: 'img/fgx-products/true-religion-camila-2.jpg', alt: 'The same frame from a second angle.' }
@@ -640,6 +648,7 @@ const WORK_DATA = {
 
         { product: {
           name: 'Wrangler Break Trail Black Wraparound Polarized Unisex Sunglasses',
+          logo: 'img/logos/wrangler.png',
           images: [
             { src: 'img/fgx-products/wrangler-break-trail.jpg',   alt: 'Matte black wraparound polarized sunglasses with a low-profile bridge' },
             { src: 'img/fgx-products/wrangler-break-trail-2.jpg', alt: 'The same frame from a second angle.' }
@@ -653,6 +662,7 @@ const WORK_DATA = {
 
         { product: {
           name: 'Rawlings Walk-Off Pink Shield Youth Baseball and Softball Sunglasses',
+          logo: 'img/logos/rawlings.png',
           images: [
             { src: 'img/fgx-products/rawlings-walk-off.jpg',   alt: 'Hot pink semi-rimless youth shield sunglasses with a purple mirrored lens' },
             { src: 'img/fgx-products/rawlings-walk-off-2.jpg', alt: 'The same frame from a second angle.' }
@@ -665,6 +675,7 @@ const WORK_DATA = {
 
         { product: {
           name: 'Easton Jet Green Shield Baseball and Softball Sunglasses',
+          logo: 'img/logos/easton.png',
           images: [
             { src: 'img/fgx-products/easton-jet.jpg',   alt: 'Neon green semi-rimless shield sunglasses with an orange mirrored lens and blue and pink accents' },
             { src: 'img/fgx-products/easton-jet-2.jpg', alt: 'The same frame from a second angle.' }
@@ -678,6 +689,7 @@ const WORK_DATA = {
 
         { product: {
           name: 'Foster Grant® Active Blade Pickleball Sunglasses',
+          logo: 'img/logos/foster-grant.png',
           images: [
             { src: 'img/fgx-products/fg-active-blade.jpg',   alt: 'Black semi-rimless blade sunglasses with a pink pickleball court tint' },
             { src: 'img/fgx-products/fg-active-blade-2.jpg', alt: 'The same frame from a second angle.' }
@@ -692,6 +704,8 @@ const WORK_DATA = {
 
         { product: {
           name: 'Sharper Image® x Foster Grant® Alchemist Red Rectangle Reading Glasses with Lighted Case',
+          logo: 'img/logos/sharper-image.png',
+          logoSpot: 'band',   /* the case fills the corner — see .product__brand--band */
           image: 'img/fgx-products/sharper-image-alchemist.jpg',
           alt: 'Deep red rectangular reading glasses above their slim red clip-on lighted case',
           text: 'The Sharper Image® x Foster Grant® Alchemist Red Rectangle Reading Glasses feature fully magnified, scratch and impact resistant lenses in a sharp rectangular silhouette finished in a deep red. Its case isn’t just storage – it features a battery-powered light, which means you’re covered for reading in a dim restaurant, a parked car, or bed after lights-out. Precision and convenience, built into one compact reader by Sharper Image® x Foster Grant®.'

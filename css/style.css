@@ -1783,6 +1783,58 @@ body[data-theme="passion"] .logos__cell {
   background: rgba(0, 0, 0, .07);
 }
 .product__shots .product__shot { background: #fff; }
+
+/* The first shot is wrapped so the brand mark can sit on top of it. The wrapper
+   has to carry the white itself — it is the grid item now, and a 1px seam of the
+   divider colour would show around the image otherwise. font-size: 0 kills the
+   inline-baseline gap under the <img>. */
+.product__frame {
+  position: relative;
+  background: #fff;
+  font-size: 0;
+}
+/* Brand mark, bottom-right, in the empty corner the product shots leave. The
+   box is fixed as a share of the shot rather than in pixels, so it scales with
+   the card and lands in the same place on a phone as on a desktop; object-fit
+   with a bottom-right origin means a wide wordmark (NINE WEST) and a square
+   badge (Body Glove) both sit snug in the corner instead of one of them
+   stretching. Sized at 19% x 16% — measured against the clear white each shot
+   actually has, which is tightest on True Religion. */
+.product__brand {
+  position: absolute;
+  right: 4%; bottom: 6%;
+  width: 19%; height: 16%;
+  object-fit: contain;
+  object-position: 100% 100%;
+  pointer-events: none;
+}
+/* A product with a single shot runs the full width of the card, so the same
+   percentage would put a mark twice the size of the ones on the paired shots.
+   Halved, which lands them at roughly the same size on the page. */
+.product > .product__frame .product__brand { width: 10%; height: 10%; }
+
+/* Sharper Image is the one shot with no clear bottom-right corner — the case
+   runs out to the edge and the mark landed on top of it. This lifts it into the
+   white band between the glasses and the case, and widens the box: that lockup
+   is 440x43, better than 10:1, and in the standard box it rendered seven pixels
+   tall. Set logoSpot: 'band' on a product in js/work-data.js to move its mark
+   here. The selector matches the single-shot rule above so it can override it. */
+.product > .product__frame .product__brand--band {
+  bottom: 44%;
+  /* auto height, not a fixed box: at better than 10:1 this lockup is the one
+     mark whose own ratio should set its height, or it ends up height-capped
+     and narrower than the room it has */
+  width: 30%; height: auto;
+}
+
+@media (max-width: 620px) {
+  /* Every shot runs the full width of the card here — the paired ones stack —
+     so the single-shot rule above has nothing left to distinguish and both go
+     back to one size. */
+  .product__brand,
+  .product > .product__frame .product__brand { width: 15%; height: 14%; }
+  .product > .product__frame .product__brand--band { width: 46%; height: auto; }
+}
 @media (max-width: 620px) {
   .product__shots { grid-template-columns: 1fr; }
 }

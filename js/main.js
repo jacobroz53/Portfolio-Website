@@ -328,14 +328,39 @@
         var shots = pr.images || (pr.image ? [{ src: pr.image, alt: pr.alt }] : []);
         if (shots.length) {
           var shotbox = shots.length > 1 ? el('div', 'product__shots') : pcard;
-          shots.forEach(function (sh) {
+          shots.forEach(function (sh, i) {
             var pi = document.createElement('img');
             pi.className = 'product__shot';
             pi.src = sh.src;
             pi.alt = sh.alt || '';
             pi.loading = 'lazy';
             pi.decoding = 'async';
-            shotbox.appendChild(pi);
+
+            /* `logo` puts the brand mark in the empty bottom-right of the FIRST
+               shot, the way a retailer page badges a licensed frame. Only the
+               first: repeating it on the second angle would read as wallpaper.
+               The shot has to be wrapped for the overlay to position against it,
+               so a product with no logo keeps the plain <img> and the markup it
+               has always had. Two products run without one — Wicked and
+               Celebrity Pink, which have no mark in img/logos. */
+            if (i === 0 && pr.logo) {
+              var frame = el('div', 'product__frame');
+              frame.appendChild(pi);
+              var mark = document.createElement('img');
+              mark.className = 'product__brand' +
+                (pr.logoSpot ? ' product__brand--' + pr.logoSpot : '');
+              mark.src = pr.logo;
+              /* decorative: the product name underneath already says the brand,
+                 so a screen reader announcing it again would only be noise */
+              mark.alt = '';
+              mark.setAttribute('aria-hidden', 'true');
+              mark.loading = 'lazy';
+              mark.decoding = 'async';
+              frame.appendChild(mark);
+              shotbox.appendChild(frame);
+            } else {
+              shotbox.appendChild(pi);
+            }
           });
           if (shotbox !== pcard) { pcard.appendChild(shotbox); }
         }
