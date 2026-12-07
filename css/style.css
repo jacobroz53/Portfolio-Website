@@ -1599,6 +1599,17 @@ body[data-headfont="passion"] .neon__reflection {
 }
 .logos__cell:hover { transform: translateY(-2px); }
 
+/* A short last row is centred rather than left-aligned — seventeen marks across
+   an auto-fill grid always leave one or two over, and a pair hanging at the left
+   edge under three full rows reads as an accident. The grid itself is untouched:
+   the leftover cells stay in their own columns and are nudged across visually,
+   so nothing reflows and the hover lift still works. The distance is half the
+   empty space, measured in js/main.js (centerLogoTail) because only the browser
+   knows how many columns auto-fill settled on at this width. Remove that call
+   and the row falls back to the left with no other change. */
+.logos__cell--tail { transform: translateX(var(--logo-shift, 0px)); }
+.logos__cell--tail:hover { transform: translateX(var(--logo-shift, 0px)) translateY(-2px); }
+
 /* The marks are black or near-black, so on a dark theme they would vanish into
    the window. Light themes get them floating on the page colour as intended;
    dark themes get a soft plate so the artwork stays legible. */

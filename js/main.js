@@ -64,6 +64,47 @@
      Strings  -> <p> (inline HTML like <strong> is allowed — it's your own file)
      {heading}-> <h3>
      {list}   -> <ul><li> */
+  /* Centre the short last row of a logo wall.
+
+     auto-fill decides the column count at render time, so neither the CSS nor
+     this file can know it in advance: 17 marks come out 5x4 on a desktop sheet
+     and 2x9 on a narrow phone, leaving two over in one case and one in the
+     other. Read the count back off the resolved track list, then shift the
+     leftover cells right by half the empty space with a transform, which moves
+     them without disturbing the grid. Called whenever a sheet is filled, a tab
+     is shown, or the window resizes. */
+  function centerLogoTail(scope) {
+    var grids = (scope || document).querySelectorAll('.logos__grid');
+    Array.prototype.forEach.call(grids, function (grid) {
+      var cells = grid.children, i;
+      for (i = 0; i < cells.length; i++) {
+        cells[i].classList.remove('logos__cell--tail');
+        cells[i].style.removeProperty('--logo-shift');
+      }
+      if (!cells.length) { return; }
+
+      var cs = getComputedStyle(grid);
+      /* A hidden panel reports the authored value ("repeat(auto-fill, ...)")
+         rather than px tracks, because it has never been laid out. Leave it
+         alone — selectTab calls this again once the panel is visible. */
+      var tracks = cs.gridTemplateColumns.split(' ').filter(function (t) {
+        return t.slice(-2) === 'px';
+      });
+      if (!tracks.length) { return; }
+
+      var cols = tracks.length;
+      var over = cells.length % cols;
+      if (!over) { return; }          /* the last row is full */
+
+      var gap = parseFloat(cs.columnGap) || 0;
+      var shift = (cols - over) * (parseFloat(tracks[0]) + gap) / 2;
+      for (i = cells.length - over; i < cells.length; i++) {
+        cells[i].classList.add('logos__cell--tail');
+        cells[i].style.setProperty('--logo-shift', shift.toFixed(2) + 'px');
+      }
+    });
+  }
+
   function renderBody(container, blocks) {
     (blocks || []).forEach(function (block) {
       if (typeof block === 'string') {
@@ -665,6 +706,9 @@
       });
       movePillTo(thumb, btns[i]);
       if (focus) { btns[i].focus(); }
+      /* A panel that was hidden has no laid-out grid, so a logo wall inside one
+         can only be measured now that it is visible. */
+      centerLogoTail(panels[i]);
       requestAnimationFrame(updateScrollEnd);   /* panel height changed */
     }
 
@@ -749,7 +793,7 @@
 
   window.addEventListener('resize', function () {
     movePill(tabs.filter(function (t) { return t.getAttribute('aria-selected') === 'true'; })[0]);
-    if (sheetOpen) { updateScrollEnd(); }
+    if (sheetOpen) { updateScrollEnd(); centerLogoTail($('#sheet-body')); }
   });
 
   /* ---------------------------------------------------------------------------
@@ -894,6 +938,9 @@
       row.appendChild(a);
       body.appendChild(row);
     }
+
+    /* After everything is in the DOM, so the grid has real track widths */
+    centerLogoTail(body);
   }
 
   function openSheet(item, trigger) {
