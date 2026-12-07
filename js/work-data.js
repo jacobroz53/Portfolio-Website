@@ -837,8 +837,8 @@ const WORK_DATA = {
           headline: 'Buy one, get one free — today only.',
           body: ['You’ve been meaning to grab a spare pair.',
                  'Today’s the day — buy one, get one FREE on all readers.'],
-          cta: 'Shop Now · code BOGO',
-          note: 'The Fourth of July is a deadline here, not a theme. “Before tonight’s fireworks” dates the email to the hour without a single flag or sparkler. The body then skips the sell completely: “You’ve been meaning to grab a spare pair” is an accusation the reader has already made to themselves.'
+          cta: 'Shop Now · code BOGO'
+          /* parked: note: 'The Fourth of July is a deadline here, not a theme. “Before tonight’s fireworks” dates the email to the hour without a single flag or sparkler. The body then skips the sell completely: “You’ve been meaning to grab a spare pair” is an accusation the reader has already made to themselves.' */
         } },
 
         { email: {
@@ -851,8 +851,8 @@ const WORK_DATA = {
           body: ['Readers should be the last thing on your mind.',
                  'Grab 3 pairs for $12 each and keep one wherever you sit — kitchen, bedroom, couch.',
                  'Never think about it again.'],
-          cta: 'Shop Now · code EASY12',
-          note: 'The preheader does the heavy lifting: four fragments, no verbs, and the reader has already pictured their own house. Selling three of something needs a reason to own three, and “wherever you sit” supplies it better than any percentage could.'
+          cta: 'Shop Now · code EASY12'
+          /* parked: note: 'The preheader does the heavy lifting: four fragments, no verbs, and the reader has already pictured their own house. Selling three of something needs a reason to own three, and “wherever you sit” supplies it better than any percentage could.' */
         } },
 
         { email: {
@@ -864,8 +864,8 @@ const WORK_DATA = {
           headline: 'Bundle & Save',
           body: ['One bulk order. No more hunting around the house.',
                  'Pick 4+ pairs, save 50%, and put a pair exactly where you need it.'],
-          cta: 'Shop Now · discount applied automatically in cart',
-          note: 'The same offer as the week before, one week later, so the angle moves rather than the words. Last time the promise was never thinking about readers again; here it is never hunting for them. “No more hunting around the house” names the irritation the product removes.'
+          cta: 'Shop Now · discount applied automatically in cart'
+          /* parked: note: 'The same offer as the week before, one week later, so the angle moves rather than the words. Last time the promise was never thinking about readers again; here it is never hunting for them. “No more hunting around the house” names the irritation the product removes.' */
         } },
 
         { email: {
@@ -877,8 +877,8 @@ const WORK_DATA = {
           headline: '3 Pairs for $12 Each',
           body: ['Relax knowing you’ll always have a pair where you need one.',
                  'Home, work, bedside, and beyond.'],
-          cta: 'Shop Now · code READ12',
-          note: 'A last-chance send, where the subject line is allowed to be plain because urgency is the only argument left. The preheader repeats the offer instead of extending the line — on a reminder, the second glance should answer the question, not continue the sentence.'
+          cta: 'Shop Now · code READ12'
+          /* parked: note: 'A last-chance send, where the subject line is allowed to be plain because urgency is the only argument left. The preheader repeats the offer instead of extending the line — on a reminder, the second glance should answer the question, not continue the sentence.' */
         } },
 
         { email: {
@@ -890,8 +890,8 @@ const WORK_DATA = {
           headline: 'Your fall style upgrade: 40% off select styles',
           body: ['Your fall routine is taking shape.',
                  'New frames are the final piece that makes it yours.'],
-          cta: 'Shop Now',
-          note: 'Nothing about a pair of readers changes in October. So the copy borrows the season’s own momentum — a routine the reader is already rebuilding — and puts the frames at the end of it as the last piece rather than the first.'
+          cta: 'Shop Now'
+          /* parked: note: 'Nothing about a pair of readers changes in October. So the copy borrows the season’s own momentum — a routine the reader is already rebuilding — and puts the frames at the end of it as the last piece rather than the first.' */
         } },
 
         { email: {
@@ -902,8 +902,8 @@ const WORK_DATA = {
           preheader: 'Shop frames in warm fall colors that suit you',
           headline: '30% off sitewide',
           body: ['Our Libra season picks pair easy comfort with fall style, for every part of your day.'],
-          cta: 'Shop Now',
-          note: 'Astrology as a merchandising hook: “It’s Libra season” gives a sitewide discount a reason to arrive on that particular Wednesday. The subject line keeps a reader’s pun in reserve — “for every page” — for the larger half of the list who do not care what sign it is.'
+          cta: 'Shop Now'
+          /* parked: note: 'Astrology as a merchandising hook: “It’s Libra season” gives a sitewide discount a reason to arrive on that particular Wednesday. The subject line keeps a reader’s pun in reserve — “for every page” — for the larger half of the list who do not care what sign it is.' */
         } },
 
         { email: {
@@ -915,8 +915,8 @@ const WORK_DATA = {
           headline: '40% off the frames made for fall',
           body: ['Find fall-ready frames at 40% OFF, with reading sunglasses for the brighter days.',
                  'See freely, live confidently all season long.'],
-          cta: 'Shop Now',
-          note: '“A clear choice” is the kind of pun an eyewear brand gets to use about once a quarter. It earns the space because it also means what it says: the preheader immediately explains there are two products here, readers and reading sunglasses, and a choice to make between them.'
+          cta: 'Shop Now'
+          /* parked: note: '“A clear choice” is the kind of pun an eyewear brand gets to use about once a quarter. It earns the space because it also means what it says: the preheader immediately explains there are two products here, readers and reading sunglasses, and a choice to make between them.' */
         } },
 
         /* ----------------------------- Foster Grant -------------------------- */
@@ -932,8 +932,8 @@ const WORK_DATA = {
           headline: '30% OFF FALL FAVORITES',
           body: ['Shop new frames for sunny days and indoor time alike.',
                  'A little variety goes a long way – save 30% today.'],
-          cta: 'Shop Now',
-          note: 'Foster Grant sells sunglasses and reading glasses to the same person, which is a harder sentence to write than it sounds. “Sunny days and indoor time alike” covers both categories without naming either, and keeps the email from reading like two emails stapled together.'
+          cta: 'Shop Now'
+          /* parked: note: 'Foster Grant sells sunglasses and reading glasses to the same person, which is a harder sentence to write than it sounds. “Sunny days and indoor time alike” covers both categories without naming either, and keeps the email from reading like two emails stapled together.' */
         } },
 
         { email: {
@@ -945,8 +945,8 @@ const WORK_DATA = {
           headline: '40% OFF SELECT STYLES',
           body: ['Whichever shape you reach for, it’s 40% off right now.',
                  'One new shape can change your whole look.'],
-          cta: 'Shop Now',
-          note: 'Six days after a 30% send, the number has to carry the open by itself. “Not a typo” makes the discount the story by pretending to doubt it — and quietly tells anyone who saw last week’s email that this one is better.'
+          cta: 'Shop Now'
+          /* parked: note: 'Six days after a 30% send, the number has to carry the open by itself. “Not a typo” makes the discount the story by pretending to doubt it — and quietly tells anyone who saw last week’s email that this one is better.' */
         } },
 
         { email: {
@@ -958,8 +958,8 @@ const WORK_DATA = {
           headline: 'FLASH SALE — 40% OFF SELECT STYLES',
           body: ['Your calendar’s filling up with fall plans.',
                  'Your eyewear should be ready too.'],
-          cta: 'Shop Now',
-          note: 'Two sentences, parallel construction, and the product arrives in the second one as a consequence of the first. The subject line never mentions a sale at all; the preheader does, so the discount is waiting one line down for any reader it would have won.'
+          cta: 'Shop Now'
+          /* parked: note: 'Two sentences, parallel construction, and the product arrives in the second one as a consequence of the first. The subject line never mentions a sale at all; the preheader does, so the discount is waiting one line down for any reader it would have won.' */
         } },
 
         { email: {
@@ -970,8 +970,8 @@ const WORK_DATA = {
           preheader: 'Receive promo codes and offers through text!',
           headline: 'Let’s stay in touch!',
           body: ['Enter your phone number and we’ll notify you about all our text-exclusive deals, special offers, and updates.'],
-          cta: 'Add Your Phone Number',
-          note: 'The only send in the set with nothing to sell. Asking for a phone number is asking for a favour, so the headline drops the sales voice entirely and the body states the trade plainly. Nothing is dressed up, because the reader is being asked to give rather than spend.'
+          cta: 'Add Your Phone Number'
+          /* parked: note: 'The only send in the set with nothing to sell. Asking for a phone number is asking for a favour, so the headline drops the sales voice entirely and the body states the trade plainly. Nothing is dressed up, because the reader is being asked to give rather than spend.' */
         } },
 
         { email: {
@@ -983,8 +983,8 @@ const WORK_DATA = {
           headline: 'WE MISS YOU! 30% OFF, plus an extra 10% off',
           body: ['We’ve added tons of new styles to our collection since you last shopped with us.',
                  'Take a look around and find your next go-to pair!'],
-          cta: 'Shop Now · code EXTRA10',
-          note: 'A win-back has to acknowledge the gap without making the reader feel caught. “It’s been a while” is the entire apology. The body then supplies a reason to come back that is not the discount: the catalogue has changed since they left.'
+          cta: 'Shop Now · code EXTRA10'
+          /* parked: note: 'A win-back has to acknowledge the gap without making the reader feel caught. “It’s been a while” is the entire apology. The body then supplies a reason to come back that is not the discount: the catalogue has changed since they left.' */
         } },
 
         { email: {
@@ -996,8 +996,8 @@ const WORK_DATA = {
           headline: '45% OFF SITEWIDE + FREE SHIPPING',
           body: ['Your subscriber-exclusive deal just got a bonus:',
                  'Shop 45% off and we’ll add free shipping to your purchase!'],
-          cta: 'Shop Now · code SECRET45',
-          note: 'Black Friday early access, sent to subscribers who had already been promised a deal. The copy has to make an improvement feel like a gift rather than an admission that the first offer was thin — “got even sweeter” frames it as an upgrade to something the reader already owns.'
+          cta: 'Shop Now · code SECRET45'
+          /* parked: note: 'Black Friday early access, sent to subscribers who had already been promised a deal. The copy has to make an improvement feel like a gift rather than an admission that the first offer was thin — “got even sweeter” frames it as an upgrade to something the reader already owns.' */
         } }
       ],
       excerpt: null,
