@@ -789,6 +789,19 @@ const WORK_DATA = {
 
         'Everything from subject lines, preheaders, headlines, body copy, CTAs, promo codes, and disclaimers are written by me.',
 
+        /* The one place the copy field sits inside a process. `ordered: true`
+           is the point of it — these are steps in sequence, not a set of
+           things that happen. The <strong> labels go through innerHTML, which
+           is what the { list: ... } block type does with every item. */
+        { heading: 'Summary of email creation workflow' },
+        { ordered: true, list: [
+          '<strong>Business Goals:</strong> The business team sets financial targets.',
+          '<strong>Email Briefs:</strong> The CRM team builds out the creative briefs, including the campaign goals and creative theme (such as holidays and such.)',
+          '<strong>Copy:</strong> I write conversion-optimized copy tailored to the brief and brand voice.',
+          '<strong>Design:</strong> Our lovely graphic designers take the copy and build out on-brand email visuals and assets.',
+          '<strong>Review &amp; Sign-Off:</strong> The final email is reviewed by the creative director first, followed by the brand managers, and finally the CRM team.'
+        ] },
+
         /* The piece used to open with four paragraphs and two subheadings, plus
            a fineprint disclaimer at the foot of the intro. Parked rather than
            deleted — the sends themselves are the exhibit, and the line above is
