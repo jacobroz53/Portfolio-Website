@@ -333,6 +333,25 @@
   </div>
 </div>
 
+<!-- ============================== IMAGE VIEWER ==============================
+     Full-size viewer for the email sends. Inside the detail window a send is
+     about 238px wide and the copy in it is unreadable; the files are 520px
+     native, so this shows them at full resolution — more than double — and
+     scrolls, because a send runs three to four times taller than it is wide.
+     Opens over the detail window, so it sits above .sheet in the stack and
+     Escape closes this first. js/main.js wires it to every .email__zoom. -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true"
+     aria-label="Email at full size">
+  <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Close full-size email">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+      <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    </svg>
+  </button>
+  <div class="lightbox__scroll" id="lightbox-scroll">
+    <img class="lightbox__img" id="lightbox-img" src="" alt="">
+  </div>
+</div>
+
 <!-- Data files first, then the app -->
 <script src="js/work-data.js"></script>
 <!-- <script src="js/journal-data.js"></script> -->   <!-- Journal is parked; the data file is still in js/ -->

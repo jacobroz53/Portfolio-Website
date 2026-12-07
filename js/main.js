@@ -301,7 +301,22 @@
           eimg.alt = em.alt || '';
           eimg.loading = 'lazy';
           eimg.decoding = 'async';
-          efig.appendChild(eimg);
+
+          /* The send opens full size. At card width the copy inside the
+             screenshot is about seven pixels tall, which is there as evidence
+             rather than as something anyone reads — this makes it readable.
+             A real <button> rather than a click handler on the image, so
+             Enter and Space work and the control announces itself. */
+          var zoom = document.createElement('button');
+          zoom.type = 'button';
+          zoom.className = 'email__zoom';
+          zoom.setAttribute('aria-label',
+            'Open this email at full size' + (em.subject ? ': ' + em.subject : ''));
+          zoom.appendChild(eimg);
+          zoom.addEventListener('click', function () {
+            openLightbox(em.image, em.alt || '', zoom);
+          });
+          efig.appendChild(zoom);
         }
         var ebody = el('div', 'email__copy');
         if (em.meta) { ebody.appendChild(el('p', 'email__meta', em.meta)); }
@@ -989,6 +1004,8 @@
 
   function closeSheet() {
     if (!sheetOpen) { return; }
+    /* the viewer lives on top of this window; it cannot outlast it */
+    if (lightboxOpen) { closeLightbox(); }
     sheetOpen = false;
     sheet.classList.remove('is-open');
     scrim.classList.remove('is-open');
@@ -1005,8 +1022,72 @@
   if (scrim) { scrim.addEventListener('click', closeSheet); }
   if (closeBtn) { closeBtn.addEventListener('click', closeSheet); }
 
+  /* ---------------------------------------------------------------------------
+     8b. Full-size image viewer
+
+     A second layer over the detail window, for the email sends. It can only be
+     opened from inside an open sheet, so the body is already scroll-locked and
+     this never touches lockScroll — unlocking on close would unlock the sheet
+     behind it too. Escape and Tab are handled in the sheet's own keydown
+     listener below, which checks this first: a second listener would fire
+     after that one and close the sheet out from under the viewer.
+     ------------------------------------------------------------------------- */
+  var lightbox      = $('#lightbox');
+  var lightboxImg   = $('#lightbox-img');
+  var lightboxShut  = $('#lightbox-close');
+  var lightboxScroll= $('#lightbox-scroll');
+  var lightboxOpen  = false;
+  var lightboxFrom  = null;
+
+  function openLightbox(src, alt, trigger) {
+    if (!lightbox) { return; }
+    lightboxFrom = trigger || document.activeElement;
+    lightboxImg.src = src;
+    lightboxImg.alt = alt || '';
+    lightbox.hidden = false;
+    lightboxOpen = true;
+    lightboxScroll.scrollTop = 0;
+    requestAnimationFrame(function () { lightbox.classList.add('is-open'); });
+    window.setTimeout(function () { lightboxShut.focus(); }, reduceMotion ? 0 : 80);
+  }
+
+  function closeLightbox() {
+    if (!lightboxOpen) { return; }
+    lightboxOpen = false;
+    lightbox.classList.remove('is-open');
+    window.setTimeout(function () {
+      if (!lightboxOpen) {
+        lightbox.hidden = true;
+        /* drop the source so a closed viewer isn't holding a decoded 520px
+           image per send the visitor happened to open */
+        lightboxImg.removeAttribute('src');
+      }
+    }, reduceMotion ? 0 : 260);
+    if (lightboxFrom && typeof lightboxFrom.focus === 'function') { lightboxFrom.focus(); }
+  }
+
+  if (lightboxShut) { lightboxShut.addEventListener('click', closeLightbox); }
+  if (lightboxScroll) {
+    /* click anywhere off the image to close — the image itself does not, so a
+       stray click while reading doesn't dismiss what you're reading */
+    lightboxScroll.addEventListener('click', function (e) {
+      if (e.target !== lightboxImg) { closeLightbox(); }
+    });
+  }
+
   document.addEventListener('keydown', function (e) {
     if (!sheetOpen) { return; }
+
+    /* The viewer is the top layer, so it answers first — Escape closes the
+       send and leaves the detail window open behind it. */
+    if (lightboxOpen) {
+      if (e.key === 'Escape') { e.preventDefault(); closeLightbox(); return; }
+      if (e.key === 'Tab') {
+        /* one control in here, so Tab has nowhere else to go */
+        e.preventDefault(); lightboxShut.focus();
+      }
+      return;
+    }
 
     if (e.key === 'Escape') { e.preventDefault(); closeSheet(); return; }
 
