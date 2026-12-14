@@ -1008,7 +1008,7 @@ const WORK_DATA = {
     {
       id: 'readers-holiday',
       eyebrow: 'Readers.com',
-      title: 'Black Friday to Cyber Monday',
+      title: 'High Converting Holiday E-Commerce Copy',
       summary: 'On-site copy for the holiday run — the homepage hero, the email-capture pop-up, and the nudge sitting next to the Add to Cart button.',
       footnote: '',          /* parked: '3 moments · 7 placements' */
       placeholder: false,
