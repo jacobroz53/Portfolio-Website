@@ -3,8 +3,13 @@
      Source for img/rea/tile-moments.jpg — the tile image on the "High
      Converting Holiday E-Commerce Copy" piece.
 
+     Four tiles thrown outward from the middle of the frame, one per moment
+     the holiday copy had to carry. Not a neat fan: the rotations and scales
+     are deliberately uneven, and nothing lines up with anything, so the set
+     reads as caught mid-flight rather than dealt.
+
      Not linked from the site. It lives here so the tile can be changed
-     without starting over: edit the four cards below, then re-render.
+     without starting over: edit the four tiles below, then re-render.
 
      To re-render (any headless Chrome will do):
 
@@ -15,53 +20,42 @@
             out.png --out img/rea/tile-moments.jpg
 
      720x450 is 16:10, which is what .tile__media expects; it is rendered at
-     2x and saved at 1440 wide so the type stays sharp on a retina screen.
-     The font is the site's own stack, so the tile matches the page it sits
-     on. Colours are Readers.com's: the green is sampled out of their hero
-     (#324d40), the gold rule is the one on their CTA buttons.
+     2x and saved 1440 wide so the type stays sharp on a retina screen. The
+     font is the site's own stack, so the tile matches the page it sits on,
+     and the green is sampled out of the Readers.com hero (#324d40).
+
+     To move a tile: the transform is translate(-50%,-50%) to centre it, then
+     translate(x,y) out from the middle, then its own rotate and scale. Only
+     the second translate, the rotate and the scale are worth touching.
      ======================================================================== -->
 <html><head><meta charset="utf-8"><style>
   * { margin:0; padding:0; box-sizing:border-box; }
   html,body { width:720px; height:450px; overflow:hidden; }
   body {
     font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
-    background:
-      radial-gradient(120% 95% at 50% 6%, #41604e 0%, #35503f 42%, #2a4132 100%);
-    display:grid; place-items:center;
+    background: radial-gradient(58% 66% at 50% 50%, #4b6e56 0%, #37543f 46%, #233729 100%);
   }
-  .fan { position:relative; width:720px; height:450px; }
-  .card {
+  .stage { position:relative; width:720px; height:450px; }
+  .t {
     position:absolute; top:50%; left:50%;
-    width:157px; height:272px;
-    background:#fbf8f2;
-    border-radius:14px;
-    box-shadow: 0 18px 34px rgba(8,16,12,.38), 0 2px 6px rgba(8,16,12,.22);
-    display:flex; flex-direction:column; align-items:center; justify-content:center;
-    padding:16px 14px 20px;
+    width:132px; height:158px;
+    background:#fbf8f2; border-radius:13px;
+    display:flex; align-items:center; justify-content:center;
+    padding:12px;
     text-align:center;
-  }
-  .num {
-    font-size:9px; font-weight:700; letter-spacing:.2em;
-    color:#8aa092; margin-bottom:auto; padding-top:4px;
-  }
-  .word {
-    font-size:25px; font-weight:700; line-height:1.08; letter-spacing:-.03em;
+    font-size:21px; font-weight:700; line-height:1.1; letter-spacing:-.03em;
     color:#22382e;
+    box-shadow: 0 20px 36px rgba(6,14,10,.46), 0 3px 7px rgba(6,14,10,.3);
   }
-  .rule { width:24px; height:2px; background:#c3a568; border-radius:2px; margin:12px 0 auto; }
-  .foot {
-    font-size:7.5px; font-weight:700; letter-spacing:.22em; color:#9bad9f;
-  }
-  /* fan: outer cards lower and turned further out */
-  .c1 { transform: translate(-50%,-50%) translate(-222px, 16px) rotate(-10.5deg); }
-  .c2 { transform: translate(-50%,-50%) translate(-74px, -2px)  rotate(-3.5deg); }
-  .c3 { transform: translate(-50%,-50%) translate(74px,  -2px)  rotate(3.5deg); }
-  .c4 { transform: translate(-50%,-50%) translate(222px, 16px)  rotate(10.5deg); }
+  .t1 { transform: translate(-50%,-50%) translate(-162px,-78px) rotate(-17deg) scale(1.02); }
+  .t2 { transform: translate(-50%,-50%) translate(46px,-116px)  rotate(11deg)  scale(.88); }
+  .t3 { transform: translate(-50%,-50%) translate(168px, 54px)  rotate(19deg)  scale(1.06); }
+  .t4 { transform: translate(-50%,-50%) translate(-62px, 110px) rotate(-9deg)  scale(.92); }
 </style></head><body>
-<div class="fan">
-  <div class="card c1"><div class="num">01</div><div class="word">Black<br>Friday</div><div class="rule"></div><div class="foot">READERS.COM</div></div>
-  <div class="card c2"><div class="num">02</div><div class="word">Cyber<br>Monday</div><div class="rule"></div><div class="foot">READERS.COM</div></div>
-  <div class="card c3"><div class="num">03</div><div class="word">Winter<br>Holidays</div><div class="rule"></div><div class="foot">READERS.COM</div></div>
-  <div class="card c4"><div class="num">04</div><div class="word">New<br>Year&rsquo;s</div><div class="rule"></div><div class="foot">READERS.COM</div></div>
+<div class="stage">
+  <div class="t t2">Cyber<br>Monday</div>
+  <div class="t t4">New<br>Year&rsquo;s</div>
+  <div class="t t1">Black<br>Friday</div>
+  <div class="t t3">Winter<br>Holidays</div>
 </div>
 </body></html>

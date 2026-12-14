@@ -1016,14 +1016,15 @@ const WORK_DATA = {
       media: {
         /* A typographic tile rather than a screenshot of the hero: the hero
            already runs full width at the top of the detail window, so the
-           thumbnail was showing the same picture twice. The four cards name
-           the four moments the copy had to carry. Editable — the source that
-           made this file sits beside it at img/rea/tile-moments.html, with
-           the render command in a comment at the top.
+           thumbnail was showing the same picture twice. Four tiles thrown
+           outward from the middle, one per moment the copy had to carry.
+           Editable — the source that made this file sits beside it at
+           img/rea/tile-moments.html, with the render command in a comment
+           at the top.
            Parked: image: 'img/rea/tile.jpg' (the hero crop) is still in the
            repo; point this back at it to restore the old tile.             */
         image: 'img/rea/tile-moments.jpg',
-        alt: 'Four cards fanned on deep green, reading Black Friday, Cyber Monday, Winter Holidays and New Year’s'
+        alt: 'Four tiles thrown outward across deep green, reading Black Friday, Cyber Monday, Winter Holidays and New Year’s'
       },
       hero: {
         image: 'img/rea/hero.jpg',
