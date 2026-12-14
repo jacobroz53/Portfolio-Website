@@ -1016,15 +1016,16 @@ const WORK_DATA = {
       media: {
         /* A typographic tile rather than a screenshot of the hero: the hero
            already runs full width at the top of the detail window, so the
-           thumbnail was showing the same picture twice. Four tiles thrown
-           outward from the middle, one per moment the copy had to carry.
-           Editable — the source that made this file sits beside it at
-           img/rea/tile-moments.html, with the render command in a comment
-           at the top.
+           thumbnail was showing the same picture twice. Four colour fields
+           instead, one per moment the copy had to carry, each block sized in
+           proportion to the length of its own name and coloured the way that
+           moment already is. Editable — the source that made this file sits
+           beside it at img/rea/tile-moments.html, with the rules and the
+           render command in a comment at the top.
            Parked: image: 'img/rea/tile.jpg' (the hero crop) is still in the
            repo; point this back at it to restore the old tile.             */
         image: 'img/rea/tile-moments.jpg',
-        alt: 'Four tiles thrown outward across deep green, reading Black Friday, Cyber Monday, Winter Holidays and New Year’s'
+        alt: 'Four colour blocks reading Black Friday in black, Winter Holidays in red, New Year’s in gold and Cyber Monday in blue'
       },
       hero: {
         image: 'img/rea/hero.jpg',

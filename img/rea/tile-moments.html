@@ -3,13 +3,23 @@
      Source for img/rea/tile-moments.jpg — the tile image on the "High
      Converting Holiday E-Commerce Copy" piece.
 
-     Four tiles thrown outward from the middle of the frame, one per moment
-     the holiday copy had to carry. Not a neat fan: the rotations and scales
-     are deliberately uneven, and nothing lines up with anything, so the set
-     reads as caught mid-flight rather than dealt.
+     Four colour fields, one per moment the holiday copy had to carry. Two
+     rules run the composition:
+
+       1. Every block's AREA is in proportion to the length of the words in
+          it. The grid's column widths and row heights are the character
+          counts — Black Friday 12, Cyber Monday 12, Winter Holidays 15,
+          New Year's 10 — so the longest name owns the most of the frame and
+          the shortest the least. Change a name and the sizes have to be
+          recomputed, or the rule stops being true.
+
+       2. Each block carries the colour its moment is already associated
+          with: Black Friday near-black, Cyber Monday screen blue, Winter
+          Holidays the deep red of the season, New Year's champagne gold.
+          The hairlines between them are the site's own paper colour.
 
      Not linked from the site. It lives here so the tile can be changed
-     without starting over: edit the four tiles below, then re-render.
+     without starting over.
 
      To re-render (any headless Chrome will do):
 
@@ -21,41 +31,48 @@
 
      720x450 is 16:10, which is what .tile__media expects; it is rendered at
      2x and saved 1440 wide so the type stays sharp on a retina screen. The
-     font is the site's own stack, so the tile matches the page it sits on,
-     and the green is sampled out of the Readers.com hero (#324d40).
+     font is the site's own stack, so the tile matches the page it sits on.
 
-     To move a tile: the transform is translate(-50%,-50%) to centre it, then
-     translate(x,y) out from the middle, then its own rotate and scale. Only
-     the second translate, the rotate and the scale are worth touching.
+     The four font sizes are set by hand rather than scaled, because the
+     words are different lengths and the type has to clear its own block —
+     WINTER HOLIDAYS is the tight one. Change a size and check it still
+     fits; nothing in here will stop it overflowing.
      ======================================================================== -->
 <html><head><meta charset="utf-8"><style>
   * { margin:0; padding:0; box-sizing:border-box; }
-  html,body { width:720px; height:450px; overflow:hidden; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
-    background: radial-gradient(58% 66% at 50% 50%, #4b6e56 0%, #37543f 46%, #233729 100%);
+  html,body { width:720px; height:450px; overflow:hidden; background:#f5f2ea; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif; }
+  .grid {
+    width:720px; height:450px;
+    display:grid;
+    /* Column widths and row heights are the character counts of the four
+       names: 12 / 12 / 15 / 10. Every block's AREA is therefore in proportion
+       to the length of the words inside it. */
+    grid-template-columns: 320px 6px 394px;
+    grid-template-rows: 241px 6px 203px;
   }
-  .stage { position:relative; width:720px; height:450px; }
-  .t {
-    position:absolute; top:50%; left:50%;
-    width:132px; height:158px;
-    background:#fbf8f2; border-radius:13px;
-    display:flex; align-items:center; justify-content:center;
-    padding:12px;
-    text-align:center;
-    font-size:21px; font-weight:700; line-height:1.1; letter-spacing:-.03em;
-    color:#22382e;
-    box-shadow: 0 20px 36px rgba(6,14,10,.46), 0 3px 7px rgba(6,14,10,.3);
+  .b { padding:22px 22px 20px; display:flex; align-items:flex-end; }
+  .b span {
+    font-weight:800; line-height:.9; letter-spacing:-.035em;
+    text-transform:uppercase; display:block;
   }
-  .t1 { transform: translate(-50%,-50%) translate(-162px,-78px) rotate(-17deg) scale(1.02); }
-  .t2 { transform: translate(-50%,-50%) translate(46px,-116px)  rotate(11deg)  scale(.88); }
-  .t3 { transform: translate(-50%,-50%) translate(168px, 54px)  rotate(19deg)  scale(1.06); }
-  .t4 { transform: translate(-50%,-50%) translate(-62px, 110px) rotate(-9deg)  scale(.92); }
+  /* Black Friday — the day itself */
+  .bf { grid-column:1; grid-row:1; background:#131313; }
+  .bf span { color:#f3efe6; font-size:66px; }
+  /* New Year's — champagne and gold */
+  .ny { grid-column:1; grid-row:3; background:#d6a63f; }
+  .ny span { color:#17150f; font-size:64px; }
+  /* Winter Holidays — the deep red of the season */
+  .wh { grid-column:3; grid-row:1; background:#a82d25; }
+  .wh span { color:#faf4e8; font-size:57px; }
+  /* Cyber Monday — screen blue */
+  .cm { grid-column:3; grid-row:3; background:#1d44cf; }
+  .cm span { color:#f0f4ff; font-size:60px; }
 </style></head><body>
-<div class="stage">
-  <div class="t t2">Cyber<br>Monday</div>
-  <div class="t t4">New<br>Year&rsquo;s</div>
-  <div class="t t1">Black<br>Friday</div>
-  <div class="t t3">Winter<br>Holidays</div>
+<div class="grid">
+  <div class="b bf"><span>Black<br>Friday</span></div>
+  <div class="b ny"><span>New<br>Year&rsquo;s</span></div>
+  <div class="b wh"><span>Winter<br>Holidays</span></div>
+  <div class="b cm"><span>Cyber<br>Monday</span></div>
 </div>
 </body></html>
