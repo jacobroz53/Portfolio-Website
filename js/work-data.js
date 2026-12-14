@@ -1009,7 +1009,7 @@ const WORK_DATA = {
       id: 'readers-holiday',
       eyebrow: 'Readers.com',
       title: 'High Converting Holiday E-Commerce Copy',
-      summary: 'On-site copy for the holiday run — the homepage hero, the email-capture pop-up, and the nudge sitting next to the Add to Cart button.',
+      summary: 'Conversion-optimized website copy geared towards attracting new email subscribers and driving purchases from existing subscribers.',
       footnote: '',          /* parked: '3 moments · 7 placements' */
       placeholder: false,
 
