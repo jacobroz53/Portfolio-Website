@@ -1,0 +1,67 @@
+<!doctype html>
+<!-- ===========================================================================
+     Source for img/rea/tile-moments.jpg — the tile image on the "High
+     Converting Holiday E-Commerce Copy" piece.
+
+     Not linked from the site. It lives here so the tile can be changed
+     without starting over: edit the four cards below, then re-render.
+
+     To re-render (any headless Chrome will do):
+
+       chrome --headless --disable-gpu --screenshot=out.png \
+              --window-size=720,450 --force-device-scale-factor=2 \
+              img/rea/tile-moments.html
+       sips -s format jpeg -s formatOptions 90 --resampleWidth 1440 \
+            out.png --out img/rea/tile-moments.jpg
+
+     720x450 is 16:10, which is what .tile__media expects; it is rendered at
+     2x and saved at 1440 wide so the type stays sharp on a retina screen.
+     The font is the site's own stack, so the tile matches the page it sits
+     on. Colours are Readers.com's: the green is sampled out of their hero
+     (#324d40), the gold rule is the one on their CTA buttons.
+     ======================================================================== -->
+<html><head><meta charset="utf-8"><style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:720px; height:450px; overflow:hidden; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    background:
+      radial-gradient(120% 95% at 50% 6%, #41604e 0%, #35503f 42%, #2a4132 100%);
+    display:grid; place-items:center;
+  }
+  .fan { position:relative; width:720px; height:450px; }
+  .card {
+    position:absolute; top:50%; left:50%;
+    width:157px; height:272px;
+    background:#fbf8f2;
+    border-radius:14px;
+    box-shadow: 0 18px 34px rgba(8,16,12,.38), 0 2px 6px rgba(8,16,12,.22);
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    padding:16px 14px 20px;
+    text-align:center;
+  }
+  .num {
+    font-size:9px; font-weight:700; letter-spacing:.2em;
+    color:#8aa092; margin-bottom:auto; padding-top:4px;
+  }
+  .word {
+    font-size:25px; font-weight:700; line-height:1.08; letter-spacing:-.03em;
+    color:#22382e;
+  }
+  .rule { width:24px; height:2px; background:#c3a568; border-radius:2px; margin:12px 0 auto; }
+  .foot {
+    font-size:7.5px; font-weight:700; letter-spacing:.22em; color:#9bad9f;
+  }
+  /* fan: outer cards lower and turned further out */
+  .c1 { transform: translate(-50%,-50%) translate(-222px, 16px) rotate(-10.5deg); }
+  .c2 { transform: translate(-50%,-50%) translate(-74px, -2px)  rotate(-3.5deg); }
+  .c3 { transform: translate(-50%,-50%) translate(74px,  -2px)  rotate(3.5deg); }
+  .c4 { transform: translate(-50%,-50%) translate(222px, 16px)  rotate(10.5deg); }
+</style></head><body>
+<div class="fan">
+  <div class="card c1"><div class="num">01</div><div class="word">Black<br>Friday</div><div class="rule"></div><div class="foot">READERS.COM</div></div>
+  <div class="card c2"><div class="num">02</div><div class="word">Cyber<br>Monday</div><div class="rule"></div><div class="foot">READERS.COM</div></div>
+  <div class="card c3"><div class="num">03</div><div class="word">Winter<br>Holidays</div><div class="rule"></div><div class="foot">READERS.COM</div></div>
+  <div class="card c4"><div class="num">04</div><div class="word">New<br>Year&rsquo;s</div><div class="rule"></div><div class="foot">READERS.COM</div></div>
+</div>
+</body></html>

@@ -451,7 +451,7 @@ const WORK_DATA = {
     {
       id: 'fgx-brand-range',
       eyebrow: 'FGX International',
-      title: '30 Brands. 1 Copywriter.',
+      title: 'E-Commerce Product Descriptions',
       summary: 'E-commerce product copy for Foster Grant’s owned brands, collaborations, and partnerships with iconic brands through licensing agreements. 30+ distinct brand voices, all written under one roof by one copywriter (yours truly.)',
       footnote: '',          /* parked: '31 brands · 15 samples' */
       placeholder: false,
@@ -1014,8 +1014,16 @@ const WORK_DATA = {
       placeholder: false,
 
       media: {
-        image: 'img/rea/tile.jpg',
-        alt: 'Readers.com Black Friday Early Access homepage hero'
+        /* A typographic tile rather than a screenshot of the hero: the hero
+           already runs full width at the top of the detail window, so the
+           thumbnail was showing the same picture twice. The four cards name
+           the four moments the copy had to carry. Editable — the source that
+           made this file sits beside it at img/rea/tile-moments.html, with
+           the render command in a comment at the top.
+           Parked: image: 'img/rea/tile.jpg' (the hero crop) is still in the
+           repo; point this back at it to restore the old tile.             */
+        image: 'img/rea/tile-moments.jpg',
+        alt: 'Four cards fanned on deep green, reading Black Friday, Cyber Monday, Winter Holidays and New Year’s'
       },
       hero: {
         image: 'img/rea/hero.jpg',
