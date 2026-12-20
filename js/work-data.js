@@ -1132,13 +1132,17 @@ const WORK_DATA = {
       },
       accent: '#2c98d4',
 
-      tags: ['Website', 'Education', 'Brand voice', 'Concept'],
-      meta: [
-        { label: 'Client', value: 'New Design High School' },
-        { label: 'Role', value: 'Copy & concept, in collaboration' },
-        { label: 'Scope', value: 'Homepage — hero and below' },
-        { label: 'Status', value: 'Live' }
-      ],
+      /* Pills and key/value table off, same as the FGX pieces. The renderer
+         hides each block when its array is empty, so the values are parked
+         here rather than deleted.
+
+           tags: ['Website', 'Education', 'Brand voice', 'Concept']
+           meta: { Client: 'New Design High School' },
+                 { Role: 'Copy & concept, in collaboration' },
+                 { Scope: 'Homepage — hero and below' },
+                 { Status: 'Live' }                                         */
+      tags: [],
+      meta: [],
 
       body: [
         'New Design High is a New York City public school on the Lower East Side. In NYC, students rank the high schools they want, which means a school website is not a brochure — it is a pitch, read by a thirteen-year-old and the adult sitting next to them.',
