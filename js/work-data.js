@@ -1006,108 +1006,96 @@ const WORK_DATA = {
 
     /* ---- REAL PROJECT: Readers.com holiday period ---- */
     {
-      id: 'readers-holiday',
-      eyebrow: 'Readers.com',
-      title: 'High Converting Holiday E-Commerce Copy',
-      summary: 'Conversion-optimized website copy geared towards attracting new email subscribers and driving purchases from existing subscribers.',
-      footnote: '',          /* parked: '3 moments · 7 placements' */
+      /* This slot used to be "High Converting Holiday E-Commerce Copy" — the
+         Readers.com Black Friday / Cyber Monday run, with its own hero,
+         pop-up and three product-page nudges. It was replaced by the broader
+         piece below, which is about the two sites rather than one promotion.
+         The whole of the old entry is recoverable from commit 6d08aa7, and
+         every image it used is still in img/rea/, untouched.                */
+      id: 'brand-websites',
+      eyebrow: 'Readers.com & Foster Grant',
+      title: 'E-Commerce Website Copy',
+      summary: 'Homepage banners, secondary banners, collection blurbs and product-page copy across both direct-to-consumer sites — most of what a shopper reads on either one.',
+      footnote: '',
       placeholder: false,
 
       media: {
-        /* A typographic tile rather than a screenshot of the hero: the hero
-           already runs full width at the top of the detail window, so the
-           thumbnail was showing the same picture twice. Four colour fields
-           instead, one per moment the copy had to carry, each block sized in
-           proportion to the length of its own name and coloured the way that
-           moment already is. Editable — the source that made this file sits
-           beside it at img/rea/tile-moments.html, with the rules and the
-           render command in a comment at the top.
-           Parked: image: 'img/rea/tile.jpg' (the hero crop) is still in the
-           repo; point this back at it to restore the old tile.             */
-        image: 'img/rea/tile-moments.jpg',
-        alt: 'Four colour blocks reading Black Friday in black, Winter Holidays in red, New Year’s in gold and Cyber Monday in blue'
+        /* Both sites in one frame, built from the two homepage grabs. The
+           source is img/sites/tile.html, with the render command and the
+           instructions for refreshing the screenshots in a comment at the
+           top. The same composition is the hero below — .tile__media and
+           .sheet__hero-img are both 16/10, so the tile is the smaller copy. */
+        image: 'img/sites/tile.jpg',
+        alt: 'Two browser windows side by side showing the Readers.com and fostergrant.com homepages'
       },
       hero: {
-        image: 'img/rea/hero.jpg',
-        alt: 'Readers.com Black Friday Early Access hero: “Subscribe for bigger savings!”'
+        image: 'img/sites/hero.jpg',
+        alt: 'The Readers.com and fostergrant.com homepages in two browser windows'
       },
-      accent: '#36483c',
+      /* Slate rather than either brand's colour — the piece is both sites,
+         and Readers green or Foster Grant maroon would pick a side. It also
+         matches the ground the hero composition sits on. */
+      accent: '#2b3036',
 
-      tags: ['Ecommerce', 'Conversion', 'Seasonal', 'On-site'],
-      meta: [
-        { label: 'Client', value: 'Readers.com' },
-        { label: 'Role', value: 'Copywriter' },
-        { label: 'Run', value: 'Early Access → BF → Cyber' },
-        { label: 'Surfaces', value: 'Hero · Pop-up · PDP' }
-      ],
+      tags: [],
+      meta: [],
 
       body: [
-        'Readers.com runs the same promotional window every retailer runs. The copy problem is that by the end of it, a shopper has been told to save money four separate times.',
+        'Readers.com and FosterGrant.com are the two direct-to-consumer sites at FGX International. Most of the words on them are mine: the homepage banner, the secondary banners under it, the collection and category blurbs, and the lines that run down a product page.',
 
-        { heading: 'The problem' },
-        'The discount stops being news almost immediately. Thirty percent off is on the banner, the hero, the product page and the pop-up — so by Cyber Monday the number isn’t persuading anyone. What has to change each time is not the offer but the reason to act on it now.',
-
-        { heading: 'The approach' },
-        'Each moment got its own verb. Early Access is about what you don’t have yet, so the word is unlock — you trade an email for a bigger discount, and the lock imagery earns its place. Black Friday is about what you do have, so the word flips to lock in: the price is yours and the risk is losing it. By Cyber Monday a fourth discount message would read as noise, so that one changes the offer instead of the size — a free gift at checkout rather than a bigger number.',
+        'None of it is one campaign. The promotion on the banner changes every week or two — what stays is the job each slot has to do, and the voice it has to do it in. Readers.com and Foster Grant sell to overlapping customers and do not sound alike.',
 
         { heading: 'Homepage' },
 
         { asset: {
-          image: 'img/rea/hero.jpg',
-          alt: 'Readers.com homepage hero reading “Subscribe for bigger savings!” with a countdown',
-          label: 'Early Access · hero',
-          note: 'Thirty percent off is already live site-wide, so the hero can’t lead with it — every visitor has that. It leads with the thing they don’t have: a bigger discount, behind an email address. The countdown carries the urgency so the sentence doesn’t have to.'
+          image: 'img/sites/rea-home.jpg',
+          alt: 'The Readers.com homepage: navigation, hero banner and the Power Selector strip',
+          label: 'readers.com',
+          note: 'The hero carries the offer, the line under it carries the reason. Readers.com sells a cheap thing people own several of, so the copy tends to be about the house and the habit rather than the frame.'
         } },
 
         { asset: {
-          image: 'img/rea/hero-mobile.jpg',
-          alt: 'The same Readers.com hero on a phone',
-          label: 'Early Access · hero, mobile',
-          split: true,
-          note: 'Same message with roughly a third of the room. The supporting line goes and the headline carries it alone.'
+          image: 'img/sites/fg-home.jpg',
+          alt: 'The fostergrant.com homepage: navigation, hero banner and the Power Selector strip',
+          label: 'fostergrant.com',
+          note: 'Same slot, different voice. Foster Grant is a style brand with eighty years behind it, so its banner talks about the look you are buying rather than the drawer you are filling.'
+        } },
+
+        { heading: 'Secondary banners and collections' },
+        'Below the hero, the page stops selling a price and starts sorting people. These blocks are where most of the writing actually is — a headline, a line of support and a button, repeated across the page.',
+
+        { asset: {
+          image: 'img/sites/rea-category.jpg',
+          alt: 'A row of Readers.com gifting blocks headed For The Busy Parents, For your Friend at the Office, For the Bookworm and For the Sun Chaser',
+          label: 'readers.com · gifting row',
+          note: 'Four blocks, four sentences, one job each: name a person the shopper knows and give them a reason that sounds like something they would have said themselves. “They can always use a backup pair” is the whole argument for the category.'
         } },
 
         { asset: {
-          image: 'img/rea/popup.jpg',
-          alt: 'Readers.com email capture pop-up reading “Want more than 30% off?”',
-          label: 'Early Access · email capture',
-          note: 'The same promise restated as a question. “Want more than 30% off?” has only one available answer, which is the point — the form directly beneath it is where you give it.'
+          image: 'img/sites/fg-collections.jpg',
+          alt: 'Foster Grant collection blocks for Love Island, Sharper Image and Wicked',
+          label: 'fostergrant.com · collections',
+          note: 'Licensed collections, each with a borrowed voice to match and a legal line behind it. Three paragraphs that have to sound like three different brands and still read as one page.'
         } },
 
-        { heading: 'Product page' },
-        'The nudge sits directly above the Add to Cart button — the last thing read before a decision. Three versions ran across the window, one per moment.',
+        { heading: 'Product pages' },
+        'The last surface before a decision. Short blocks, tight character limits, and every claim checked.',
 
         { asset: {
-          image: 'img/rea/pdp-bfea.jpg',
-          alt: 'Product page nudge reading “Save Money on this Purchase”',
-          label: 'Early Access · product page',
-          split: true, arrow: true,
-          note: '“Before you check out” places the line in time: there is still something to gain, and this is the last moment to gain it.'
-        } },
-
-        { asset: {
-          image: 'img/rea/pdp-bf.jpg',
-          alt: 'Product page nudge reading “Black Friday Is Here”',
-          label: 'Black Friday · product page',
-          split: true, arrow: true, flip: true,
-          note: 'Early Access said unlock. This says lock in. Same metaphor, opposite direction — the shopper now holds the price, so the motivation switches from gaining to not losing.'
+          image: 'img/sites/rea-pdp.jpg',
+          alt: 'A Readers.com product page with a multipack prompt and a second-pair offer beside the Add to Cart button',
+          label: 'readers.com · product page',
+          note: 'The prompts around Add to Cart are the ones that move a number. “Why stop at one pair?” is doing the same work as the gifting row above — making a second pair feel like the obvious amount to buy rather than an upsell.'
         } },
 
         { asset: {
-          image: 'img/rea/pdp-cyber.jpg',
-          alt: 'Product page nudge reading “Cyber Monday Savings”',
-          label: 'Cyber Monday · product page',
-          split: true, arrow: true,
-          note: 'Fourth discount message in a week. Rather than shout a bigger number, this one adds something that isn’t a discount at all — a free gift at checkout.'
+          image: 'img/sites/fg-pdp.jpg',
+          alt: 'A Foster Grant product page for the Troy multifocal reader',
+          label: 'fostergrant.com · product page',
+          note: 'The description and key features here are the same discipline as the thirty-brand range — SEO keywords, a strict character count, and the mandated lens language, in the brand’s own voice.'
         } },
 
-        { asset: {
-          image: 'img/rea/pdp-bf-mobile.jpg',
-          alt: 'The Black Friday product page nudge on a phone',
-          label: 'Black Friday · product page, mobile',
-          split: true, arrow: true, flip: true,
-          note: 'On a phone the nudge and the Add to Cart button are finally adjacent, which is the arrangement the copy was written for.'
-        } }
+        { fineprint: 'Written as a contract copywriter for FGX International, which owns Foster Grant and Readers.com. Design, photography and merchandising belong to the brand teams; the copy is mine. Screens captured from the live sites in December 2026 — the promotions in them turn over constantly, the slots they sit in do not.' }
       ],
       excerpt: null,
       link: null

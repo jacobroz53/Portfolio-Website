@@ -1,0 +1,68 @@
+<!doctype html>
+<!-- ===========================================================================
+     Source for img/sites/tile.jpg and img/sites/hero.jpg — the thumbnail and
+     the detail-window banner on the "Readers.com & Foster Grant" piece.
+
+     Two browser windows, one per site, showing the homepages as they ran.
+     The screenshots are the other files in this folder, so the relative paths
+     below only resolve if this file is rendered from where it sits.
+
+     To re-render (any headless Chrome will do), from the repo root:
+
+       chrome --headless --disable-gpu --screenshot=out.png \
+              --window-size=1440,900 --force-device-scale-factor=2 \
+              img/sites/tile.html
+       sips -s format jpeg -s formatOptions 88 --resampleWidth 1440 \
+            out.png --out img/sites/hero.jpg
+       sips -s format jpeg -s formatOptions 88 --resampleWidth 720 \
+            out.png --out img/sites/tile.jpg
+
+     One composition serves both: .tile__media and .sheet__hero-img are each
+     16/10, so the tile is just the smaller copy. 1440x900 is that ratio.
+
+     To refresh the screenshots inside it, re-grab the two homepages at
+     1440x900 and overwrite rea-home.jpg and fg-home.jpg. Nothing here needs
+     to change — the windows crop from the top, so a new hero still lands.
+     ======================================================================== -->
+<html><head><meta charset="utf-8"><style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1440px; height:900px; overflow:hidden; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    background: radial-gradient(110% 90% at 50% 0%, #3b424a 0%, #2b3036 48%, #1d2126 100%);
+  }
+  .win {
+    position:absolute;
+    border-radius:14px; overflow:hidden;
+    background:#fff;
+    box-shadow: 0 40px 70px rgba(0,0,0,.52), 0 6px 16px rgba(0,0,0,.34);
+  }
+  .bar {
+    height:34px; background:#eceae6; border-bottom:1px solid #dcd8d2;
+    display:flex; align-items:center; gap:7px; padding:0 13px;
+  }
+  .dot { width:9px; height:9px; border-radius:50%; background:#cdc8c1; }
+  .url {
+    margin-left:10px; flex:1; height:19px; border-radius:10px; background:#fff;
+    border:1px solid #ded9d3;
+    font-size:11px; color:#6d6961; letter-spacing:.01em;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .shot { display:block; width:100%; }
+  .view { overflow:hidden; }
+
+  .a { left:48px;  top:126px; width:790px; }
+  .a .view { height:500px; }
+  .b { left:600px; top:300px; width:790px; }
+  .b .view { height:500px; }
+  .shot { object-fit:cover; object-position:top center; height:500px; }
+</style></head><body>
+  <div class="win a">
+    <div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><div class="url">readers.com</div></div>
+    <div class="view"><img class="shot" src="rea-home.jpg" alt=""></div>
+  </div>
+  <div class="win b">
+    <div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><div class="url">fostergrant.com</div></div>
+    <div class="view"><img class="shot" src="fg-home.jpg" alt=""></div>
+  </div>
+</body></html>
