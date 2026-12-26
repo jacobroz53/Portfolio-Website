@@ -1095,64 +1095,13 @@ const WORK_DATA = {
           note: 'The description and key features here are the same discipline as the thirty-brand range — SEO keywords, a strict character count, and the mandated lens language, in the brand’s own voice.'
         } },
 
-        /* Four descriptions lifted from the live product pages, word for word.
-           They sit under the two screenshots above because a PDP grab shows the
-           slot and not the sentence — at 1440 wide the description block is
-           eleven-point grey. The shots are the brand’s own, cropped 2:1 from
-           the 1400px Shopify originals; img/fgx-products holds them with the
-           thirty-brand set. The four were picked to be four different briefs:
-           a three-line style note, a claims-bound one, a long-form explainer
-           and a licensed voice. Several hundred more are on the two sites. */
-        { heading: 'A few product descriptions' },
-        'Four of them, word for word off the live pages. They are here because a screenshot of a product page shows the slot and not the sentence — and because no two of these had the same brief.',
-
-        { product: {
-          name: 'The Bookworm · readers.com',
-          images: [
-            { src: 'img/fgx-products/rea-bookworm.jpg', alt: 'The Bookworm reading glasses, tortoise, front view' },
-            { src: 'img/fgx-products/rea-bookworm-2.jpg', alt: 'The Bookworm reading glasses, three-quarter view' }
-          ],
-          text: 'Classically round and retro, our Bookworm reader is for all of those who like function with a hint of style. These full framed reading glasses have a lightweight frame with metal stud trim on the front. Choose from tortoise or a marbled look.'
-        } },
-
-        { product: {
-          name: 'The Francis Blue Light Reader · readers.com',
-          images: [
-            { src: 'img/fgx-products/rea-francis.jpg', alt: 'The Francis Blue Light Reader in translucent red, front view' },
-            { src: 'img/fgx-products/rea-francis-2.jpg', alt: 'The Francis Blue Light Reader, three-quarter view' }
-          ],
-          text: 'Give your eyes a well-deserved break in The Francis Blue Light* Reader. These retro squares feature a translucent colored frame and lenses that have a patented technology that helps filter blue-violet light.* You may notice that the anti-reflective lens technology adds a subtle tint of color to the lenses.'
-        } },
-
-        { product: {
-          name: 'Troy Multi Focus™ Reading Glasses · fostergrant.com',
-          images: [
-            { src: 'img/fgx-products/fg-troy.jpg', alt: 'The Troy Multi Focus reading glasses in grey, front view' },
-            { src: 'img/fgx-products/fg-troy-2.jpg', alt: 'The Troy Multi Focus reading glasses, three-quarter view' }
-          ],
-          /* The one long-form page in the set. On the live page the three lens
-             thirds are a bulleted list; the card has no list, so they run
-             together as one paragraph here. Nothing else is changed. */
-          text: [
-            'See clearly at every distance — without ever taking your glasses off.',
-            'The Troy Multi Focus™ Reading Glasses from Foster Grant are designed for the way you actually live. Whether you’re reading the fine print, working at your computer, or chatting with a colleague across the desk, Troy adapts to every moment with three lens strengths built into one pair.',
-            'Bottom third — full reading strength for books, menus, and fine print. Middle third — reduced magnification for comfortable screen use. Top third — light magnification for clear, natural interaction at arm’s length.',
-            'Stop juggling multiple pairs. Troy gives you one elegant solution for every part of your day.'
-          ]
-        } },
-
-        { product: {
-          name: 'Collegiate Georgia Bulldogs Shield · fostergrant.com',
-          images: [
-            { src: 'img/fgx-products/fg-collegiate-georgia.jpg', alt: 'Foster Grant Collegiate Georgia Bulldogs shield sunglasses, red frame with mirrored lens, front view' },
-            { src: 'img/fgx-products/fg-collegiate-georgia-2.jpg', alt: 'The same shield sunglasses, three-quarter view' }
-          ],
-          text: [
-            'DawgNation, it’s go time – these Foster Grant® Collegiate Georgia Bulldogs Shield Unisex Sunglasses hit hard with a streamlined red frame, warm mirrored wraparound lens, and full coverage.',
-            'Scratch- and impact-resistant lenses are built to keep up and the mirror coating brings the shine Foster Grant is known for.',
-            'Bring that Between the Hedges energy wherever you go and let 100% UVA-UVB lens protection from the sun’s harmful rays have your back. Foster Grant has you game-day ready. Go Dawgs.'
-          ]
-        } },
+        /* Four product descriptions lifted word for word off the live pages
+           sat here — The Bookworm and The Francis Blue Light Reader from
+           readers.com, Troy Multi Focus and the Collegiate Georgia Bulldogs
+           Shield from fostergrant.com. Taken out on request. The whole block
+           is recoverable from commit 5929e20, and the eight shots it used
+           are still in img/fgx-products (rea-bookworm*, rea-francis*,
+           fg-troy*, fg-collegiate-georgia*), unreferenced but untouched.  */
 
         { fineprint: 'Written as a contract copywriter for FGX International, which owns Foster Grant and Readers.com. Design, photography and merchandising belong to the brand teams; the copy is mine. Screens captured from the live sites in December 2026 — the promotions in them turn over constantly, the slots they sit in do not.' }
       ],
