@@ -1054,6 +1054,8 @@ const WORK_DATA = {
            alike.'                                                                        */
         'The promotions and showcased collections change all the time, so these screengrabs don’t represent the constant flow of new copy being written across both sites on a weekly basis.',
 
+        'These screengrabs were taken in December 2026, during our holiday season promotions.',
+
         { heading: 'Homepage' },
 
         { asset: {
