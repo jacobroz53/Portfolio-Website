@@ -267,6 +267,32 @@
         bbox.appendChild(blist);
         if (br.note) { bbox.appendChild(el('p', 'brands__note', br.note)); }
         container.appendChild(bbox);
+      } else if (block && block.brief) {
+        /* A client brief, quoted as it was written. It is set apart from
+           Jacob's own prose rather than blended into it: centred and italic,
+           with the brief's own section headers kept bold. Items are the same
+           shapes the body takes — a string is a paragraph (inline HTML
+           allowed), {heading} is one of the brief's headers, {bullets} is its
+           bullet list. */
+        var bw = el('div', 'brief');
+        block.brief.forEach(function (item) {
+          if (typeof item === 'string') {
+            var bp = el('p', 'brief__p');
+            bp.innerHTML = item;
+            bw.appendChild(bp);
+          } else if (item && item.heading) {
+            bw.appendChild(el('p', 'brief__h', item.heading));
+          } else if (item && item.bullets) {
+            var bul = el('ul', 'brief__list');
+            item.bullets.forEach(function (t) {
+              var bli = el('li', 'brief__item');
+              bli.innerHTML = t;
+              bul.appendChild(bli);
+            });
+            bw.appendChild(bul);
+          }
+        });
+        container.appendChild(bw);
       } else if (block && block.fineprint) {
         container.appendChild(el('p', 'fineprint', block.fineprint));
       } else if (block && block.routes) {

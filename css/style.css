@@ -1761,6 +1761,51 @@ body[data-theme="passion"] .logos__cell {
   text-align: center;
 }
 
+/* ---- The brief ------------------------------------------------------------
+   A client brief, quoted as it was written. Centred and italic so it reads as
+   somebody else's words sitting inside the piece, in the same panel the routes
+   list uses. The brief's own headers stay bold.
+   -------------------------------------------------------------------------- */
+.brief {
+  margin: 0 0 22px;
+  padding: clamp(18px, 2.6vw, 26px) clamp(18px, 2.6vw, 28px);
+  border-radius: var(--radius);
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .035);
+  font-family: var(--font-sans);
+  font-style: italic;
+  text-align: center;
+  transition: background-color var(--theme-t) var(--ease),
+              border-color var(--theme-t) var(--ease);
+}
+.brief > :first-child { margin-top: 0; }
+.brief > :last-child  { margin-bottom: 0; }
+.brief__p {
+  margin: 0 0 14px;
+  font-size: 15px; line-height: 1.7;
+  color: var(--fg-soft);
+  text-wrap: pretty;
+}
+.brief__h {
+  margin: 24px 0 10px;
+  font-size: 15px; font-weight: 700;
+  color: var(--fg);
+}
+.brief__list { list-style: none; margin: 0 0 14px; padding: 0; }
+.brief__item {
+  font-size: 15px; line-height: 1.7;
+  color: var(--fg-soft);
+  text-wrap: pretty;
+}
+/* the bullet glyph is the brief's own; upright so it does not lean away
+   from the line it belongs to */
+.brief__item::before {
+  content: '\25CF\00a0\00a0';
+  font-style: normal;
+  color: color-mix(in srgb, var(--fg-soft) 55%, transparent);
+}
+
 /* ---- Headline routes ------------------------------------------------------
    Lines that were pitched, set in display type so they read as headlines
    instead of bullet points.

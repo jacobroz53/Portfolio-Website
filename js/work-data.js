@@ -1201,13 +1201,69 @@ const WORK_DATA = {
       meta: [],
 
       body: [
-        'New Design High is a New York City public school on the Lower East Side. In NYC, students rank the high schools they want, which means a school website is not a brochure — it is a pitch, read by a thirteen-year-old and the adult sitting next to them.',
+        /* Parked, replaced by the ROT$ credit and the brief below. The asset
+           labels further down still carry the collaboration split, so nothing
+           here is claimed that these three paragraphs used to qualify.
 
-        { heading: 'What was mine' },
-        'The homepage was a collaboration, so rather than claim the page, here is the split. The body paragraph in the “Learning by doing” section is mine start to finish. About half the supporting sentence under the hero is mine. On the headline I was a sounding board rather than the author — though several of the routes on the table were mine. The statistics band was my suggestion but not my words.',
+             'New Design High is a New York City public school on the Lower East
+              Side. In NYC, students rank the high schools they want, which means
+              a school website is not a brochure - it is a pitch, read by a
+              thirteen-year-old and the adult sitting next to them.'
 
-        { heading: 'The problem' },
-        'Most school websites describe the institution: founded in, located at, committed to. None of that answers the question a student is actually asking, which is what will I become if I go here.',
+             { heading: 'What was mine' }
+             'The homepage was a collaboration, so rather than claim the page,
+              here is the split. The body paragraph in the "Learning by doing"
+              section is mine start to finish. About half the supporting
+              sentence under the hero is mine. On the headline I was a sounding
+              board rather than the author - though several of the routes on the
+              table were mine. The statistics band was my suggestion but not my
+              words.'
+
+             { heading: 'The problem' }
+             'Most school websites describe the institution: founded in, located
+              at, committed to. None of that answers the question a student is
+              actually asking, which is what will I become if I go here.'      */
+        'I worked on this with <a href="https://www.rotsworldwide.io" target="_blank" rel="noopener">ROT$ Worldwide</a>, a creative agency based in Lower Manhattan that I’ve been working with since 2018.',
+
+        'The brief was this:',
+
+        /* The client's words, not mine - rendered centred and italic by the
+           .brief panel so it reads as a quotation of the brief rather than
+           as part of my own write-up. */
+        { brief: [
+          'Create a new landing page for a future-forward public high school in the Lower East Side. The site should communicate the school’s progressive vision, creative energy, and real-world learning model in a way that drives parent interest and enrollment inquiries.',
+
+          { heading: 'Primary Goal' },
+          'Build a strong first-impression landing page that:',
+          { bullets: [
+            'showcases the school as modern, creative, and visionary',
+            'reassures parents that the school is credible and structured',
+            'motivates families to reach out for more information'
+          ] },
+
+          { heading: 'Audience' },
+          '<strong>Primary</strong><br>Parents and guardians considering a high school placement for their child',
+          '<strong>Secondary</strong><br>Prospective students and community stakeholders who want to understand the school’s approach',
+
+          { heading: 'Core Messaging' },
+          { bullets: [
+            'This is not a traditional school experience',
+            'Students learn by doing and build real portfolios',
+            'The school prepares students for the future, not just standardized tests',
+            'Creativity, communication, and problem-solving are central',
+            'Students are encouraged to think big and solve real-world/global problems'
+          ] },
+
+          { heading: 'Tone and Voice' },
+          { bullets: [
+            'Confident',
+            'Inspiring',
+            'Modern',
+            'Energetic',
+            'Smart, but not academic or sterile',
+            'Visionary, but still parent-friendly and reassuring'
+          ] }
+        ] },
 
         { heading: 'The hero' },
 
