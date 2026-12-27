@@ -1095,7 +1095,7 @@ const WORK_DATA = {
 
         { asset: {
           image: 'img/sites/fg-collections.jpg',
-          alt: 'Foster Grant collection blocks for Love Island, Sharper Image and Wicked',
+          alt: 'The What’s Trending row on fostergrant.com: collection blocks for Love Island, Sharper Image and Wicked',
           label: 'fostergrant.com · collections',
           note: 'Licensed collections, each with a borrowed voice to match and a legal line behind it. Three paragraphs that have to sound like three different brands and still read as one page.'
         } },
