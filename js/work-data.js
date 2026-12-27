@@ -1044,7 +1044,9 @@ const WORK_DATA = {
         /* parked second sentence: 'Most of the words on them are mine: the homepage banner,
            the secondary banners under it, the collection and category blurbs, and the lines
            that run down a product page.'                                                   */
-        'Readers.com and FosterGrant.com are the two direct-to-consumer sites at FGX International. I write most of the copy on both of these websites, including homepage banners, secondary banners, collection and category blurbs, product page descriptions and call-to-actions. I get to create the promo codes, too!',
+        'Readers.com and FosterGrant.com are the two direct-to-consumer sites at FGX International.',
+
+        'I write most of the copy on both of these websites, including homepage banners, secondary banners, collection and category blurbs, product page descriptions and call-to-actions. I get to create the promo codes, too!',
 
         'None of it is one campaign. The promotion on the banner changes every week or two — what stays is the job each slot has to do, and the voice it has to do it in. Readers.com and Foster Grant sell to overlapping customers and do not sound alike.',
 
