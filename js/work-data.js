@@ -1104,7 +1104,9 @@ const WORK_DATA = {
         } },
 
         { heading: 'Product pages' },
-        'The last surface before a decision. Short blocks, tight character limits, and every claim checked.',
+        /* parked: 'The last surface before a decision. Short blocks, tight character
+           limits, and every claim checked.'                                     */
+        'The last touchpoint before checkout.',
 
         { asset: {
           image: 'img/sites/rea-pdp.jpg',
