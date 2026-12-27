@@ -1060,7 +1060,10 @@ const WORK_DATA = {
           image: 'img/sites/rea-home.jpg',
           alt: 'The Readers.com homepage: navigation, hero banner and the Power Selector strip',
           label: 'readers.com',
-          note: 'The hero carries the offer, the line under it carries the reason. Readers.com sells a cheap thing people own several of, so the copy tends to be about the house and the habit rather than the frame.'
+          /* parked: 'The hero carries the offer, the line under it carries the reason.
+             Readers.com sells a cheap thing people own several of, so the copy tends to
+             be about the house and the habit rather than the frame.'                 */
+          note: 'The header line typically promotes the offer, while the sub-header gives the reasoning. I always keep in mind the AIDA (Attention, Interest, Desire, Action) framework for conversion-focused copy, as well as JTBD (Jobs to Be Done).'
         } },
 
         { asset: {
