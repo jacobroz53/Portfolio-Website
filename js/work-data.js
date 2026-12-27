@@ -1124,7 +1124,7 @@ const WORK_DATA = {
 
         { asset: {
           image: 'img/sites/fg-pdp.jpg',
-          alt: 'A Foster Grant product page for the Troy multifocal reader',
+          alt: 'A Foster Grant product page for the Conan Multi Focus reader',
           label: 'fostergrant.com · product page',
           note: 'The description and key features here are the same discipline as the thirty-brand range — SEO keywords, a strict character count, and the mandated lens language, in the brand’s own voice.'
         } },
@@ -1139,7 +1139,7 @@ const WORK_DATA = {
           image: 'img/sites/fg-conan-desc.jpg',
           alt: 'The Description block from the Conan Multi Focus reading glasses page on fostergrant.com',
           label: 'fostergrant.com · product description',
-          note: 'One description in full, off the Conan Multi Focus™ page. A hook, a paragraph that puts the reader in the situation, the mechanism broken into three bullets, the specs, and a three-beat close.'
+          note: 'The description from that same page, in full. A hook, a paragraph that puts the reader in the situation, the mechanism broken into three bullets, the specs, and a three-beat close.'
         } },
 
         /* Four product descriptions lifted word for word off the live pages
