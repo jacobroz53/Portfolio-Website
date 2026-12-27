@@ -1113,7 +1113,10 @@ const WORK_DATA = {
     {
       id: 'new-design-high',
       eyebrow: 'New Design High School',
-      title: 'Design the New World',
+      /* The old title was the headline itself. It is still the hero in both
+         images and the subject of the piece — the title just says what the
+         work was now, the way the FGX ones do. */
+      title: 'Homepage Hero and Below-the-Fold Redesign',   /* parked: 'Design the New World' */
       summary: 'Homepage copy and concept for an NYC public high school that has to win students in a city where teenagers rank their own schools.',
       footnote: '',          /* parked: 'Live site · NYC' */
       placeholder: false,
