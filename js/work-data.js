@@ -1015,7 +1015,7 @@ const WORK_DATA = {
       id: 'brand-websites',
       eyebrow: 'Readers.com & Foster Grant',
       title: 'E-Commerce Website Copy',
-      summary: 'Homepage banners, secondary banners, collection blurbs and product-page copy across both direct-to-consumer sites — most of what a shopper reads on either one.',
+      summary: 'Homepage banners, secondary banners, collection blurbs and product-page copy across two direct-to-consumer sites — most of what a shopper reads on either one.',
       footnote: '',
       placeholder: false,
 
