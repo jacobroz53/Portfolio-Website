@@ -1097,7 +1097,10 @@ const WORK_DATA = {
           image: 'img/sites/fg-collections.jpg',
           alt: 'The What’s Trending row on fostergrant.com: collection blocks for Love Island, Sharper Image and Wicked',
           label: 'fostergrant.com · collections',
-          note: 'Licensed collections, each with a borrowed voice to match and a legal line behind it. Three paragraphs that have to sound like three different brands and still read as one page.'
+          /* parked: 'Licensed collections, each with a borrowed voice to match and a legal
+             line behind it. Three paragraphs that have to sound like three different
+             brands and still read as one page.'                                     */
+          note: 'Trendy licensed collections, each with their own voice, selling point, and target demographic.'
         } },
 
         { heading: 'Product pages' },
