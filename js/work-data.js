@@ -1125,8 +1125,10 @@ const WORK_DATA = {
         { asset: {
           image: 'img/sites/fg-pdp.jpg',
           alt: 'A Foster Grant product page for the Conan Multi Focus reader',
-          label: 'fostergrant.com · product page',
-          note: 'The description and key features here are the same discipline as the thirty-brand range — SEO keywords, a strict character count, and the mandated lens language, in the brand’s own voice.'
+          /* parked note: 'The description and key features here are the same discipline
+             as the thirty-brand range — SEO keywords, a strict character count, and the
+             mandated lens language, in the brand’s own voice.'                      */
+          label: 'fostergrant.com · product page'
         } },
 
         /* The description block on its own, from the Conan Multi Focus page.
