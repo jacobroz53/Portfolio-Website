@@ -1227,9 +1227,9 @@ const WORK_DATA = {
 
         'The brief was this:',
 
-        /* The client's words, not mine - rendered centred and italic by the
-           .brief panel so it reads as a quotation of the brief rather than
-           as part of my own write-up. */
+        /* The client's words, not mine - rendered in the centred .brief panel
+           so it reads as a quotation of the brief rather than as part of my
+           own write-up. */
         { brief: [
           'Create a new landing page for a future-forward public high school in the Lower East Side. The site should communicate the school’s progressive vision, creative energy, and real-world learning model in a way that drives parent interest and enrollment inquiries.',
 

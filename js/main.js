@@ -269,8 +269,8 @@
         container.appendChild(bbox);
       } else if (block && block.brief) {
         /* A client brief, quoted as it was written. It is set apart from
-           Jacob's own prose rather than blended into it: centred and italic,
-           with the brief's own section headers kept bold. Items are the same
+           Jacob's own prose rather than blended into it: centred, with the
+           brief's own section headers kept bold. Items are the same
            shapes the body takes — a string is a paragraph (inline HTML
            allowed), {heading} is one of the brief's headers, {bullets} is its
            bullet list. */
