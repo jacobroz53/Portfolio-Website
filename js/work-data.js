@@ -1078,13 +1078,19 @@ const WORK_DATA = {
         } },
 
         { heading: 'Secondary banners and collections' },
-        'Below the hero, the page stops selling a price and starts sorting people. These blocks are where most of the writing actually is — a headline, a line of support and a button, repeated across the page.',
+        /* parked: 'Below the hero, the page stops selling a price and starts sorting people.
+           These blocks are where most of the writing actually is — a headline, a line of
+           support and a button, repeated across the page.'                              */
 
         { asset: {
           image: 'img/sites/rea-category.jpg',
           alt: 'A row of Readers.com gifting blocks headed For The Busy Parents, For your Friend at the Office, For the Bookworm and For the Sun Chaser',
           label: 'readers.com · gifting row',
-          note: 'Four blocks, four sentences, one job each: name a person the shopper knows and give them a reason that sounds like something they would have said themselves. “They can always use a backup pair” is the whole argument for the category.'
+          /* parked: 'Four blocks, four sentences, one job each: name a person the shopper
+             knows and give them a reason that sounds like something they would have said
+             themselves. “They can always use a backup pair” is the whole argument for the
+             category.'                                                                 */
+          note: 'During the holiday season, we had a “Gift Guide” section where people could shop by “Personality” to find the perfect eyewear for whoever they have in mind.'
         } },
 
         { asset: {
