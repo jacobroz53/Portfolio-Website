@@ -1211,10 +1211,25 @@ const WORK_DATA = {
 
         { heading: 'The hero' },
 
+        /* The before shots come off a saved copy of the previous site, opened
+           locally and rendered at 1440. The page's own CSS and its carousel
+           script were saved as local files that did not come with the copy,
+           so the logo was repointed at the CDN original it names in
+           data-dm-image-path and slick was reloaded from the same CDN the
+           widget itself calls, then re-initialised with the widget's own
+           config. Nothing else was touched: the copy, type and layout are
+           the page's. Capture script: scratchpad/oldcap3.mjs.             */
+        { asset: {
+          image: 'img/ndhs/before-hero.jpg',
+          alt: 'The previous New Design High homepage hero, reading “We’re not just a High School. We are a Coffee Shop, a Design Shop, a Youth Development Shop, an Event Space, and most importantly a Community.”',
+          label: 'Before · the homepage hero as it was',
+          note: 'The hero before the rewrite. It lists what the school is — a coffee shop, a design shop, an event space, a community — and the line underneath talks about the staff: twenty years of experience, passionate about what we do. Nothing in it is addressed to the student doing the applying.'
+        } },
+
         { asset: {
           image: 'img/ndhs/hero.jpg',
           alt: 'New Design High homepage hero: “Design the New World”',
-          label: 'Homepage hero · sounding board + half the subtext',
+          label: 'After · homepage hero · sounding board + half the subtext',
           note: 'The headline came out of back-and-forth I was part of rather than something I wrote. What makes it work is that it is addressed to the reader — “Design the New World” is a thing they would be doing, not a claim the school makes about itself. Roughly half the sentence underneath it is mine.'
         } },
 
@@ -1247,9 +1262,16 @@ const WORK_DATA = {
         } },
 
         { asset: {
+          image: 'img/ndhs/before-fold.jpg',
+          alt: 'The previous below-the-fold section: a carousel panel headed “Student Life / Encouraging life design”',
+          label: 'Before · the first section below the fold',
+          note: 'What sat below the fold before was an auto-rotating carousel of three panels — “Student Life,” “Need Resources?” and “How to Apply.” This is the first of them. It describes a group rather than speaking to the reader, and two thirds of the copy stays hidden until the slide turns.'
+        } },
+
+        { asset: {
           image: 'img/ndhs/pillars.jpg',
           alt: 'Section headed “Learning by doing. Designing what’s next.” with five pillars beneath it',
-          label: 'Section paragraph · mine. The five pillars · not all mine.',
+          label: 'After · section paragraph · mine. The five pillars · not all mine.',
           note: 'Every clause in that paragraph lands on the student rather than the school: they design, they present, they graduate with work that opens doors. The five pillars underneath were written across the team and are not all my words.'
         } }
       ],
