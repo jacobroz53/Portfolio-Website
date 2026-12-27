@@ -1624,6 +1624,8 @@ body[data-headfont="passion"] .neon__reflection {
   color: var(--fg-soft);
   margin: 0;
 }
+/* a note written as several paragraphs keeps its breaks */
+.asset__note + .asset__note { margin-top: .8em; }
 
 /* ---- Logo wall ------------------------------------------------------------
    Uniform white cells, each logo contained inside with generous padding. The

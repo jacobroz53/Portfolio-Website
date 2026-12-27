@@ -1112,7 +1112,14 @@ const WORK_DATA = {
           image: 'img/sites/rea-pdp.jpg',
           alt: 'A Readers.com product page with a multipack prompt and a second-pair offer beside the Add to Cart button',
           label: 'readers.com · product page',
-          note: 'The prompts around Add to Cart are the ones that move a number. “Why stop at one pair?” is doing the same work as the gifting row above — making a second pair feel like the obvious amount to buy rather than an upsell.'
+          /* parked: 'The prompts around Add to Cart are the ones that move a number.
+             “Why stop at one pair?” is doing the same work as the gifting row above —
+             making a second pair feel like the obvious amount to buy rather than an
+             upsell.'                                                              */
+          note: [
+            'Those conversion-optimized prompts below “Add-to-Cart” change depending on the promotion and theme. As you can see in this screengrab, it says “Why stop at one pair?” with the sub-copy “Grab a second pair FREE. Use code BOGO”.',
+            'A reminder and last push for customers to take advantage of savings and add more to their carts.'
+          ]
         } },
 
         { asset: {

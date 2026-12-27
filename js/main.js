@@ -222,7 +222,14 @@
         if (a.label || a.note) {
           var figcap = el('figcaption', 'asset__cap');
           if (a.label) { figcap.appendChild(el('p', 'asset__label', a.label)); }
-          if (a.note) { figcap.appendChild(el('p', 'asset__note', a.note)); }
+          /* `note` is a string, or an array when the note runs to more than one
+             paragraph. Same shape as a product's `text`; spacing between them
+             is .asset__note + .asset__note in the CSS. */
+          if (a.note) {
+            (Array.isArray(a.note) ? a.note : [a.note]).forEach(function (n) {
+              figcap.appendChild(el('p', 'asset__note', n));
+            });
+          }
           fig.appendChild(figcap);
         }
         container.appendChild(fig);
