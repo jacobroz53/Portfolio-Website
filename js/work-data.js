@@ -1071,8 +1071,10 @@ const WORK_DATA = {
         { asset: {
           image: 'img/sites/fg-home.jpg',
           alt: 'The fostergrant.com homepage: navigation, hero banner and the Power Selector strip',
-          label: 'fostergrant.com',
-          note: 'Same slot, different voice. Foster Grant is a style brand with eighty years behind it, so its banner talks about the look you are buying rather than the drawer you are filling.'
+          /* parked note: 'Same slot, different voice. Foster Grant is a style brand with
+             eighty years behind it, so its banner talks about the look you are buying
+             rather than the drawer you are filling.'                                 */
+          label: 'fostergrant.com'
         } },
 
         { heading: 'Secondary banners and collections' },
