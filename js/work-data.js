@@ -1169,7 +1169,12 @@ const WORK_DATA = {
          images and the subject of the piece — the title just says what the
          work was now, the way the FGX ones do. */
       title: 'Homepage Hero and Below-the-Fold Redesign',   /* parked: 'Design the New World' */
-      summary: 'Homepage copy re-write for an NYC public high school seeking to receive more student applications.',   /* parked: 'Homepage copy and concept for an NYC public high school that has to win students in a city where teenagers rank their own schools.' */
+      /* parked summaries, newest first:
+           'Homepage copy re-write for an NYC public high school seeking to receive more
+            student applications.'
+           'Homepage copy and concept for an NYC public high school that has to win
+            students in a city where teenagers rank their own schools.'            */
+      summary: 'Revamping the homepage hero and below-the-fold for New Design High School, an NYC public high school in the Lower East Side of Manhattan.',
       footnote: '',          /* parked: 'Live site · NYC' */
       placeholder: false,
 
