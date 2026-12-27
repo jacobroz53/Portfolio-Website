@@ -1048,7 +1048,11 @@ const WORK_DATA = {
 
         'I write most of the copy on both of these websites, including homepage banners, secondary banners, collection and category blurbs, product page descriptions and call-to-actions. I get to create the promo codes, too!',
 
-        'None of it is one campaign. The promotion on the banner changes every week or two — what stays is the job each slot has to do, and the voice it has to do it in. Readers.com and Foster Grant sell to overlapping customers and do not sound alike.',
+        /* parked: 'None of it is one campaign. The promotion on the banner changes every week
+           or two — what stays is the job each slot has to do, and the voice it has to do it
+           in. Readers.com and Foster Grant sell to overlapping customers and do not sound
+           alike.'                                                                        */
+        'The promotions and showcased collections change all the time, so these screengrabs don’t represent the constant flow of new copy being written across both sites on a weekly basis.',
 
         { heading: 'Homepage' },
 
