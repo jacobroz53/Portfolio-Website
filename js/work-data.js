@@ -1139,7 +1139,10 @@ const WORK_DATA = {
           image: 'img/sites/fg-conan-desc.jpg',
           alt: 'The Description block from the Conan Multi Focus reading glasses page on fostergrant.com',
           label: 'fostergrant.com · product description',
-          note: 'The description from that same page, in full. A hook, a paragraph that puts the reader in the situation, the mechanism broken into three bullets, the specs, and a three-beat close.'
+          /* parked: 'The description from that same page, in full. A hook, a paragraph
+             that puts the reader in the situation, the mechanism broken into three
+             bullets, the specs, and a three-beat close.'                         */
+          note: 'The product description for the Conan. Starting with an attention-grabbing hook, a paragraph that highlights the benefits of the product, then a description of the key features that make this product effective.'
         } },
 
         /* Four product descriptions lifted word for word off the live pages
