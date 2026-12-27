@@ -1129,6 +1129,19 @@ const WORK_DATA = {
           note: 'The description and key features here are the same discipline as the thirty-brand range — SEO keywords, a strict character count, and the mandated lens language, in the brand’s own voice.'
         } },
 
+        /* The description block on its own, from the Conan Multi Focus page.
+           The shot above shows where a description sits; this one shows what
+           it says — at 1440 wide the copy in a whole-page grab is eleven-point
+           grey. Captured at deviceScaleFactor 3 so the text stays sharp when
+           the card scales it up: the column is only 506 CSS px wide on the
+           live page, against the 780 px the card gives it.                  */
+        { asset: {
+          image: 'img/sites/fg-conan-desc.jpg',
+          alt: 'The Description block from the Conan Multi Focus reading glasses page on fostergrant.com',
+          label: 'fostergrant.com · product description',
+          note: 'One description in full, off the Conan Multi Focus™ page. A hook, a paragraph that puts the reader in the situation, the mechanism broken into three bullets, the specs, and a three-beat close.'
+        } },
+
         /* Four product descriptions lifted word for word off the live pages
            sat here — The Bookworm and The Francis Blue Light Reader from
            readers.com, Troy Multi Focus and the Collegiate Georgia Bulldogs
