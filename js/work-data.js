@@ -1144,7 +1144,7 @@ const WORK_DATA = {
           /* parked: 'The description from that same page, in full. A hook, a paragraph
              that puts the reader in the situation, the mechanism broken into three
              bullets, the specs, and a three-beat close.'                         */
-          note: 'The product description for the Conan. Starting with an attention-grabbing hook, a paragraph that highlights the benefits of the product, then a description of the key features that make this product effective.'
+          note: 'The product description for the Conan Multi Focus™. Starting with an attention-grabbing hook, a paragraph that highlights the benefits of the product, then a description of the key features that make this product effective.'
         } },
 
         /* Four product descriptions lifted word for word off the live pages
