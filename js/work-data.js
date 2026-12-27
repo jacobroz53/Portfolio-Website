@@ -1211,7 +1211,7 @@ const WORK_DATA = {
       id: 'stellapop-social',
       eyebrow: 'StellaPop',
       title: 'Agency Social Media Captions',   /* parked: 'The feed owes you nothing' */
-      summary: 'Thirty-nine posts for eight agency clients — a gym, an oncology practice, a coworking company — where the copy is the only part of the post that is yours.',
+      summary: 'Social media captions for 8 completely different brands. Including a high-end gym, an oncology practice, a co-working company, and more. Written in an agency setting.',   /* parked: 'Thirty-nine posts for eight agency clients — a gym, an oncology practice, a coworking company — where the copy is the only part of the post that is yours.' */
       footnote: '',          /* parked: '39 posts · 8 brands' */
       placeholder: false,
 
