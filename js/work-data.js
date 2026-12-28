@@ -1265,7 +1265,7 @@ const WORK_DATA = {
           ] }
         ] },
 
-        { heading: 'The hero' },
+        { heading: 'The Hero - Before' },   /* parked: 'The hero' */
 
         /* The before shots come off a saved copy of the previous site, opened
            locally and rendered at 1440. The page's own CSS and its carousel
