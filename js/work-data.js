@@ -1458,11 +1458,17 @@ const WORK_DATA = {
         { brands: {
           label: 'The accounts',
           items: ['StellaPop', 'District Offices', 'CAVU Advisors', 'Freed Photography',
-                  'Southwest Women’s Oncology', 'CEO Tools 2.0', 'Optimum Human', 'Gittleson Zuppas Realty'],
-          note: 'A mix of created and curated posts — some written around an asset the client supplied, some written around an article worth passing on.'
+                  'Southwest Women’s Oncology', 'CEO Tools 2.0', 'Optimum Human', 'Gittleson Zuppas Realty']
+          /* parked note: 'A mix of created and curated posts - some written
+             around an asset the client supplied, some written around an
+             article worth passing on.'                                    */
         } },
 
-        { fineprint: 'Written as a copywriter at StellaPop, an advertising agency. The copy is mine; the photography, the designed cards and the offers that ran with these posts were produced by other people.' },
+        /* parked fineprint: 'Written as a copywriter at StellaPop, an
+           advertising agency. The copy is mine; the photography, the designed
+           cards and the offers that ran with these posts were produced by
+           other people.' Both this and the brands note came out on request;
+           recoverable from commit 44640b6. */
 
         { heading: 'The posts' },
         'Thirty-nine of them, grouped by client, as they ran.',
