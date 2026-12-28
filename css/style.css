@@ -1145,6 +1145,11 @@ body[data-headfont="passion"] .neon__reflection {
 
 /* ---------- 11. About / Contact / Footer ---------- */
 .about, .contact { padding-block: clamp(50px, 9vw, 110px); }
+/* About follows the tile grid directly, and .work already carries a full
+   bottom pad, so the two together left a canyon above the heading. The top
+   pad here is cut right back; the bottom one, and Contact, are untouched.
+   Parked: About took the shared clamp(50px, 9vw, 110px) on both sides.    */
+.about { padding-top: clamp(14px, 2vw, 26px); }
 
 .about__grid {
   margin-top: 34px;
