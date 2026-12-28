@@ -1155,6 +1155,9 @@ body[data-headfont="passion"] .neon__reflection {
 .about__body .lede { font-size: clamp(19px, 2.2vw, 26px); line-height: 1.4; color: var(--fg); max-width: 32ch; margin-inline: auto; }
 .about__body p { color: var(--fg-soft); max-width: 56ch; margin-inline: auto; text-wrap: balance; }
 
+/* The facts grid came out of About on request, cells and all. The markup is
+   parked in index.html under the same name; uncomment both to bring it back.
+
 .about__facts {
   margin: 0; width: min(100%, 620px);
   display: grid; gap: 1px;
@@ -1168,6 +1171,7 @@ body[data-headfont="passion"] .neon__reflection {
 .about__facts > div { padding: 18px 14px; background: var(--bg); transition: background-color var(--theme-t) var(--ease); }
 .about__facts dt { font-family: var(--font-sans); font-size: 11px; letter-spacing: .13em; text-transform: uppercase; color: var(--fg-soft); margin-bottom: 6px; }
 .about__facts dd { margin: 0; font-size: 15px; }
+                                                                             */
 
 .contact__line { max-width: 48ch; color: var(--fg-soft); font-size: clamp(17px, 1.9vw, 21px); margin: 18px auto 34px; text-wrap: balance; }
 
