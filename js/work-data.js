@@ -1691,7 +1691,7 @@ const WORK_DATA = {
         'My view is that there is no excuse for a creative professional to not fully harness the power of AI.',
         /* parked tail: '…Knowing how to code was the biggest one.' */
         'I have always wanted to express my creativity more, but there were a lot of technological barriers to entry in the way. Knowing how to code was one of them.',
-        'Vibe coding took that barrier away. I took a course, learned how to set it all up, and was able to build this website from scratch using my imagination and my ability to express my thoughts through writing.',
+        'Vibe coding took that barrier away. I took a vibe coding course, learned how to set it all up, and was able to build this website from scratch using my imagination and my ability to express my thoughts through writing.',
 
         /* A 'Two themes, one page' heading, its paragraph and a shot of the
            dark theme sat here and came out on request. img/this-site/play.jpg
