@@ -1688,13 +1688,10 @@ const WORK_DATA = {
         'I have always wanted to express my creativity more, but there were a lot of technological barriers to entry in the way. Knowing how to code was one of them.',
         'Vibe coding took that barrier away. I took a course, learned how to set it all up, and was able to build this website from scratch using my imagination and my ability to express my thoughts through writing.',
 
-        { heading: 'Two themes, one page' },
-        'The Work / Play switch at the top does not load a new page. It repaints this one — type, colour and all — and the tiles underneath change with it.',
-        { asset: {
-          image: 'img/this-site/play.jpg',
-          alt: 'The same homepage in its dark Play theme, with the Play side of the switch selected',
-          label: 'The same page, Play side'
-        } }
+        /* A 'Two themes, one page' heading, its paragraph and a shot of the
+           dark theme sat here and came out on request. img/this-site/play.jpg
+           stays on disk, unreferenced; the block is recoverable from commit
+           13b05b5.                                                          */
       ],
       excerpt: null,
       link: null
