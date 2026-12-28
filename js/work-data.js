@@ -1356,13 +1356,12 @@ const WORK_DATA = {
           text: 'Students design and launch products, present their work to industry professionals, and build experiences that open doors, all before they’ve even graduated. Strong academics and hands-on learning go together, with student wellbeing built into every step, so kids grow at a pace that feels right for them.'
         } },
 
-        { asset: {
-          image: 'img/ndhs/before-fold.jpg',
-          alt: 'The previous below-the-fold section: a carousel panel headed “Student Life / Encouraging life design”',
-          label: 'Before · the first section below the fold',
-          note: 'What sat below the fold before was an auto-rotating carousel of three panels — “Student Life,” “Need Resources?” and “How to Apply.” This is the first of them. It describes a group rather than speaking to the reader, and two thirds of the copy stays hidden until the slide turns.'
-        } },
-
+        /* The before shot of the old below-the-fold carousel sat here - the
+           "Student Life / Encouraging life design" panel, labelled
+           'Before - the first section below the fold', with a note about the
+           three auto-rotating panels. Taken out on request. The whole block
+           is recoverable from commit 36393f7, and img/ndhs/before-fold.jpg is
+           still on disk, unreferenced but untouched. */
         { asset: {
           image: 'img/ndhs/pillars.jpg',
           alt: 'Section headed “Learning by doing. Designing what’s next.” with five pillars beneath it',
