@@ -1651,6 +1651,52 @@ const WORK_DATA = {
       excerpt: null,
       /* Swap in your channel: { label: 'Watch on YouTube', href: 'https://youtube.com/@you' } */
       link: null
+    },
+
+    /* ---- THIS WEBSITE ---------------------------------------------------
+       The piece about the site you are reading it on. Its images are
+       screenshots of this page in both themes, captured at 1440x900 by
+       scratchpad/sitecap.mjs - rerun it after a redesign and they update.
+       --------------------------------------------------------------------- */
+    {
+      id: 'this-website',
+      eyebrow: 'Vibe coded',
+      title: 'This Website',
+      summary: 'I built this site from scratch without knowing how to code. The whole thing came out of writing — which, conveniently, is the one thing I can do.',
+      footnote: '',
+      placeholder: false,
+      foot: false,
+
+      media: {
+        image: 'img/this-site/tile.jpg',
+        alt: 'The homepage of this site: a photo, the handwritten line “I write and create stuff.”, a row of brand logos and the Work / Play switch'
+      },
+      hero: {
+        image: 'img/this-site/hero.jpg',
+        alt: 'The homepage of this site in its Work theme'
+      },
+      accent: '#6b5bd2',
+
+      /* Pills and key/value table off, same as every other piece. */
+      tags: [],
+      meta: [],
+
+      body: [
+        'I vibe coded this entire website.',
+        'My view is that there is no excuse any more for a creative professional not to fully harness the power of AI.',
+        'I have always wanted to express my creativity more, but there were a lot of technological barriers to entry in the way. Knowing how to code was the biggest one.',
+        'Vibe coding took that barrier away. I took a course, learned how to set it all up, and was able to build this website from scratch using my imagination and my ability to express my thoughts through writing.',
+
+        { heading: 'Two themes, one page' },
+        'The Work / Play switch at the top does not load a new page. It repaints this one — type, colour and all — and the tiles underneath change with it.',
+        { asset: {
+          image: 'img/this-site/play.jpg',
+          alt: 'The same homepage in its dark Play theme, with the Play side of the switch selected',
+          label: 'The same page, Play side'
+        } }
+      ],
+      excerpt: null,
+      link: null
     }
 
     /* ---- ADD YOUR NEXT PASSION PROJECT HERE ---- */
