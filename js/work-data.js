@@ -1636,13 +1636,15 @@ const WORK_DATA = {
           label: 'The most-watched video · 23,001 views, 234 comments'
         } },
 
-        /* The nine comment screenshots stacked into one image rather than nine
-           asset frames: they were all captured at the same text size, so a
-           single column keeps them consistent and saves eight card borders.
-           Built by scratchpad/ytcomments.mjs; sources are the screenshots. */
+        /* The sixteen comment screenshots stacked into one image rather than
+           sixteen asset frames: they were all captured at the same text size,
+           so a single column keeps them consistent and saves fifteen card
+           borders. Built by scratchpad/ytcomments.mjs from the screenshots,
+           each cropped to its content box and laid out on the same background
+           with a hairline between them. Rebuild it there to add more.        */
         { asset: {
           image: 'img/youtube/comments.jpg',
-          alt: 'Eleven comments left on the videos, including “I applaud your depth and curiosity. Instant subs!”, “i needed to hear this! Thank you!!!” and “This is a really good message… people are too scared to have raw interactions anymore”',
+          alt: 'A column of comments left on the videos, among them “I applaud your depth and curiosity. Instant subs!”, “i needed to hear this! Thank you!!!”, “Was watching this video and thought he had about 100k subscribers — was a bit shook cause the quality is crazy good” and “Wonderful video. This advice is realer than the rest on youtube.”',
           label: 'Some of the comments'
         } }
       ],
