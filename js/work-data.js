@@ -1662,7 +1662,10 @@ const WORK_DATA = {
       id: 'this-website',
       eyebrow: 'Vibe coded',
       title: 'This Website',
-      summary: 'I built this site from scratch without knowing how to code. The whole thing came out of writing — which, conveniently, is the one thing I can do.',
+      /* parked: 'I built this site from scratch without knowing how to code.
+         The whole thing came out of writing - which, conveniently, is the one
+         thing I can do.'                                                    */
+      summary: 'I built this site from scratch by vibe coding. The whole thing came out of writing and describing what I was imagining.',
       footnote: '',
       placeholder: false,
       foot: false,
