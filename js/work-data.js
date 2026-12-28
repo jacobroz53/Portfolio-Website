@@ -1407,14 +1407,18 @@ const WORK_DATA = {
       },
       accent: '#44506a',
 
-      tags: ['Social', 'Twitter', 'Facebook', 'LinkedIn', 'Brand voice'],
-      meta: [
-        { label: 'Agency', value: 'StellaPop' },
-        { label: 'Role', value: 'Copywriter' },
-        { label: 'Clients', value: '8' },
-        { label: 'Posts', value: '39' },
-        { label: 'Platforms', value: 'Twitter, Facebook, LinkedIn' }
-      ],
+      /* Pills and key/value table off, same as every other piece now. The
+         renderer hides each block when its array is empty, so the values are
+         parked here rather than deleted.
+
+           tags: ['Social', 'Twitter', 'Facebook', 'LinkedIn', 'Brand voice']
+           meta: { Agency: 'StellaPop' },
+                 { Role: 'Copywriter' },
+                 { Clients: '8' },
+                 { Posts: '39' },
+                 { Platforms: 'Twitter, Facebook, LinkedIn' }              */
+      tags: [],
+      meta: [],
 
       body: [
         'Eight accounts running at once, across Twitter, Facebook and LinkedIn. A performance gym, a gynecologic oncology practice, a coworking company, a government-contract accounting firm, a school photographer, a medical real-estate brokerage, a CEO coaching brand, and the agency itself.',
