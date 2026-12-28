@@ -405,6 +405,20 @@ body[data-theme="passion"] .mist__cloud {
   }
 }
 
+/* ---- Hero avatar -----------------------------------------------------------
+   The photo under the headline. The file is masked to a circle already, so
+   there is no border-radius here doing the shape — the rule only sizes it and
+   centres it. The shadow traces the alpha of the circle rather than a box,
+   which is why it is a drop-shadow filter and not a box-shadow.
+   -------------------------------------------------------------------------- */
+.hero__avatar {
+  display: block;
+  width: clamp(88px, 9.5vw, 124px);
+  margin: 0 auto clamp(26px, 3.2vw, 38px);
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, .22));
+}
+.hero__avatar img { display: block; width: 100%; height: auto; }
+
 /* ---- Handwritten headline --------------------------------------------------
    The h1 holds an image, not type, so the emboss above has nothing to clip to
    and the font-size clamp has nothing to size. Both are switched off here; the
