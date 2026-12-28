@@ -1544,12 +1544,16 @@ const WORK_DATA = {
         alt: 'The Social Sundae YouTube channel — banner, avatar and 1.09K subscribers'
       },
       accent: '#c4302b',
-      tags: ['Scripting', 'Editing', 'Audience', 'Voice'],
-      meta: [
-        { label: 'Status', value: 'Ongoing' },
-        { label: 'Role', value: 'Writer, host, editor' },
-        { label: 'Started', value: '[PLACEHOLDER]' }
-      ],
+      /* Pills and key/value table off, same as every other piece now. The
+         renderer hides each block when its array is empty, so the values are
+         parked here rather than deleted.
+
+           tags: ['Scripting', 'Editing', 'Audience', 'Voice']
+           meta: { Status: 'Ongoing' },
+                 { Role: 'Writer, host, editor' },
+                 { Started: '[PLACEHOLDER]' }                                */
+      tags: [],
+      meta: [],
       body: [
         '[PLACEHOLDER] What the channel is about and who it is for.',
 
