@@ -1511,8 +1511,14 @@ const WORK_DATA = {
     {
       id: 'youtube',
       eyebrow: 'Video',
-      title: '[PLACEHOLDER] My YouTube project',
-      summary: 'Scripts, edits, thumbnails, and the ongoing discovery that talking is just writing with worse posture.',
+      /* The three words after the brand are held together with non-breaking
+         spaces so the title always breaks in the one place - after
+         SocialSundae - instead of landing as 'SocialSundae My / YouTube
+         Project'. Both lines still fit the tile at 390 wide.                */
+      title: 'SocialSundae My\u00a0YouTube\u00a0Project',   /* parked: '[PLACEHOLDER] My YouTube project' */
+      /* parked: 'Scripts, edits, thumbnails, and the ongoing discovery that
+         talking is just writing with worse posture.' */
+      summary: 'Scripts, thumbnails, storytelling – this was my main passion project for around 2 years. I learned a TON in the process.',
       footnote: 'Ongoing · Video',
       placeholder: true,
 
