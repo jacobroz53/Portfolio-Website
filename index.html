@@ -308,24 +308,35 @@
   <!-- ============================== CONTACT ============================== -->
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <h2 class="section-title reveal" id="contact-title">Contact</h2>
+    <!-- The lead-in line came out on request. To put it back, uncomment this;
+         the .contact__line rule is still in css/style.css.
+
     <p class="contact__line reveal">Got a brief, a role, or a sentence that isn't working?
       Send it over. I reply faster than most people expect and more thoroughly than most people want.</p>
+    -->
 
-    <!-- EDIT ME: your real email + links. Delete any row you don't use. -->
+    <!-- The LinkedIn and Instagram rows came out on request; both pointed at
+         "#". To put one back, add a <li> in the same shape with a real href.
+         `download` on the resume saves the file rather than opening it in the
+         browser's PDF viewer; the attribute only works same-origin, which this
+         is. -->
     <ul class="contact__list reveal">
-      <li><a href="mailto:you@example.com">you@example.com <span aria-hidden="true">→</span></a></li>
-      <li><a href="#" >LinkedIn <span aria-hidden="true">→</span></a></li>
-      <li><a href="#">Instagram <span aria-hidden="true">→</span></a></li>
-      <li><a href="#">Download CV (PDF) <span aria-hidden="true">→</span></a></li>
+      <li><a href="mailto:jacobroz53@gmail.com">jacobroz53@gmail.com <span aria-hidden="true">→</span></a></li>
+      <li><a href="files/jacob-roz-resume.pdf" download>Download Resume (PDF) <span aria-hidden="true">→</span></a></li>
     </ul>
   </section>
 
 </main>
 
+<!-- The footer came out on request, rule and all. To bring it back, uncomment
+     this: the .footer rules are still in css/style.css, and js/main.js still
+     fills #year when the span is present (it no-ops when it is not).
+
 <footer class="footer">
   <p>© <span id="year"></span> Jacob Roz. Every word on this page was chosen on purpose.</p>
   <a href="#top">Back to the top ↑</a>
 </footer>
+-->
 
 <!-- ============================== BOTTOM SHEET ============================== -->
 <div class="scrim" id="scrim" hidden></div>
