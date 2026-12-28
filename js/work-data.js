@@ -1367,7 +1367,15 @@ const WORK_DATA = {
           /* parked label: 'After - section paragraph - mine. The five pillars
              - not all mine.' The note below still renders: the renderer builds
              a figcaption when there is a label OR a note. */
-          note: 'Every clause in that paragraph lands on the student rather than the school: they design, they present, they graduate with work that opens doors. The five pillars underneath were written across the team and are not all my words.'
+          /* parked: 'Every clause in that paragraph lands on the student
+             rather than the school: they design, they present, they graduate
+             with work that opens doors. The five pillars underneath were
+             written across the team and are not all my words.'            */
+          note: [
+            'This below-the-fold section elaborates on the <strong>benefits</strong> the student will receive.',
+            'The five pillars underneath were written as collaboration between the ROT$ team and I.',
+            'The main subcopy beginning with “Students design and launch products…” was all written by me.'
+          ]
         } }
       ],
       excerpt: null,

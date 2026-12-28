@@ -224,10 +224,15 @@
           if (a.label) { figcap.appendChild(el('p', 'asset__label', a.label)); }
           /* `note` is a string, or an array when the note runs to more than one
              paragraph. Same shape as a product's `text`; spacing between them
-             is .asset__note + .asset__note in the CSS. */
+             is .asset__note + .asset__note in the CSS. Set through innerHTML,
+             not textContent, so a note can carry inline <strong>/<em>/<a> the
+             way body paragraphs and list items already do — work-data.js is
+             your own file, not anything a visitor supplies. */
           if (a.note) {
             (Array.isArray(a.note) ? a.note : [a.note]).forEach(function (n) {
-              figcap.appendChild(el('p', 'asset__note', n));
+              var np = el('p', 'asset__note');
+              np.innerHTML = n;
+              figcap.appendChild(np);
             });
           }
           fig.appendChild(figcap);
