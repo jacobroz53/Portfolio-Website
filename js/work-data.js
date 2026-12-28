@@ -1612,7 +1612,7 @@ const WORK_DATA = {
            it's what happened!)'                                               */
         'Dropping myself into these situations forced me to make new friends and actually walk up and talk to people I wanted to get to know!',
         'After months of this, I built up the realization that these fears that many of us have – of striking up conversations with strangers – are all in our heads. As long as we’re honest, playful, and approaching with good intentions – many strangers are open and receptive to being spoken to!',
-        'As a result, I made dozens of new friends in places I lived in, including Mexico, Peru, and Argentina. I even met my girlfriend of over 3+ years now while living in Argentina, all because of a brave moment of saying hi and striking up a conversation.',
+        'As a result, I made dozens of new friends in places I lived in, including Mexico, Peru, and Argentina. I even met my girlfriend of over 3+ years now while living in Argentina, all because of a brave moment of saying hi and striking up a conversation with her.',
         'My life changed a lot by forcing myself to be brave and talk to people I wanted to talk to instead of just staying in my own head. The entire trajectory of my life changed.',
         'So here’s why I made the channel. When I was young, I suffered more than I needed to. The reality is, I was just scared and didn’t have anyone to guide me. No older brothers, no male figures to help me understand how to be loose and social with strangers, to not take yourself too seriously.',
         /* parked: '...where I gave young men these same skills...'          */
