@@ -1423,9 +1423,12 @@ body[data-headfont="passion"] .neon__reflection {
   margin: 30px auto 12px;
   text-align: center;
 }
-/* prose bullets only — the brand wall and headline routes are lists too, and
-   `display: table` here was quietly flattening them into single columns */
-.sheet__body ul:not(.brands__list):not(.routes__list):not(.logos__grid),
+/* prose bullets only — the brand wall, the headline routes and the brief are
+   lists too, and `display: table` here was quietly flattening them into single
+   columns. The brief is excluded for a second reason: `margin: 0 auto` on a
+   shrink-to-fit box centres each list on its own width, which is exactly the
+   scatter the brief panel is meant not to have. */
+.sheet__body ul:not(.brands__list):not(.routes__list):not(.logos__grid):not(.brief__list),
 .sheet__body ol {
   /* display:table shrinks the box to its content so it can be centred as a
      block while its items stay left-aligned under each other — the prose
@@ -1762,10 +1765,13 @@ body[data-theme="passion"] .logos__cell {
 }
 
 /* ---- The brief ------------------------------------------------------------
-   A client brief, quoted as it was written. Centred, in the same panel the
-   routes list uses, so it reads as somebody else's words sitting inside the
-   piece. The brief's own headers stay bold. It was set in italic at first;
-   restore `font-style: italic;` on .brief to bring that back.
+   A client brief, quoted as it was written. It sits in the same panel the
+   routes list uses, so it reads as somebody else's words inside the piece,
+   but it is set left to right like ordinary body copy: the bullets line up
+   on one edge instead of each sitting on its own centre. The brief's own
+   headers stay bold. Two earlier passes are recoverable — add
+   `font-style: italic;` for the italic setting, `text-align: center;` for
+   the centred one.
    -------------------------------------------------------------------------- */
 .brief {
   margin: 0 0 22px;
@@ -1775,7 +1781,6 @@ body[data-theme="passion"] .logos__cell {
   border: 1px solid var(--line);
   box-shadow: 0 1px 2px rgba(0, 0, 0, .035);
   font-family: var(--font-sans);
-  text-align: center;
   transition: background-color var(--theme-t) var(--ease),
               border-color var(--theme-t) var(--ease);
 }
@@ -1794,6 +1799,10 @@ body[data-theme="passion"] .logos__cell {
 }
 .brief__list { list-style: none; margin: 0 0 14px; padding: 0; }
 .brief__item {
+  /* hanging indent: a bullet that wraps keeps its second line under the
+     text rather than under the glyph, so the left edge stays one line */
+  padding-left: 1.5em;
+  text-indent: -1.5em;
   font-size: 15px; line-height: 1.7;
   color: var(--fg-soft);
   text-wrap: pretty;
