@@ -1615,7 +1615,8 @@ const WORK_DATA = {
         'As a result, I made dozens of new friends in places I lived in, including Mexico, Peru, and Argentina. I even met my girlfriend of over 3+ years now while living in Argentina, all because of a brave moment of saying hi and striking up a conversation.',
         'My life changed a lot by forcing myself to be brave and talk to people I wanted to talk to instead of just staying in my own head. The entire trajectory of my life changed.',
         'So here’s why I made the channel. When I was young, I suffered more than I needed to. The reality is, I was just scared and didn’t have anyone to guide me. No older brothers, no male figures to help me understand how to be loose and social with strangers, to not take yourself too seriously.',
-        'I forced myself to learn these skills and wanted to make a YouTube channel where I gave young men these same skills and realizations.',
+        /* parked: '...where I gave young men these same skills...'          */
+        'I forced myself to learn these skills and wanted to make a YouTube channel where I taught young men these same skills and realizations.',
         'Through these videos, I monetized my experience through offering one-on-one coaching and online courses. I helped dozens of good-hearted, shy, young men gain confidence in themselves and it was an amazing experience. I did this from late 2024 to early 2026.',
         'Eventually, I realized that being a YouTuber within this niche was not something sustainable for me, as I’ve moved on from that chapter of my life and no longer related to those young men as much.',
         'But this experience taught me so much about marketing, about small business ownership, about branding, thumbnails, hooks, storytelling – I can go on and on.',
