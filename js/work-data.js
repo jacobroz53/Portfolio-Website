@@ -1555,7 +1555,9 @@ const WORK_DATA = {
       tags: [],
       meta: [],
       body: [
-        '[PLACEHOLDER] What the channel is about and who it is for.',
+        /* parked: '[PLACEHOLDER] What the channel is about and who it is for.' */
+        'Currently all the videos are unlisted, so you won’t see them live on my channel.',
+        'In a nutshell, here’s what the channel was all about and why I started it.',
 
         /* The channel header at full width. Built from the unannotated
            screenshot - the other copy of it had a red circle drawn round the
@@ -1566,14 +1568,51 @@ const WORK_DATA = {
           label: 'The channel · @SocialSundae99'
         } },
 
-        { heading: 'The format' },
-        '[PLACEHOLDER] How an episode gets made — the outline, the script, the part where you delete the first ninety seconds because nobody needed them.',
-        { heading: 'What I have learned' },
-        { list: [
-          '[PLACEHOLDER] Something about hooks.',
-          '[PLACEHOLDER] Something about pacing.',
-          '[PLACEHOLDER] Something about writing for the ear instead of the eye.'
+        /* The two placeholder sections that stood here - 'The format' with one
+           paragraph, and 'What I have learned' with three bullets - came out
+           when the piece below was written, because it covers the same ground
+           and they still read [PLACEHOLDER]. Recoverable from commit 4ca3c05. */
+
+        { heading: 'About' },
+        'Gen Z is… lonely. I’m sure you’ve seen the statistics. Here’s an AI Overview of the situation:',
+
+        /* Quoted material, so it goes in the same panel the New Design High
+           brief uses: set apart from Jacob’s own prose, with the overview’s
+           own section headers and bullets kept. The lead-in phrase of each
+           bullet is bolded the way the overview itself sets them.            */
+        { brief: [
+          { heading: 'Daily & Overall Loneliness Rates' },
+          { bullets: [
+            '<strong>Daily loneliness in young men.</strong> A Gallup World Poll found that 25% of U.S. men aged 15 to 34 felt lonely “a lot of the previous day,” compared to 18% of young U.S. women and 18% of U.S. adults overall.'
+          ] },
+          { heading: 'The “Friendship Recession” & Support Networks' },
+          { bullets: [
+            '<strong>Shrinking close friend circles.</strong> According to the Survey Center on American Life, the share of men with zero close friends jumped fivefold from 3% in 1990 to 15% in recent years. Over the same period, the share of men with six or more close friends fell by half, from 55% to 27%.',
+            '<strong>Impact of being single.</strong> Single men experience the steepest drop-off, with 20% of unmarried, unpartnered men reporting having no close friends at all.',
+            '<strong>Where young men turn for help.</strong> Only 22% of young men say they turn to a friend first when facing a personal problem—down from 45% in 1990. Instead, 36% of young men now turn to their parents first for emotional support.',
+            '<strong>Emotional support gap.</strong> Just 21% of men report receiving emotional support from a friend in the past week, compared to 41% of women.'
+          ] },
+          { heading: 'Key Drivers Cited by Gen Z' },
+          { bullets: [
+            '<strong>Relationship status.</strong> In GWI’s generational breakdown, 31% of Gen Z men cited being single as a primary driver of their loneliness, compared to 17% of Gen Z women.',
+            '<strong>More time spent alone.</strong> Analysis of the American Time Use Survey shows that 15- to 29-year-olds spend 45% more time alone than young people did in 2010.',
+            '<strong>Digital saturation.</strong> While 73% of Gen Z reports feeling digitally exhausted, they average over 7 hours a day consuming online content. Around 12% of Gen Z men directly blame spending too much time on social media for their loneliness.'
+          ] }
         ] },
+
+        'You get the picture, it’s pretty gloomy for a lot of Gen Z guys!',
+        'The thing is, a lot of young men want to make new friends and have dating experiences, but they just don’t know how and are mostly worried about being creepy.',
+        'I myself went through a lot of these feelings growing up. Wanting to fit in, wanting to make new friends, wanting to say hi to that cute girl at the university library, but worried that I’d come off as creepy or invasive.',
+        'That fear overpowered me time and time again, so I never went for it. And my social life suffered as a result. Big time.',
+        'In my early 20s, I decided enough was enough and I wanted to face my fears and challenge myself. In 2023, I solo traveled the world as a digital nomad, lived in cities where I knew nobody. Don’t get me wrong, I was scared, but that was the point. To face my fears.',
+        'Dropping myself into these situations forced me to make new friends and actually walk up and talk to girls that I wanted to get to know! The old fashioned way (Is this too crazy for a portfolio??? Oh well, it’s what happened!)',
+        'After months of this, I built up the realization that these fears that many of us have – of striking up conversations with strangers – are all in our heads. As long as we’re honest, playful, and approaching with good intentions – many strangers are open and receptive to being spoken to!',
+        'So here’s why I made the channel. When I was young, I suffered more than I needed to. The reality is, I was just scared and didn’t have anyone to guide me. No older brothers, no male figures to help me understand how to be loose and social with strangers, to not take yourself too seriously.',
+        'I forced myself to learn these skills and wanted to make a YouTube channel where I gave young men these same skills and realizations.',
+        'Through these videos, I monetized my experience through offering one-on-one coaching and online courses. I helped dozens of good-hearted, shy, young men gain confidence in themselves and it was an amazing experience. I did this from late 2024 to early 2026.',
+        'Eventually, I realized that being a YouTuber within this niche was not something sustainable for me, as I’ve moved on from that chapter of my life and no longer related to those young men as much.',
+        'But this experience taught me so much about marketing, about small business ownership, about branding, thumbnails, hooks, storytelling – I can go on and on.',
+        'In the end, I made some money, about 1,100 subscribers, almost 100,000 views, and most importantly, helped dozens of young men change their lives forever. So that’s what I care most about.',
 
         /* The three YouTube Studio shots, straight off the dashboard. Labels
            only - no notes yet, because the copy around them is still
@@ -1593,6 +1632,16 @@ const WORK_DATA = {
           image: 'img/youtube/top-video.jpg',
           alt: 'The channel’s most-watched video, with 23,001 views and 234 comments',
           label: 'The most-watched video · 23,001 views, 234 comments'
+        } },
+
+        /* The nine comment screenshots stacked into one image rather than nine
+           asset frames: they were all captured at the same text size, so a
+           single column keeps them consistent and saves eight card borders.
+           Built by scratchpad/ytcomments.mjs; sources are the screenshots. */
+        { asset: {
+          image: 'img/youtube/comments.jpg',
+          alt: 'Eleven comments left on the videos, including “I applaud your depth and curiosity. Instant subs!”, “i needed to hear this! Thank you!!!” and “This is a really good message… people are too scared to have raw interactions anymore”',
+          label: 'Some of the comments'
         } }
       ],
       excerpt: null,
