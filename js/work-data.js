@@ -1341,21 +1341,16 @@ const WORK_DATA = {
         { heading: 'Proof' },
         'A school can claim anything. Numbers can be checked — but only if the reader knows what a good number looks like.',
 
-        { asset: {
-          image: 'img/ndhs/stats.jpg',
-          alt: 'Statistics band: 97% four-year graduation rate versus 81% citywide, and 98% positive responses on family–school trust versus 95% citywide',
-          label: 'Proof band · my suggestion, not my copy',
-          note: 'I did not write this section. Pairing each figure with the citywide number was what I pushed for: 97% on its own is a nice statistic, and 97% against 81% is an argument. The comparison does the persuading.'
-        } },
-
-        { heading: 'Learning by doing' },
-        'This is the part of the page that is entirely mine — the paragraph that has to explain, in one breath, what four years at this school actually involves.',
-
-        { quote: {
-          label: 'The paragraph, in full',
-          text: 'Students design and launch products, present their work to industry professionals, and build experiences that open doors, all before they’ve even graduated. Strong academics and hands-on learning go together, with student wellbeing built into every step, so kids grow at a pace that feels right for them.'
-        } },
-
+        /* The statistics band sat here, labelled 'Proof band - my suggestion,
+           not my copy', with a note about pairing each figure against the
+           citywide number. Taken out on request; recoverable from commit
+           65bd773. img/ndhs/stats.jpg is still on disk, unreferenced but
+           untouched. */
+        /* A "Learning by doing" heading, a lead paragraph and the section's
+           paragraph pulled out as a `quote` block sat here. Taken out on
+           request; all three are recoverable from commit 65bd773. The pillars
+           shot below still carries the paragraph in place, and its note still
+           says which parts are mine. */
         /* The before shot of the old below-the-fold carousel sat here - the
            "Student Life / Encouraging life design" panel, labelled
            'Before - the first section below the fold', with a note about the
