@@ -1562,6 +1562,7 @@ const WORK_DATA = {
 const WORK_COPY = {
   /* Empty hides the line entirely — put a sentence back here and it returns. */
   copywriting: 'Copy I’ve written and contributed to during my 5+ years at Foster Grant International (an EssilorLuxottica company), alongside a handful of agency side projects.',
-  passion: 'A few creative projects I worked on for fun. I learned a lot in the process!',
+  /* parked: 'A few creative projects I worked on for fun. I learned a lot in the process!' */
+  passion: 'A few marketing-adjacent creative projects I worked on for fun. I learned a lot in the process!',
   journal: 'Longer thoughts, loosely edited. Written for the pleasure of the sentence rather than the click.'
 };
