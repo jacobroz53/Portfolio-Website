@@ -542,22 +542,30 @@
     btn.appendChild(el('h3', 'tile__title', item.title || 'Untitled'));
     btn.appendChild(el('p', 'tile__summary', item.summary || ''));
 
-    var foot = el('div', 'tile__foot');
-    if (item.placeholder) {
-      foot.appendChild(el('span', 'chip', '[PLACEHOLDER]'));
-    } else if (item.footnote) {
-      foot.appendChild(el('span', null, item.footnote));
-    } else {
-      /* No stat to show: drop the span entirely rather than centring an empty
-         one (flex gap still counts it, which would nudge the arrow off-centre),
-         and let the CSS take the rule above it away too. */
-      foot.classList.add('tile__foot--bare');
+    /* `foot: false` in work-data.js takes the whole bottom row off a tile —
+       the stat (or the [PLACEHOLDER] chip), the arrow, and the rule above
+       them — so the card ends on its summary. Leave the key out and the row
+       renders as it always has. The tile is still a button and still opens
+       the sheet; the arrow was decoration, and `aria-hidden` already kept it
+       out of the accessible name. */
+    if (item.foot !== false) {
+      var foot = el('div', 'tile__foot');
+      if (item.placeholder) {
+        foot.appendChild(el('span', 'chip', '[PLACEHOLDER]'));
+      } else if (item.footnote) {
+        foot.appendChild(el('span', null, item.footnote));
+      } else {
+        /* No stat to show: drop the span entirely rather than centring an empty
+           one (flex gap still counts it, which would nudge the arrow off-centre),
+           and let the CSS take the rule above it away too. */
+        foot.classList.add('tile__foot--bare');
+      }
+      var arrow = el('span', 'tile__arrow');
+      arrow.setAttribute('aria-hidden', 'true');
+      arrow.textContent = '↗';
+      foot.appendChild(arrow);
+      btn.appendChild(foot);
     }
-    var arrow = el('span', 'tile__arrow');
-    arrow.setAttribute('aria-hidden', 'true');
-    arrow.textContent = '↗';
-    foot.appendChild(arrow);
-    btn.appendChild(foot);
 
     btn.addEventListener('click', function () { openSheet(item, btn); });
 

@@ -1519,8 +1519,11 @@ const WORK_DATA = {
       /* parked: 'Scripts, edits, thumbnails, and the ongoing discovery that
          talking is just writing with worse posture.' */
       summary: 'Scripts, thumbnails, storytelling – this was my main passion project for around 2 years. I learned a TON in the process.',
-      footnote: 'Ongoing · Video',
+      footnote: '',          /* parked: 'Ongoing · Video' */
       placeholder: true,
+      /* Bottom row off: no [PLACEHOLDER] chip, no arrow, no rule above them.
+         The card ends on its summary. Drop this key to bring the row back. */
+      foot: false,
 
       /* The tile art is composed, not a straight screenshot: the channel
          banner cover-cropped across the top of the 720x450 frame, and under
