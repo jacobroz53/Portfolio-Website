@@ -414,7 +414,9 @@ body[data-theme="passion"] .mist__cloud {
 .hero__avatar {
   display: block;
   width: clamp(88px, 9.5vw, 124px);
-  margin: 0 auto clamp(26px, 3.2vw, 38px);
+  /* It sits above the headline, so the gap under it is the one that matters;
+     parked, from when it sat below: margin: 0 auto clamp(26px, 3.2vw, 38px). */
+  margin: 0 auto clamp(16px, 2vw, 26px);
   filter: drop-shadow(0 8px 18px rgba(0, 0, 0, .22));
 }
 .hero__avatar img { display: block; width: 100%; height: auto; }
