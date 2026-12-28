@@ -1300,17 +1300,42 @@ const WORK_DATA = {
           image: 'img/ndhs/hero.jpg',
           alt: 'New Design High homepage hero: “Design the New World”',
           label: 'After · homepage hero',   /* parked tail: ' · sounding board + half the subtext' */
-          note: 'The headline came out of back-and-forth I was part of rather than something I wrote. What makes it work is that it is addressed to the reader — “Design the New World” is a thing they would be doing, not a claim the school makes about itself. Roughly half the sentence underneath it is mine.'
+          /* parked: 'The headline came out of back-and-forth I was part of
+             rather than something I wrote. What makes it work is that it is
+             addressed to the reader - "Design the New World" is a thing they
+             would be doing, not a claim the school makes about itself.
+             Roughly half the sentence underneath it is mine.'              */
+          note: [
+            'The headline came out of about a week’s worth of back-and-forth and brainstorming with ROT$ Worldwide. It’s a huge step up from what existed on the page before.',
+            'Some other alternatives I pitched were:'
+          ]
         } },
 
-        { routes: {
-          label: 'Alternate Headlines I Pitched',
-          items: [
-            'UNCONVENTIONAL\nby design.',
-            'Think Big. Think Design.',
-            'Lead and Change This World'
-          ],
-          note: 'None of these ran. “Design the New World” came out of the same conversation, and it won on the same logic all three were reaching for — put the student in the sentence and give them something to do.'
+        /* The pitched routes used to sit here as a `routes` panel - the three
+           lines set as type, under the label "Alternate Headlines I Pitched",
+           with a closing note: 'None of these ran. "Design the New World" came
+           out of the same conversation, and it won on the same logic all three
+           were reaching for - put the student in the sentence and give them
+           something to do.' Replaced by mockups of each route in the real hero,
+           which show the line at the size it would actually have run. The whole
+           panel is recoverable from commit 1e2bd68.
+
+           No label or note on these three: the headline is 100px type in every
+           shot, so a caption repeating it is noise. The renderer only builds a
+           figcaption when there is a label or a note, so they render bare. */
+        { asset: {
+          image: 'img/ndhs/route-think-big.jpg',
+          alt: 'Mockup of the New Design High hero with the headline “Think Big. Think Design.”'
+        } },
+
+        { asset: {
+          image: 'img/ndhs/route-lead-change.jpg',
+          alt: 'Mockup of the New Design High hero with the headline “Lead and Change This World.”'
+        } },
+
+        { asset: {
+          image: 'img/ndhs/route-unconventional.jpg',
+          alt: 'Mockup of the New Design High hero with the headline “Unconventional by design.”'
         } },
 
         { heading: 'Proof' },
