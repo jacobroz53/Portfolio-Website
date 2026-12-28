@@ -373,8 +373,16 @@ const WORK_DATA = {
           id: 'web',
           label: 'Web',
           blocks: [
-            'Product copy for FosterGrant.com and Walmart. Every listing has to carry the same mandated block — scratch and impact resistant, 100% UVA-UVB protection — and it appears almost word for word in all ten. So the only room left to write is at the edges.',
-            'Which is where the school goes. Death Valley opens the LSU listing and “Geaux Tigers” closes it; Houston opens on “Whose house?”; Arkansas signs off with a Hog Call. One compliance spine, ten different front doors.',
+            /* parked, the two lead-in paragraphs that opened this tab:
+               'Product copy for FosterGrant.com and Walmart. Every listing has to
+               carry the same mandated block - scratch and impact resistant, 100%
+               UVA-UVB protection - and it appears almost word for word in all ten.
+               So the only room left to write is at the edges.'
+               'Which is where the school goes. Death Valley opens the LSU listing
+               and "Geaux Tigers" closes it; Houston opens on "Whose house?";
+               Arkansas signs off with a Hog Call. One compliance spine, ten
+               different front doors.'
+               The tab now opens straight on the first product listing.      */
 
             { product: {
               name: 'Foster Grant® Collegiate LSU Tiger Shield Unisex Sunglasses',
