@@ -1490,37 +1490,22 @@ const WORK_DATA = {
   /* ===================== TAB 2 — PASSION PROJECTS ===================== */
   passion: [
 
-    /* ---- PLACEHOLDER PROJECT 1: The app ---- */
-    {
-      id: 'app-in-progress',
-      eyebrow: 'In progress',
-      title: '[PLACEHOLDER] The application I\'m building',
-      summary: 'A thing I am making because it did not exist and the absence was annoying me.',
-      footnote: 'Ongoing · Product',
-      placeholder: true,
-      tags: ['Product', 'Design', 'Writing', 'Building in public'],
-      meta: [
-        { label: 'Status', value: 'In development' },
-        { label: 'Role', value: 'Everything, currently' },
-        { label: 'Started', value: '[PLACEHOLDER]' }
-      ],
-      body: [
-        '[PLACEHOLDER] What is it, in one sentence a stranger would understand?',
-        { heading: 'Why I started it' },
-        '[PLACEHOLDER] The itch. The moment you thought "someone should build this" and then remembered you are someone.',
-        { heading: 'Where it is now' },
-        { list: [
-          '[PLACEHOLDER] What works today.',
-          '[PLACEHOLDER] What is half-built.',
-          '[PLACEHOLDER] What you have learned that surprised you.'
-        ] },
-        { heading: 'What it taught me about writing' },
-        '[PLACEHOLDER] The bridge back to the day job — the part a hiring manager will quietly find impressive.'
-      ],
-      excerpt: null,
-      /* When it's live, swap in: { label: 'See it in progress', href: 'https://...' } */
-      link: null
-    },
+    /* The in-progress app placeholder tile sat here and came out on request.
+       It was never filled in - every field still read [PLACEHOLDER] - so the
+       Play tab now opens on the YouTube tile alone. The whole entry is
+       recoverable from commit 4ea5406; for reference it was:
+
+         id: 'app-in-progress', eyebrow: 'In progress',
+         title: '[PLACEHOLDER] The application I'm building',
+         summary: 'A thing I am making because it did not exist and the
+                   absence was annoying me.',
+         footnote: 'Ongoing - Product', placeholder: true,
+         tags: ['Product', 'Design', 'Writing', 'Building in public'],
+         meta: Status 'In development', Role 'Everything, currently',
+               Started '[PLACEHOLDER]',
+         body: six [PLACEHOLDER] blocks under 'Why I started it', 'Where it is
+               now' and 'What it taught me about writing',
+         link: null.                                                          */
 
     /* ---- PLACEHOLDER PROJECT 2: YouTube ---- */
     {
