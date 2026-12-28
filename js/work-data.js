@@ -1607,7 +1607,10 @@ const WORK_DATA = {
         'I myself went through a lot of these feelings growing up. Wanting to fit in, wanting to make new friends, wanting to say hi to a girl I liked at the university library, but worried that I’d come off as creepy or invasive.',
         'That fear overpowered me time and time again, so I never went for it. And my social life suffered as a result. Big time.',
         'In my early 20s, I decided enough was enough and I wanted to face my fears and challenge myself. In 2023, I solo traveled the world as a digital nomad, lived in cities where I knew nobody. Don’t get me wrong, I was scared, but that was the point. To face my fears.',
-        'Dropping myself into these situations forced me to make new friends and actually walk up and talk to girls that I wanted to get to know! The old fashioned way (Is this too crazy for a portfolio??? Oh well, it’s what happened!)',
+        /* parked: '...walk up and talk to girls that I wanted to get to know!
+           The old fashioned way (Is this too crazy for a portfolio??? Oh well,
+           it's what happened!)'                                               */
+        'Dropping myself into these situations forced me to make new friends and actually walk up and talk to people I wanted to get to know!',
         'After months of this, I built up the realization that these fears that many of us have – of striking up conversations with strangers – are all in our heads. As long as we’re honest, playful, and approaching with good intentions – many strangers are open and receptive to being spoken to!',
         'So here’s why I made the channel. When I was young, I suffered more than I needed to. The reality is, I was just scared and didn’t have anyone to guide me. No older brothers, no male figures to help me understand how to be loose and social with strangers, to not take yourself too seriously.',
         'I forced myself to learn these skills and wanted to make a YouTube channel where I gave young men these same skills and realizations.',
