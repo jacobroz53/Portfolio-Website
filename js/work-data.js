@@ -1338,8 +1338,12 @@ const WORK_DATA = {
           alt: 'Mockup of the New Design High hero with the headline “Unconventional by design.”'
         } },
 
-        { heading: 'Proof' },
-        'A school can claim anything. Numbers can be checked — but only if the reader knows what a good number looks like.',
+        /* parked: { heading: 'Proof' } and its lead, 'A school can claim
+           anything. Numbers can be checked - but only if the reader knows
+           what a good number looks like.' - both set up the statistics band,
+           which is gone. Title case here, like the two hero headings: the h3
+           rule sets it in caps on the page. */
+        { heading: 'Below the Fold' },
 
         /* The statistics band sat here, labelled 'Proof band - my suggestion,
            not my copy', with a note about pairing each figure against the
