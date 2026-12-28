@@ -1421,15 +1421,39 @@ const WORK_DATA = {
       meta: [],
 
       body: [
-        'Eight accounts running at once, across Twitter, Facebook and LinkedIn. A performance gym, a gynecologic oncology practice, a coworking company, a government-contract accounting firm, a school photographer, a medical real-estate brokerage, a CEO coaching brand, and the agency itself.',
+        /* Parked - the opening paragraph, 'The only part that is mine' with
+           its two paragraphs, and 'Eight voices, held apart' with its one.
+           All of it is recoverable from commit a4ad895.
 
-        { heading: 'The only part that is mine' },
-        'I wrote the copy. Not the photography, not the designed cards, not the offer. On a social post that is a narrow strip of the thing — and it is the strip that has to earn the half-second before a thumb keeps moving.',
+             'Eight accounts running at once, across Twitter, Facebook and
+              LinkedIn. A performance gym, a gynecologic oncology practice, a
+              coworking company, a government-contract accounting firm, a
+              school photographer, a medical real-estate brokerage, a CEO
+              coaching brand, and the agency itself.'
 
-        'Which changes what the copy is for. It cannot describe the image, because the image is already there. It has to supply the reason the image is worth stopping on, in a voice the reader will recognise as that brand and not the seven others.',
+             { heading: 'The only part that is mine' }
+             'I wrote the copy. Not the photography, not the designed cards,
+              not the offer. On a social post that is a narrow strip of the
+              thing - and it is the strip that has to earn the half-second
+              before a thumb keeps moving.'
+             'Which changes what the copy is for. It cannot describe the
+              image, because the image is already there. It has to supply the
+              reason the image is worth stopping on, in a voice the reader
+              will recognise as that brand and not the seven others.'
 
-        { heading: 'Eight voices, held apart' },
-        'The oncology practice and the gym are the test. Both talk about sleep, routine and mental health. One is talking to a woman three weeks after a cancer diagnosis, so the copy is quiet, second person, and never upbeat. The other is selling a membership, so the same subject arrives as a Performance Triad. Same topic, opposite register — and the register is the whole job.',
+             { heading: 'Eight voices, held apart' }
+             'The oncology practice and the gym are the test. Both talk about
+              sleep, routine and mental health. One is talking to a woman
+              three weeks after a cancer diagnosis, so the copy is quiet,
+              second person, and never upbeat. The other is selling a
+              membership, so the same subject arrives as a Performance Triad.
+              Same topic, opposite register - and the register is the whole
+              job.'                                                        */
+        'During my time at Stellapop, an advertising agency based in the Washington D.C. Metro Area, I was writing social media captions for 8 different clients. (This was before A.I. was a thing BTW)',
+
+        'These clients ranged from an oncology practice, a high-end gym, a medical real estate firm, and more.',
+
+        'I wrote the copy on the images as well as the captions themselves.',
 
         { brands: {
           label: 'The accounts',
