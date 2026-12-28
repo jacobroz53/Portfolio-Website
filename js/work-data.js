@@ -1364,7 +1364,9 @@ const WORK_DATA = {
         { asset: {
           image: 'img/ndhs/pillars.jpg',
           alt: 'Section headed “Learning by doing. Designing what’s next.” with five pillars beneath it',
-          label: 'After · section paragraph · mine. The five pillars · not all mine.',
+          /* parked label: 'After - section paragraph - mine. The five pillars
+             - not all mine.' The note below still renders: the renderer builds
+             a figcaption when there is a label OR a note. */
           note: 'Every clause in that paragraph lands on the student rather than the school: they design, they present, they graduate with work that opens doors. The five pillars underneath were written across the team and are not all my words.'
         } }
       ],
