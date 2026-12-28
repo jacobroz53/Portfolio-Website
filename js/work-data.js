@@ -1515,6 +1515,26 @@ const WORK_DATA = {
       summary: 'Scripts, edits, thumbnails, and the ongoing discovery that talking is just writing with worse posture.',
       footnote: 'Ongoing · Video',
       placeholder: true,
+
+      /* The tile art is composed, not a straight screenshot: the channel
+         banner cover-cropped across the top of the 720x450 frame, and under
+         it the avatar, the channel name and the subscriber count lifted off
+         the clean channel header, with the YouTube mark on the right. Built
+         by scratchpad/ytmake.mjs from the six screenshots Jacob sent, so it
+         can be rebuilt if the channel art changes.                          */
+      media: {
+        image: 'img/youtube/tile.jpg',
+        alt: 'The Social Sundae YouTube channel — banner, avatar and 1.09K subscribers'
+      },
+      /* The hero frame is 16:10 and contains rather than crops, so it takes the
+         composed tile art rather than the channel shot - channel.jpg is 2.5:1
+         and would letterbox inside it. The wide version runs full width as the
+         first image in the body instead.                                     */
+      hero: {
+        image: 'img/youtube/tile.jpg',
+        alt: 'The Social Sundae YouTube channel — banner, avatar and 1.09K subscribers'
+      },
+      accent: '#c4302b',
       tags: ['Scripting', 'Editing', 'Audience', 'Voice'],
       meta: [
         { label: 'Status', value: 'Ongoing' },
@@ -1523,6 +1543,16 @@ const WORK_DATA = {
       ],
       body: [
         '[PLACEHOLDER] What the channel is about and who it is for.',
+
+        /* The channel header at full width. Built from the unannotated
+           screenshot - the other copy of it had a red circle drawn round the
+           follower count - with the banner composited above it. */
+        { asset: {
+          image: 'img/youtube/channel.jpg',
+          alt: 'The Social Sundae channel page: a banner reading “social sundae — I’ll help you go from overthinking every interaction to feeling confident with anyone, anywhere,” above the channel name and 1.09K subscribers',
+          label: 'The channel · @SocialSundae99'
+        } },
+
         { heading: 'The format' },
         '[PLACEHOLDER] How an episode gets made — the outline, the script, the part where you delete the first ninety seconds because nobody needed them.',
         { heading: 'What I have learned' },
@@ -1530,7 +1560,27 @@ const WORK_DATA = {
           '[PLACEHOLDER] Something about hooks.',
           '[PLACEHOLDER] Something about pacing.',
           '[PLACEHOLDER] Something about writing for the ear instead of the eye.'
-        ] }
+        ] },
+
+        /* The three YouTube Studio shots, straight off the dashboard. Labels
+           only - no notes yet, because the copy around them is still
+           [PLACEHOLDER]. Sources are in img/youtube/.                       */
+        { heading: 'The numbers' },
+        { asset: {
+          image: 'img/youtube/subs.jpg',
+          alt: 'YouTube Studio: Total subscribers, 1,093',
+          label: 'Total subscribers'
+        } },
+        { asset: {
+          image: 'img/youtube/views.jpg',
+          alt: 'YouTube Studio views chart showing 98.8K views between November 2024 and December 2026',
+          label: 'Views · Nov 14, 2024 – Dec 26, 2026'
+        } },
+        { asset: {
+          image: 'img/youtube/top-video.jpg',
+          alt: 'The channel’s most-watched video, with 23,001 views and 234 comments',
+          label: 'The most-watched video · 23,001 views, 234 comments'
+        } }
       ],
       excerpt: null,
       /* Swap in your channel: { label: 'Watch on YouTube', href: 'https://youtube.com/@you' } */
