@@ -1265,7 +1265,7 @@ const WORK_DATA = {
           ] }
         ] },
 
-        { heading: 'The Hero - Before' },   /* parked: 'The hero' */
+        { heading: 'The Hero – Before' },   /* parked: 'The hero' */
 
         /* The before shots come off a saved copy of the previous site, opened
            locally and rendered at 1440. The page's own CSS and its carousel
@@ -1279,13 +1279,27 @@ const WORK_DATA = {
           image: 'img/ndhs/before-hero.jpg',
           alt: 'The previous New Design High homepage hero, reading “We’re not just a High School. We are a Coffee Shop, a Design Shop, a Youth Development Shop, an Event Space, and most importantly a Community.”',
           label: 'Before · the homepage hero as it was',
-          note: 'The hero before the rewrite. It lists what the school is — a coffee shop, a design shop, an event space, a community — and the line underneath talks about the staff: twenty years of experience, passionate about what we do. Nothing in it is addressed to the student doing the applying.'
+          /* parked: 'The hero before the rewrite. It lists what the school is
+             - a coffee shop, a design shop, an event space, a community - and
+             the line underneath talks about the staff: twenty years of
+             experience, passionate about what we do. Nothing in it is
+             addressed to the student doing the applying.'                   */
+          note: [
+            'The hero before the rewrite. It essentially lists FEATURES of the school – a coffee shop, a design shop, an event space, a community, the staff. But it doesn’t mention the BENEFITS that the students will receive.',
+            'It also downplayed the school. “We’re not just a high school, we’re a coffee shop.” That doesn’t really entice parents or students. Why is a student-ran coffee shop important?',
+            'It’s like with any product. Features themselves don’t sell. The benefits that those features provide are what matters. It’s the “Jobs to Be Done” framing in action.'
+          ]
         } },
+
+        /* The h3 rule in the sheet already sets headings in caps and letter-
+           spaces them, so these two render as THE HERO - BEFORE / - AFTER
+           without anything special in the string. */
+        { heading: 'The Hero – After' },
 
         { asset: {
           image: 'img/ndhs/hero.jpg',
           alt: 'New Design High homepage hero: “Design the New World”',
-          label: 'After · homepage hero · sounding board + half the subtext',
+          label: 'After · homepage hero',   /* parked tail: ' · sounding board + half the subtext' */
           note: 'The headline came out of back-and-forth I was part of rather than something I wrote. What makes it work is that it is addressed to the reader — “Design the New World” is a thing they would be doing, not a claim the school makes about itself. Roughly half the sentence underneath it is mine.'
         } },
 
