@@ -156,8 +156,14 @@ const WORK_DATA = {
           id: 'social',
           label: 'Social',
           blocks: [
-            'Fifty captions across fifteen schools and two frame styles. Every post followed one structure — hook, featured-product line, four hashtags — tight enough to hand to a social team, loose enough that no two read alike.',
-            'Five of them as they ran on @fostergrant, and nineteen more as they were delivered.',
+            /* parked, the two lead-in paragraphs that opened this tab:
+               'Fifty captions across fifteen schools and two frame styles. Every
+               post followed one structure - hook, featured-product line, four
+               hashtags - tight enough to hand to a social team, loose enough that
+               no two read alike.'
+               'Five of them as they ran on @fostergrant, and nineteen more as they
+               were delivered.'
+               The tab now opens straight on the first live post.             */
 
         /* ---- Live on @fostergrant -------------------------------------
            Screenshots of five posts as they actually ran. Where one of these
