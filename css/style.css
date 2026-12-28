@@ -1165,7 +1165,14 @@ body[data-headfont="passion"] .neon__reflection {
    bottom pad, so the two together left a canyon above the heading. The top
    pad here is cut right back; the bottom one, and Contact, are untouched.
    Parked: About took the shared clamp(50px, 9vw, 110px) on both sides.    */
-.about { padding-top: clamp(14px, 2vw, 26px); }
+.about { padding-block: clamp(14px, 2vw, 26px) clamp(24px, 3vw, 42px); }
+/* Same two-padding canyon between About and Contact: the pair put ~220px
+   between a three-line bio and the next heading. Both sides of the seam are
+   cut back - About's bottom in the rule above, Contact's top here - which
+   leaves about 88px at 1440. Contact's own bottom pad, before the footer,
+   is untouched.
+   Parked: both sections took the shared clamp(50px, 9vw, 110px) all round. */
+.contact { padding-top: clamp(16px, 2.2vw, 30px); }
 
 .about__grid {
   margin-top: 34px;
