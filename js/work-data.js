@@ -1471,7 +1471,7 @@ const WORK_DATA = {
            recoverable from commit 44640b6. */
 
         { heading: 'The posts' },
-        'Thirty-nine of them, grouped by client, as they ran.',
+        /* parked: 'Thirty-nine of them, grouped by client, as they ran.' */
 
         { pdf: {
           src: 'files/social-media-snippets.pdf',
