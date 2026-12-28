@@ -1603,7 +1603,8 @@ const WORK_DATA = {
         'You get the picture, it’s pretty gloomy for a lot of Gen Z guys!',
         /* parked: '…want to make new friends and have dating experiences, but…' */
         'The thing is, a lot of young men want to make new friends and initiate conversations with women, but they just don’t know how and are mostly worried about being creepy.',
-        'I myself went through a lot of these feelings growing up. Wanting to fit in, wanting to make new friends, wanting to say hi to that cute girl at the university library, but worried that I’d come off as creepy or invasive.',
+        /* parked: '…wanting to say hi to that cute girl at the university library…' */
+        'I myself went through a lot of these feelings growing up. Wanting to fit in, wanting to make new friends, wanting to say hi to a girl I liked at the university library, but worried that I’d come off as creepy or invasive.',
         'That fear overpowered me time and time again, so I never went for it. And my social life suffered as a result. Big time.',
         'In my early 20s, I decided enough was enough and I wanted to face my fears and challenge myself. In 2023, I solo traveled the world as a digital nomad, lived in cities where I knew nobody. Don’t get me wrong, I was scared, but that was the point. To face my fears.',
         'Dropping myself into these situations forced me to make new friends and actually walk up and talk to girls that I wanted to get to know! The old fashioned way (Is this too crazy for a portfolio??? Oh well, it’s what happened!)',
