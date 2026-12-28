@@ -1684,7 +1684,8 @@ const WORK_DATA = {
       body: [
         'I vibe coded this entire website.',
         'My view is that there is no excuse any more for a creative professional not to fully harness the power of AI.',
-        'I have always wanted to express my creativity more, but there were a lot of technological barriers to entry in the way. Knowing how to code was the biggest one.',
+        /* parked tail: '…Knowing how to code was the biggest one.' */
+        'I have always wanted to express my creativity more, but there were a lot of technological barriers to entry in the way. Knowing how to code was one of them.',
         'Vibe coding took that barrier away. I took a course, learned how to set it all up, and was able to build this website from scratch using my imagination and my ability to express my thoughts through writing.',
 
         { heading: 'Two themes, one page' },
